@@ -1,61 +1,63 @@
-# PyTorch Computer Vision Environment Setup (Windows)
+# 종이 상태 분류 (crumpled vs flat)
 
-Windows 환경에서 PyTorch(CUDA 12.8) 기반 컴퓨터 비전(CV) 개발 및 모델 시각화(`torchviz`) 환경을 구축하는 레포지토리입니다.
+구겨진 종이(`crumpled`)와 펼쳐진 종이(`flat`)를 구분하는 이미지 분류 프로젝트입니다.
+ImageNet으로 학습된 **VGG-19-BN**을 전이학습(transfer learning)해 2클래스 분류기로 사용합니다.
 
-## 포함된 구성
-- **System App:** Graphviz (`winget` 자동 설치)
-- **Python Packages:** `torch`, `torchvision` (cu128), `torchinfo`, `torchviz`, `graphviz`, `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `tqdm`, `ipykernel`, `ipywidgets`
-- **Jupyter Setup:** `CV_venv` 커널 등록 및 기본 임포트가 포함된 `1.ipynb` 생성
+## 폴더 구조
 
-## 1. 프로젝트 가져오기 (Clone)
-
-세팅을 원하는 **비어 있는 프로젝트 폴더**에서 터미널을 열고 아래 명령어를 실행합니다.
-
-```powershell
-# 현재 폴더 위치에 바로 파일 복사 (끝의 마침표 '.' 포함)
-git clone https://github.com/mhe1239/win-pytorch-cv-setup.git .
 ```
-## 2.기본 환경 셋팅
-
-```powershell
-# python
-winget install --id Python.Python.3.12 -e --accept-source-agreements --accept-package-agreements
-# vscode
-winget install --id Microsoft.VisualStudioCode -e --source winget
-# docker
-winget install --id Docker.DockerDesktop -e --source winget
-# github cli
-winget install --id GitHub.cli -e --source winget
+src/
+├── data/
+│   ├── custom/train/{crumpled,flat}/    # 직접 촬영한 학습 이미지
+│   └── external/{train,val}/            # 외부 데이터 (선택)
+├── models/
+│   └── paper_transfer_learning.ipynb    # 학습·평가 노트북
+└── log/training.log                     # 학습 로그 (실행 시 생성)
+docs/
+└── setup.md                             # 개발 환경 초기 세팅
 ```
 
-### Visual Studio 2022
+## 환경 세팅
+
+Windows + PyTorch 환경 구축 방법은 [docs/setup.md](docs/setup.md)를 참고하세요.
+
 ```powershell
-# C/C++
-winget install --id Microsoft.VisualStudio.2022.Community -e --source winget
+.\setup.bat
 ```
 
-## 설치 및 실행 방법 (택 1)
+## 실행
 
-### 방법 1: 원클릭 전체 자동 세팅 (추천)
-가상환경 생성, 패키지 설치, Graphviz 앱 설치, Jupyter 커널(`CV_venv`) 등록, `1.ipynb` 생성을 한 번에 처리합니다.
+1. `src/models/paper_transfer_learning.ipynb`를 열고 커널을 `CV_venv`로 선택합니다.
+2. 위에서부터 셀을 차례로 실행합니다.
+   - 첫 실행 시 보조 함수 저장소 [`wikibook/pythonlibs`](https://github.com/wikibook/pythonlibs)를 자동으로 클론합니다.
+   - `src/data/custom/train`의 이미지를 seed 고정으로 train/val(8:2)로 나눕니다.
+3. 학습이 끝나면 가중치가 `vgg19_bn_paper.pth`로 저장됩니다.
 
-1. 이 레포지토리를 클론하거나 ZIP으로 다운로드합니다.
-2. 폴더 내의 **`setup.bat`** 파일을 더블클릭(또는 터미널에서 `.\setup.bat`)하여 실행합니다.
-3. 설치 완료 후 **VS Code를 재시작**한 뒤 `1.ipynb` 우측 상단 커널에서 **`CV_venv`**를 선택합니다.
+## 모델
 
----
+| 항목 | 값 |
+|------|----|
+| 백본 | `torchvision.models.vgg19_bn` (ImageNet 가중치) |
+| 학습 범위 | 마지막 출력층 `classifier[6]`만 학습, 나머지 고정 |
+| 입력 | 224×224, ImageNet 평균/표준편차 정규화 |
+| 증강 | `RandomResizedCrop(scale=0.6~1.0)`, 좌우·상하 뒤집기, `ColorJitter` |
+| 손실 / 최적화 | `CrossEntropyLoss` / SGD (`lr=0.001`) |
 
-### 방법 2: 터미널에서 파이썬 패키지만 수동 설치
-이미 Graphviz가 설치되어 있거나, 특정 파이썬 버전(예: 3.12)으로 패키지 설치만 빠르게 진행하고 싶을 때 사용합니다.
+## Git 커밋 규칙
 
-pytorch셋팅
-```powershell
-# 1. 가상환경 생성 (Python 3.12 지정)
-py -3.12 -m venv venv
+> 최종 모델 선정 이후부터 적용합니다.
+> **한 커밋당 변경사항은 무조건 한 가지만!**
 
-# 2. requirements.txt 패키지 일괄 설치
-.\venv\Scripts\python.exe -m pip install -r requirements.txt
-winget install --id GitHub.GitHubDesktop -e --source winget
-# 4. 원본 템플릿 GitHub 저장소 연결 끊기
-Remove-Item -Recurse -Force .git -ErrorAction SilentlyContinue
-```
+형식: `타입: 변경 내용` (예: `feat: 학습 셀에 Epoch 로그 출력 추가`)
+
+| 타입 | 이름 | 내용 |
+|------|------|------|
+| `feat` | 새로운 기능 | 새로운 기능 추가에 대한 커밋 |
+| `fix` | 버그 수정 | 버그 수정에 대한 커밋 |
+| `build` | 빌드 시스템 | 빌드 관련 파일 수정 / 모듈 설치 또는 삭제에 대한 커밋 |
+| `chore` | 기타 자잘한 수정 | 그 외 자잘한 수정에 대한 커밋 |
+| `docs` | 문서 수정 | 문서 수정에 대한 커밋 |
+| `style` | 코드 스타일 | 코드 스타일 혹은 포맷 등에 관한 커밋 (코드 내용 변경 X) |
+| `refactor` | 리팩토링 | 코드 리팩토링 (기능 변경 X)에 대한 커밋 |
+| `test` | 테스트 코드 | 테스트 코드 수정에 대한 커밋 |
+| `perf` | 성능 개선 | 성능 개선에 대한 커밋 |
