@@ -13,7 +13,7 @@ Windows 환경에서 PyTorch(CUDA 12.8) 기반 컴퓨터 비전(CV) 개발 및 �
 
 ```powershell
 # 현재 폴더 위치에 바로 파일 복사 (끝의 마침표 '.' 포함)
-git clone https://github.com/mhe1239/win-pytorch-cv-setup.git .
+git clone https://github.com/mhe1239/pytorch-paper-state-classification.git .
 ```
 ## 2.기본 환경 셋팅
 
