@@ -1,0 +1,106 @@
+================ Training Started (2026-12-01 16:13:38) ================
+Data Split - Train: 45, Val: 11
+==================================================
+                 [ HYPERPARAMETERS ]
+Model: VGG-19-BN (pretrained, frozen, classifier[6] only), Optimizer: SGD, LR: 0.001, Momentum: 0.9, Batch: 10, Epochs: 1~10, ValRatio: 0.2, Device: cpu
+==================================================
+
+--- Epoch 01 / 10 ---
+  [Iter 001/5] Current Batch Loss: 0.6352
+  [Iter 002/5] Current Batch Loss: 0.7120
+  [Iter 003/5] Current Batch Loss: 0.6230
+  [Iter 004/5] Current Batch Loss: 0.6184
+  [Iter 005/5] Current Batch Loss: 0.8282
+Epoch 01/10 | Loss: 0.6673 | TrainAcc: 0.5778 | ValLoss: 0.5895 | ValAcc: 0.7273 | LR: 0.001000 | Time: 6.29s
+  [Best] New Record! Val Acc: 0.7273 (Previous: 0.0000)
+
+--- Epoch 02 / 10 ---
+  [Iter 001/5] Current Batch Loss: 0.8221
+  [Iter 002/5] Current Batch Loss: 0.6631
+  [Iter 003/5] Current Batch Loss: 0.5684
+  [Iter 004/5] Current Batch Loss: 0.4696
+  [Iter 005/5] Current Batch Loss: 0.5949
+Epoch 02/10 | Loss: 0.6268 | TrainAcc: 0.6667 | ValLoss: 0.4740 | ValAcc: 0.9091 | LR: 0.001000 | Time: 6.11s
+  [Best] New Record! Val Acc: 0.9091 (Previous: 0.7273)
+
+--- Epoch 03 / 10 ---
+  [Iter 001/5] Current Batch Loss: 0.4411
+  [Iter 002/5] Current Batch Loss: 0.4393
+  [Iter 003/5] Current Batch Loss: 0.6690
+  [Iter 004/5] Current Batch Loss: 0.5009
+  [Iter 005/5] Current Batch Loss: 0.5119
+Epoch 03/10 | Loss: 0.5125 | TrainAcc: 0.8222 | ValLoss: 0.4248 | ValAcc: 0.8182 | LR: 0.001000 | Time: 6.61s
+
+--- Epoch 04 / 10 ---
+  [Iter 001/5] Current Batch Loss: 0.4442
+  [Iter 002/5] Current Batch Loss: 0.3320
+  [Iter 003/5] Current Batch Loss: 0.3383
+  [Iter 004/5] Current Batch Loss: 0.2303
+  [Iter 005/5] Current Batch Loss: 0.4922
+Epoch 04/10 | Loss: 0.3535 | TrainAcc: 0.8444 | ValLoss: 0.3677 | ValAcc: 0.8182 | LR: 0.001000 | Time: 6.22s
+
+--- Epoch 05 / 10 ---
+  [Iter 001/5] Current Batch Loss: 0.2975
+  [Iter 002/5] Current Batch Loss: 0.4690
+  [Iter 003/5] Current Batch Loss: 0.4179
+  [Iter 004/5] Current Batch Loss: 0.4946
+  [Iter 005/5] Current Batch Loss: 0.2194
+Epoch 05/10 | Loss: 0.3975 | TrainAcc: 0.8000 | ValLoss: 0.3062 | ValAcc: 0.8182 | LR: 0.001000 | Time: 6.20s
+
+--- Epoch 06 / 10 ---
+  [Iter 001/5] Current Batch Loss: 0.2287
+  [Iter 002/5] Current Batch Loss: 0.2378
+  [Iter 003/5] Current Batch Loss: 0.2888
+  [Iter 004/5] Current Batch Loss: 0.3971
+  [Iter 005/5] Current Batch Loss: 0.1911
+Epoch 06/10 | Loss: 0.2773 | TrainAcc: 0.9333 | ValLoss: 0.3213 | ValAcc: 0.7273 | LR: 0.001000 | Time: 6.17s
+
+--- Epoch 07 / 10 ---
+  [Iter 001/5] Current Batch Loss: 0.4522
+  [Iter 002/5] Current Batch Loss: 0.1616
+  [Iter 003/5] Current Batch Loss: 0.2259
+  [Iter 004/5] Current Batch Loss: 0.5085
+  [Iter 005/5] Current Batch Loss: 0.2628
+Epoch 07/10 | Loss: 0.3288 | TrainAcc: 0.8667 | ValLoss: 0.3562 | ValAcc: 0.8182 | LR: 0.001000 | Time: 6.20s
+
+--- Epoch 08 / 10 ---
+  [Iter 001/5] Current Batch Loss: 0.6278
+  [Iter 002/5] Current Batch Loss: 0.3821
+  [Iter 003/5] Current Batch Loss: 0.3321
+  [Iter 004/5] Current Batch Loss: 0.5369
+  [Iter 005/5] Current Batch Loss: 0.2990
+Epoch 08/10 | Loss: 0.4508 | TrainAcc: 0.8000 | ValLoss: 0.3753 | ValAcc: 0.8182 | LR: 0.001000 | Time: 6.12s
+
+--- Epoch 09 / 10 ---
+  [Iter 001/5] Current Batch Loss: 0.4003
+  [Iter 002/5] Current Batch Loss: 0.1229
+  [Iter 003/5] Current Batch Loss: 0.2599
+  [Iter 004/5] Current Batch Loss: 0.1687
+  [Iter 005/5] Current Batch Loss: 0.1523
+Epoch 09/10 | Loss: 0.2284 | TrainAcc: 0.9556 | ValLoss: 0.4094 | ValAcc: 0.8182 | LR: 0.001000 | Time: 6.22s
+
+--- Epoch 10 / 10 ---
+  [Iter 001/5] Current Batch Loss: 0.2507
+  [Iter 002/5] Current Batch Loss: 0.1938
+  [Iter 003/5] Current Batch Loss: 0.2099
+  [Iter 004/5] Current Batch Loss: 0.2371
+  [Iter 005/5] Current Batch Loss: 0.3267
+Epoch 10/10 | Loss: 0.2344 | TrainAcc: 0.9111 | ValLoss: 0.3737 | ValAcc: 0.8182 | LR: 0.001000 | Time: 6.21s
+
+========================================
+          Training Finished
+========================================
+Final Val Acc (Best): 0.9091
+Total Elapsed Time: 0:01:02
+========================================
+Clipping input data to the valid range for imshow with RGB data ([0..1] for floats or [0..255] for integers). Got range [-0.43051636..1.5237038].
+Clipping input data to the valid range for imshow with RGB data ([0..1] for floats or [0..255] for integers). Got range [-0.5075778..1.6544228].
+Clipping input data to the valid range for imshow with RGB data ([0..1] for floats or [0..255] for integers). Got range [-0.33633018..1.5411329].
+Clipping input data to the valid range for imshow with RGB data ([0..1] for floats or [0..255] for integers). Got range [-0.3340336..1.7938564].
+Clipping input data to the valid range for imshow with RGB data ([0..1] for floats or [0..255] for integers). Got range [-0.35154063..1.7241396].
+Clipping input data to the valid range for imshow with RGB data ([0..1] for floats or [0..255] for integers). Got range [-0.48189062..1.732854].
+Clipping input data to the valid range for imshow with RGB data ([0..1] for floats or [0..255] for integers). Got range [-0.49901533..1.5934205].
+Clipping input data to the valid range for imshow with RGB data ([0..1] for floats or [0..255] for integers). Got range [-0.5161401..1.7415688].
+Clipping input data to the valid range for imshow with RGB data ([0..1] for floats or [0..255] for integers). Got range [0.033613473..1.0792594].
+Clipping input data to the valid range for imshow with RGB data ([0..1] for floats or [0..255] for integers). Got range [-0.13083315..1.0618302].
+Clipping input data to the valid range for imshow with RGB data ([0..1] for floats or [0..255] for integers). Got range [-0.44764107..1.8025708].
