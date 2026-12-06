@@ -6,10 +6,9 @@ ipykernel
 ipywidgets
 matplotlib
 numpy
-pandas
-scikit-learn
-torch
-torchvision
+# PyPI의 더 높은 CPU 버전이 선택되지 않도록 cu128 인덱스에 있는 버전으로 고정
+torch==2.11.0
+torchvision==0.26.0
 torchinfo
 torchviz
 tqdm

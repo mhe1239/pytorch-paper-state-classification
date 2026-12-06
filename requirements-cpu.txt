@@ -1,0 +1,14 @@
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+
+graphviz
+ipykernel
+ipywidgets
+matplotlib
+numpy
+# requirements.txt(GPU용)와 같은 버전으로 고정
+torch==2.11.0
+torchvision==0.26.0
+torchinfo
+torchviz
+tqdm

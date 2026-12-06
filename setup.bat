@@ -21,10 +21,12 @@ echo [2/5] 가상환경 생성 및 활성화 중...
 py -3.12 -m venv venv
 call venv\Scripts\activate
 
-:: 3. 패키지 일괄 설치
-echo [3/5] 파이썬 패키지 설치 중...
+:: 3. 패키지 일괄 설치 (NVIDIA 드라이버의 nvidia-smi가 있으면 GPU용, 없으면 CPU용)
+set "REQ=requirements-cpu.txt"
+where nvidia-smi >nul 2>&1 && set "REQ=requirements.txt"
+echo [3/5] 파이썬 패키지 설치 중... (%REQ%)
 python -m pip install --upgrade pip
-pip install -r requirements.txt
+pip install -r %REQ%
 
 :: 4. 주피터 커널 등록
 echo [4/5] 주피터 커널 등록 중...
