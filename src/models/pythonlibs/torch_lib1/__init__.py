@@ -119,7 +119,8 @@ def fit(net, optimizer, criterion, num_epochs, train_loader, test_loader, device
 
 
 # 학습 로그 해석
-def evaluate_history(history):
+def evaluate_history(history, save_prefix=None):
+  # save_prefix가 주어지면 {save_prefix}_loss.png, {save_prefix}_acc.png로 저장
   # 손실과 정확도 확인
   print(f'초기상태 : 손실 : {history[0,3]:.5f}  정확도 : {history[0,4]:.5f}')
   print(f'최종상태 : 손실 : {history[-1,3]:.5f} 정확도 : {history[-1,4]:.5f}' )
@@ -139,6 +140,9 @@ def evaluate_history(history):
   plt.ylabel('손실')
   plt.title('학습 곡선(손실)')
   plt.legend()
+  if save_prefix:
+    plt.savefig(f'{save_prefix}_loss.png', dpi=120)
+    print('saved:', f'{save_prefix}_loss.png')
   plt.show()
 
   # 학습 곡선 출력(정확도)
@@ -150,6 +154,9 @@ def evaluate_history(history):
   plt.ylabel('정확도')
   plt.title('학습 곡선(정확도)')
   plt.legend()
+  if save_prefix:
+    plt.savefig(f'{save_prefix}_acc.png', dpi=120)
+    print('saved:', f'{save_prefix}_acc.png')
   plt.show()
 
 
