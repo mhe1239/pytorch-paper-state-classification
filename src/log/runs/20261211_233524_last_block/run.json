@@ -114,7 +114,7 @@
     "support": 30
    }
   },
-  "confusion_matrix_png": "cm_val_last_block_20261211_233524.png"
+  "confusion_matrix_png": "cm_val.png"
  },
  "train_seconds": 157,
  "device": "cuda:0"

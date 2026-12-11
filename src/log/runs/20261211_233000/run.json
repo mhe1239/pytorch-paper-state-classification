@@ -52,7 +52,7 @@
     "support": 30
    }
   },
-  "confusion_matrix_png": "cm_val_20261211_233000.png"
+  "confusion_matrix_png": "cm_val.png"
  },
  "test_eval": null,
  "train_seconds": 156,
