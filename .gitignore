@@ -2,6 +2,7 @@ venv/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-pythonlibs/
+**/pythonlibs/*
+!**/pythonlibs/torch_lib1/
 *.pth
 .vscode/
