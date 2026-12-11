@@ -36,10 +36,7 @@ python -m ipykernel install --user --name=venv --display-name "CV_venv"
 echo [5/5] 1.ipynb 생성 중...
 python -c "import json; nb = {'cells': [{'cell_type': 'code', 'execution_count': None, 'metadata': {}, 'outputs': [], 'source': ['import torch\n', 'import torchvision\n', 'from torchinfo import summary\n', 'from torchviz import make_dot\n']}], 'metadata': {}, 'nbformat': 4, 'nbformat_minor': 5}; open('1.ipynb', 'w', encoding='utf-8').write(json.dumps(nb, indent=2))"
 
-:: 6. 원본 템플릿 깃허브 연결 자동 해제
-if exist .git rmdir /s /q .git
-
 echo.
-echo [완료] Graphviz 설치, 가상환경 세팅, 1.ipynb 생성 및 템플릿 Git 연결 해제가 끝났습니다!
+echo [완료] Graphviz 설치, 가상환경 세팅, 1.ipynb 생성이 끝났습니다!
 echo * 주의: VS Code가 이미 켜져 있었다면 Graphviz PATH 인식을 위해 VS Code를 재시작하세요.
 pause

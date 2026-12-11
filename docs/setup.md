@@ -58,6 +58,4 @@ py -3.12 -m venv venv
 .\venv\Scripts\python.exe -m pip install -r requirements.txt
 # .\venv\Scripts\python.exe -m pip install -r requirements-cpu.txt
 winget install --id GitHub.GitHubDesktop -e --source winget
-# 4. 원본 템플릿 GitHub 저장소 연결 끊기
-Remove-Item -Recurse -Force .git -ErrorAction SilentlyContinue
 ```
