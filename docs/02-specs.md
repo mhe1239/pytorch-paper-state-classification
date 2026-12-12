@@ -15,7 +15,7 @@
 - val이 60장이라 3%p 안쪽 차이는 우연일 수 있다 → seed 반복(분할 seed 포함) mean ± std로 판단
 - 옵티마이저·LR 비교(convnext_tiny|all, 노트북 마지막 셀): SGD/AdamW와 헤드·몸통 lr을 묶어 4설정(sgd_base, sgd_10x, adamw_a, adamw_b) x seed 3개, val만 사용. 튜닝 순서: 옵티마이저·LR → 스케줄러 → 조명·배경 증강 맛보기(효과만 확인) → (LR이 크게 흔들릴 때만 LR 재확인) → 증강 본 비교. 규칙(결과 전 고정): mean 최고가 기준선(sgd_base)보다 3%p 이상 높을 때만 교체, 1위와 1 std 안이면 기준선에 가까운 쪽
 - 증강·정규화 맛보기(노트북 셀 28~29, AdamW 5e-4/5e-5 기준): base/jit/jit_gray_blur/jit_wd05 x seed 3개, val만 사용. 규칙(결과 전 고정): 1위가 base보다 3%p 이상이고 base가 1위의 1 std 밖일 때만 채택
-- 모바일 백본 비교(노트북 셀 30~31): mobilenet_v3_small/large, efficientnet_b0, resnet18 x {sgd_base, adamw_b} x seed 3개, all, val만 사용. 모델별로 두 옵티마이저 중 mean 높은 쪽을 점수로 하고 1위와 1 std 안이면 FLOPs가 작은 쪽. 크기·지연 예산은 사용자 확정 후 적용, PC 추론 ms는 참고용
+- 모바일 백본 비교(노트북 셀 30~31): mobilenet_v3_small/large, efficientnet_b0, regnet_y_400mf x {sgd_base, adamw_b} x seed 3개, all, val만 사용. 모델별로 두 옵티마이저 중 mean 높은 쪽을 점수로 하고 1위와 1 std 안이면 FLOPs가 작은 쪽. 모바일 예산: fp32 크기 20MB 이하(사용자 확정, 초과 모델은 규칙 전에 제외; resnet18은 약 45MB라 제외). 지연은 실기기에서 별도 측정, PC 추론 ms는 참고용
 - 모델 선정 규칙(결과 보기 전 고정): mean 최고를 고르되, 1위와 차이가 1 std 안이면 학습 파라미터·추론 ms가 작은 쪽
 
 ## 로그·재현 규칙
