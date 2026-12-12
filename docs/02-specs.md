@@ -1,0 +1,20 @@
+# 2) 기술 스펙·구현 규칙
+
+## 스택
+- Python, PyTorch, torchvision, 노트북 커널 `CV_venv`(Windows, `setup.bat`로 구성)
+- 모델: torchvision 사전학습(ImageNet) 모델 전이학습. 기준선은 VGG19-BN. 사전학습 데이터는 ImageNet 유지로 결정됨
+- 학습은 GPU 컴퓨터에서 사용자가 직접 실행한다. **GPU(cuda/xpu)가 없으면 노트북을 실행하지 않는다**(정적 확인으로 대체하고 미실행을 보고)
+
+## 학습·평가 규칙
+- 입력 224×224. 평가 전처리 Resize(256)+CenterCrop(224), 학습은 RandomResizedCrop(224, 0.6~1.0)+좌우/상하 뒤집기+ColorJitter
+- 분할: 클래스당 30장 val(동수), 나머지 train. seed로 고정
+- 공통 설정: SGD momentum 0.9, 새 헤드 lr 0.001, 풀린 층 lr 1e-4, batch 10, 10에폭
+- 최종 점수는 **마지막 에폭 모델**의 val acc. val로 에폭·모델을 고르고 같은 val 점수를 최종 성능으로 쓰지 않는다
+- val이 60장이라 3%p 안쪽 차이는 우연일 수 있다 → seed 반복(분할 seed 포함) mean ± std로 판단
+- 모델 선정 규칙(결과 보기 전 고정): mean 최고를 고르되, 1위와 차이가 1 std 안이면 학습 파라미터·추론 ms가 작은 쪽
+
+## 로그·재현 규칙
+- 모든 `run.json`은 공통 정보 `run_meta`(env: torch/torchvision/git 커밋·dirty, augmentation, class_counts)와 `momentum`(optimizer에서 읽음), `seed`를 담는다
+- 필드는 추가만 하고 기존 필드 이름은 바꾸지 않는다(비교표용)
+- 노트북 JSON을 스크립트로 고칠 때는 `json.dumps(nb, ensure_ascii=False, indent=1) + '\n'` 라운드트립이 원본과 일치하는지 먼저 확인한다
+- `torch_seed`는 `torch.manual_seed`, `cuda.manual_seed`, `cudnn.deterministic`만 설정한다. `use_deterministic_algorithms`는 연산량 증가를 피하려고 켜지 않기로 함(2026-12-12 결정)
