@@ -1358,3 +1358,149 @@ sgd_base  SGD   head=0.001 body=0.0001  0.7000 ± 0.0764  0.617 0.717 0.767
 sgd_10x   SGD   head=0.01 body=0.001  0.6722 ± 0.0509  0.683 0.617 0.717
 adamw_a   AdamW head=0.0001 body=1e-05  0.6222 ± 0.0255  0.600 0.650 0.617
 saved: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim
+================ Training Started (2026-12-12 14:26:42) ================
+Data Split - Train: 198, Val: 60
+==================================================
+                 [ HYPERPARAMETERS ]
+Model: VGG-19-BN (pretrained, frozen, classifier[6] only), Optimizer: SGD, LR: 0.001, Momentum: 0.9, Batch: 10, Epochs: 1~10, ValPerClass: 30, Device: cuda:0
+==================================================
+
+--- Epoch 01 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.6269
+  [Iter 010/20] Current Batch Loss: 0.7154
+  [Iter 015/20] Current Batch Loss: 0.6632
+  [Iter 020/20] Current Batch Loss: 0.3936
+Epoch 01/10 | Loss: 0.6061 | TrainAcc: 0.6465 | ValLoss: 0.5069 | ValAcc: 0.7333 | LR: 0.001000 | Time: 12.47s
+  [Best] New Record! Val Acc: 0.7333 (Previous: 0.0000)
+
+--- Epoch 02 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.3365
+  [Iter 010/20] Current Batch Loss: 0.7244
+  [Iter 015/20] Current Batch Loss: 0.3042
+  [Iter 020/20] Current Batch Loss: 0.3663
+Epoch 02/10 | Loss: 0.4528 | TrainAcc: 0.8283 | ValLoss: 0.3765 | ValAcc: 0.8833 | LR: 0.001000 | Time: 12.20s
+  [Best] New Record! Val Acc: 0.8833 (Previous: 0.7333)
+
+--- Epoch 03 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.2310
+  [Iter 010/20] Current Batch Loss: 0.2555
+  [Iter 015/20] Current Batch Loss: 0.4193
+  [Iter 020/20] Current Batch Loss: 0.3102
+Epoch 03/10 | Loss: 0.3644 | TrainAcc: 0.8434 | ValLoss: 0.4493 | ValAcc: 0.7000 | LR: 0.001000 | Time: 12.20s
+
+--- Epoch 04 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.4136
+  [Iter 010/20] Current Batch Loss: 0.2054
+  [Iter 015/20] Current Batch Loss: 0.6579
+  [Iter 020/20] Current Batch Loss: 0.3637
+Epoch 04/10 | Loss: 0.3920 | TrainAcc: 0.8333 | ValLoss: 0.4371 | ValAcc: 0.7333 | LR: 0.001000 | Time: 12.21s
+
+--- Epoch 05 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.3951
+  [Iter 010/20] Current Batch Loss: 0.1672
+  [Iter 015/20] Current Batch Loss: 0.1409
+  [Iter 020/20] Current Batch Loss: 0.4773
+Epoch 05/10 | Loss: 0.3831 | TrainAcc: 0.8232 | ValLoss: 0.4185 | ValAcc: 0.7333 | LR: 0.001000 | Time: 12.23s
+
+--- Epoch 06 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.4588
+  [Iter 010/20] Current Batch Loss: 0.4800
+  [Iter 015/20] Current Batch Loss: 0.2437
+  [Iter 020/20] Current Batch Loss: 0.2227
+Epoch 06/10 | Loss: 0.3309 | TrainAcc: 0.8485 | ValLoss: 0.3809 | ValAcc: 0.8333 | LR: 0.001000 | Time: 12.23s
+
+--- Epoch 07 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.4607
+  [Iter 010/20] Current Batch Loss: 0.2834
+  [Iter 015/20] Current Batch Loss: 0.1330
+  [Iter 020/20] Current Batch Loss: 0.0880
+Epoch 07/10 | Loss: 0.2939 | TrainAcc: 0.8788 | ValLoss: 0.4238 | ValAcc: 0.7667 | LR: 0.001000 | Time: 12.27s
+
+--- Epoch 08 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.3236
+  [Iter 010/20] Current Batch Loss: 0.2808
+  [Iter 015/20] Current Batch Loss: 0.3108
+  [Iter 020/20] Current Batch Loss: 0.2583
+Epoch 08/10 | Loss: 0.2991 | TrainAcc: 0.8838 | ValLoss: 0.3324 | ValAcc: 0.8833 | LR: 0.001000 | Time: 12.20s
+
+--- Epoch 09 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.2053
+  [Iter 010/20] Current Batch Loss: 0.4233
+  [Iter 015/20] Current Batch Loss: 0.2623
+  [Iter 020/20] Current Batch Loss: 0.3985
+Epoch 09/10 | Loss: 0.3462 | TrainAcc: 0.8485 | ValLoss: 0.6184 | ValAcc: 0.6167 | LR: 0.001000 | Time: 12.16s
+
+--- Epoch 10 / 10 ---
+  [Iter 005/20] Current Batch Loss: 1.3216
+  [Iter 010/20] Current Batch Loss: 0.2696
+  [Iter 015/20] Current Batch Loss: 0.3519
+  [Iter 020/20] Current Batch Loss: 0.5039
+Epoch 10/10 | Loss: 0.4341 | TrainAcc: 0.8232 | ValLoss: 0.3365 | ValAcc: 0.8333 | LR: 0.001000 | Time: 12.37s
+
+========================================
+          Training Finished
+========================================
+Final Val Acc (Best): 0.8833
+Total Elapsed Time: 0:02:02
+========================================
+skip (done): C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim\sgd_base_s42
+skip (done): C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim\adamw_b_s42
+skip (done): C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim\sgd_base_s100
+skip (done): C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim\adamw_b_s100
+skip (done): C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim\sgd_base_s2026
+skip (done): C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim\adamw_b_s2026
+
+######## seed=7 cfg=sgd_base (SGD head=0.001 body=0.0001) ########
+[s7 sgd_base] Epoch 01/10 | Loss: 0.6346 | TrainAcc: 0.6515 | ValLoss: 0.4909 | ValAcc: 0.7667
+[s7 sgd_base] Epoch 02/10 | Loss: 0.3984 | TrainAcc: 0.8586 | ValLoss: 0.4943 | ValAcc: 0.7000
+[s7 sgd_base] Epoch 03/10 | Loss: 0.2973 | TrainAcc: 0.8737 | ValLoss: 0.4279 | ValAcc: 0.8000
+[s7 sgd_base] Epoch 04/10 | Loss: 0.2407 | TrainAcc: 0.9293 | ValLoss: 0.3253 | ValAcc: 0.8833
+[s7 sgd_base] Epoch 05/10 | Loss: 0.1927 | TrainAcc: 0.9141 | ValLoss: 0.3450 | ValAcc: 0.8667
+[s7 sgd_base] Epoch 06/10 | Loss: 0.1854 | TrainAcc: 0.9293 | ValLoss: 0.5179 | ValAcc: 0.8000
+[s7 sgd_base] Epoch 07/10 | Loss: 0.1159 | TrainAcc: 0.9697 | ValLoss: 0.5399 | ValAcc: 0.7833
+[s7 sgd_base] Epoch 08/10 | Loss: 0.1188 | TrainAcc: 0.9394 | ValLoss: 0.4259 | ValAcc: 0.8167
+[s7 sgd_base] Epoch 09/10 | Loss: 0.0774 | TrainAcc: 0.9798 | ValLoss: 0.4425 | ValAcc: 0.8167
+[s7 sgd_base] Epoch 10/10 | Loss: 0.0714 | TrainAcc: 0.9798 | ValLoss: 0.4408 | ValAcc: 0.8500
+
+######## seed=7 cfg=adamw_b (AdamW head=0.0005 body=5e-05) ########
+[s7 adamw_b] Epoch 01/10 | Loss: 0.5496 | TrainAcc: 0.7172 | ValLoss: 0.4349 | ValAcc: 0.7167
+[s7 adamw_b] Epoch 02/10 | Loss: 0.2189 | TrainAcc: 0.9343 | ValLoss: 0.4932 | ValAcc: 0.7500
+[s7 adamw_b] Epoch 03/10 | Loss: 0.1053 | TrainAcc: 0.9646 | ValLoss: 0.5800 | ValAcc: 0.7333
+[s7 adamw_b] Epoch 04/10 | Loss: 0.0595 | TrainAcc: 0.9697 | ValLoss: 0.5105 | ValAcc: 0.8000
+[s7 adamw_b] Epoch 05/10 | Loss: 0.0753 | TrainAcc: 0.9747 | ValLoss: 0.4165 | ValAcc: 0.8167
+[s7 adamw_b] Epoch 06/10 | Loss: 0.0168 | TrainAcc: 1.0000 | ValLoss: 0.4795 | ValAcc: 0.8167
+[s7 adamw_b] Epoch 07/10 | Loss: 0.0220 | TrainAcc: 0.9899 | ValLoss: 0.3440 | ValAcc: 0.8667
+[s7 adamw_b] Epoch 08/10 | Loss: 0.0166 | TrainAcc: 0.9949 | ValLoss: 0.8469 | ValAcc: 0.7000
+[s7 adamw_b] Epoch 09/10 | Loss: 0.0035 | TrainAcc: 1.0000 | ValLoss: 0.4152 | ValAcc: 0.8333
+[s7 adamw_b] Epoch 10/10 | Loss: 0.0081 | TrainAcc: 0.9949 | ValLoss: 0.6082 | ValAcc: 0.8000
+
+######## seed=777 cfg=sgd_base (SGD head=0.001 body=0.0001) ########
+[s777 sgd_base] Epoch 01/10 | Loss: 0.6627 | TrainAcc: 0.6364 | ValLoss: 0.5243 | ValAcc: 0.7167
+[s777 sgd_base] Epoch 02/10 | Loss: 0.4072 | TrainAcc: 0.8687 | ValLoss: 0.4074 | ValAcc: 0.7833
+[s777 sgd_base] Epoch 03/10 | Loss: 0.2876 | TrainAcc: 0.8838 | ValLoss: 0.3723 | ValAcc: 0.8167
+[s777 sgd_base] Epoch 04/10 | Loss: 0.2714 | TrainAcc: 0.8939 | ValLoss: 0.5356 | ValAcc: 0.7167
+[s777 sgd_base] Epoch 05/10 | Loss: 0.1954 | TrainAcc: 0.9293 | ValLoss: 0.4469 | ValAcc: 0.7500
+[s777 sgd_base] Epoch 06/10 | Loss: 0.1554 | TrainAcc: 0.9444 | ValLoss: 0.4144 | ValAcc: 0.7833
+[s777 sgd_base] Epoch 07/10 | Loss: 0.1423 | TrainAcc: 0.9545 | ValLoss: 0.4164 | ValAcc: 0.8333
+[s777 sgd_base] Epoch 08/10 | Loss: 0.1075 | TrainAcc: 0.9646 | ValLoss: 0.4169 | ValAcc: 0.8167
+[s777 sgd_base] Epoch 09/10 | Loss: 0.1041 | TrainAcc: 0.9646 | ValLoss: 0.4368 | ValAcc: 0.8000
+[s777 sgd_base] Epoch 10/10 | Loss: 0.0793 | TrainAcc: 0.9798 | ValLoss: 0.4283 | ValAcc: 0.7667
+
+######## seed=777 cfg=adamw_b (AdamW head=0.0005 body=5e-05) ########
+[s777 adamw_b] Epoch 01/10 | Loss: 0.5754 | TrainAcc: 0.7071 | ValLoss: 0.4974 | ValAcc: 0.6500
+[s777 adamw_b] Epoch 02/10 | Loss: 0.2122 | TrainAcc: 0.9444 | ValLoss: 0.4540 | ValAcc: 0.6833
+[s777 adamw_b] Epoch 03/10 | Loss: 0.0693 | TrainAcc: 0.9949 | ValLoss: 0.5569 | ValAcc: 0.7333
+[s777 adamw_b] Epoch 04/10 | Loss: 0.0271 | TrainAcc: 0.9949 | ValLoss: 0.5381 | ValAcc: 0.7333
+[s777 adamw_b] Epoch 05/10 | Loss: 0.0097 | TrainAcc: 1.0000 | ValLoss: 0.5318 | ValAcc: 0.7667
+[s777 adamw_b] Epoch 06/10 | Loss: 0.0137 | TrainAcc: 0.9949 | ValLoss: 0.5201 | ValAcc: 0.7833
+[s777 adamw_b] Epoch 07/10 | Loss: 0.0387 | TrainAcc: 0.9899 | ValLoss: 0.8361 | ValAcc: 0.7167
+[s777 adamw_b] Epoch 08/10 | Loss: 0.0406 | TrainAcc: 0.9949 | ValLoss: 0.5200 | ValAcc: 0.7333
+[s777 adamw_b] Epoch 09/10 | Loss: 0.0082 | TrainAcc: 1.0000 | ValLoss: 0.5852 | ValAcc: 0.7500
+[s777 adamw_b] Epoch 10/10 | Loss: 0.0026 | TrainAcc: 1.0000 | ValLoss: 0.4990 | ValAcc: 0.8000
+
+==== 옵티마이저 비교 요약 (convnext_tiny|all, seeds=[42, 100, 2026, 7, 777], 마지막 에폭 val acc) ====
+adamw_b   AdamW head=0.0005 body=5e-05  0.7867 ± 0.0606  0.700 0.767 0.867 0.800 0.800
+sgd_base  SGD   head=0.001 body=0.0001  0.7433 ± 0.0855  0.617 0.717 0.767 0.767 0.850
+sgd_10x   SGD   head=0.01 body=0.001  0.6722 ± 0.0509  0.683 0.617 0.717
+adamw_a   AdamW head=0.0001 body=1e-05  0.6222 ± 0.0255  0.600 0.650 0.617
+saved: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim
