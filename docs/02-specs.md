@@ -12,7 +12,7 @@
 - 공통 설정: SGD momentum 0.9, 새 헤드 lr 0.001, 풀린 층 lr 1e-4, batch 10, 10에폭
 - 최종 점수는 **마지막 에폭 모델**의 val acc. val로 에폭·모델을 고르고 같은 val 점수를 최종 성능으로 쓰지 않는다
 - val이 60장이라 3%p 안쪽 차이는 우연일 수 있다 → seed 반복(분할 seed 포함) mean ± std로 판단
-- 옵티마이저·LR 비교(convnext_tiny|all, 노트북 마지막 셀): SGD/AdamW와 헤드·몸통 lr을 묶어 5설정 x seed 3개, val만 사용. 규칙(결과 전 고정): mean 최고가 기준선(sgd_base)보다 3%p 이상 높을 때만 교체, 1위와 1 std 안이면 기준선에 가까운 쪽
+- 옵티마이저·LR 비교(convnext_tiny|all, 노트북 마지막 셀): SGD/AdamW와 헤드·몸통 lr을 묶어 4설정(sgd_base, sgd_10x, adamw_a, adamw_b) x seed 3개, val만 사용. 튜닝 순서: 옵티마이저·LR → 스케줄러 → 조명·배경 증강 맛보기(효과만 확인) → (LR이 크게 흔들릴 때만 LR 재확인) → 증강 본 비교. 규칙(결과 전 고정): mean 최고가 기준선(sgd_base)보다 3%p 이상 높을 때만 교체, 1위와 1 std 안이면 기준선에 가까운 쪽
 - 모델 선정 규칙(결과 보기 전 고정): mean 최고를 고르되, 1위와 차이가 1 std 안이면 학습 파라미터·추론 ms가 작은 쪽
 
 ## 로그·재현 규칙
