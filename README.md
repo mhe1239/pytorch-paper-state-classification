@@ -13,13 +13,13 @@ src/
 ├── models/
 │   └── paper_transfer_learning.ipynb    # 학습·평가 노트북
 └── log/training.log                     # 학습 로그 (실행 시 생성)
-_docs/
+notes/
 └── setup.md                             # 개발 환경 초기 세팅
 ```
 
 ## 환경 세팅
 
-Windows + PyTorch 환경 구축 방법은 [_docs/setup.md](_docs/setup.md)를 참고하세요.
+Windows + PyTorch 환경 구축 방법은 [notes/setup.md](notes/setup.md)를 참고하세요.
 
 ```powershell
 .\setup.bat

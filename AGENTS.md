@@ -7,11 +7,10 @@
 - 코딩 원칙은 [Andrej Karpathy Skills의 `CLAUDE.md`](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/CLAUDE.md)를 원본으로 삼는다. 구현 전 가정과 선택지를 드러내고, 단순한 해법과 목적에 직접 연결되는 최소 변경을 우선하며, 검증 가능한 성공 기준으로 작업한다
 - 문서 구조와 작업 기록 방식은 [Austin Docs Architecture](https://github.com/EunHyeokJung/austin-docs-architecture)를 원본으로 삼는다. 필요한 프로젝트에서는 `AGENTS.md`, 구조·명세·제품 문서, TODO 색인, 작업 보고서를 코드와 함께 최신 상태로 유지한다.
 - 두 원본은 공통 기준이다. 시스템·개발자·사용자 지시와 프로젝트별 지침이 우선하며, 프로젝트 및 두 원본 외에 없는 문서 구조나 기능을 임의로 추가하지 않는다.
-- 이 저장소의 문서 폴더는 `docs/`다. Austin 구조 문서와 작업 기록은 `docs/`에 저장한다. 환경 세팅 등 기존 문서(`setup.md`, `수정사항.md`)는 `_docs/`에 있으며 그대로 둔다.
 
 ## 이 저장소의 문서 규칙 (docs)
 
-Austin Docs Architecture를 `docs/`에 적용했다(`_docs/`는 환경 세팅 등 기존 문서용이라 건드리지 않는다).
+Austin Docs Architecture를 `docs/`에 적용했다.
 
 - 매 세션 작업 전에 읽는다: `docs/01-folder-architecture.md`, `docs/02-specs.md`, `docs/03-product-plan.md`, `docs/todo/00-todo-list.md`
 - 요청과 관련된 TODO가 있으면 해당 `docs/todo/*.md`를 읽고 사용자에게 먼저 알린 뒤 이번 범위에 함께 반영할지 묻는다. 사용자가 분리를 원하면 건드리지 않는다.

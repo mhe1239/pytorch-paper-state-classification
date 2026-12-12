@@ -7,7 +7,7 @@ root
 ├─ AGENTS.md / CLAUDE.md          # 에이전트 작업 규약 (CLAUDE.md는 AGENTS.md를 가져옴)
 ├─ README.md                      # 프로젝트 소개·실행 방법
 ├─ setup.bat, requirements*.txt   # 환경 세팅
-├─ _docs/                         # 기존 문서: setup.md(환경 세팅), 수정사항.md
+├─ notes/                         # 기존 문서: setup.md(환경 세팅), 수정사항.md
 ├─ docs/                          # ✅ AI 에이전트 컨텍스트 폴더 (Austin Docs Architecture)
 │  ├─ 01-folder-architecture.md
 │  ├─ 02-specs.md
@@ -24,6 +24,6 @@ root
       └─ runs/<시작시각>[_접미사]/        # 실행별 결과: run.json, cm_val.png, curve_*.png
 ```
 
-- `_docs/`(환경 세팅 등 기존 문서)와 `docs/`(에이전트용 맥락·기록)는 역할이 다르다. 새 맥락·기록 문서는 `docs/`에만 둔다.
+- `notes/`(환경 세팅 등 기존 문서)와 `docs/`(에이전트용 맥락·기록)는 역할이 다르다. 새 맥락·기록 문서는 `docs/`에만 둔다.
 - `src/log/runs/`의 실험 묶음 폴더: `<시각>_seeds`(VGG 범위 비교 seed 반복), `<시각>_models`(모델 비교).
 - `venv/`, `pythonlibs/` 중 `torch_lib1` 밖의 파일, `*.pth`는 git에 올리지 않는다(`.gitignore`).
