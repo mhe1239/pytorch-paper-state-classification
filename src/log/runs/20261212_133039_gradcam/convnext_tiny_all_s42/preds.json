@@ -1,0 +1,458 @@
+[
+ {
+  "file": "crumpled\\20261211_175040613.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.9955385327339172
+ },
+ {
+  "file": "crumpled\\20261211_175048297.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.9990830421447754
+ },
+ {
+  "file": "crumpled\\20261211_175050452.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.9952452778816223
+ },
+ {
+  "file": "crumpled\\20261211_175111397.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.981317937374115
+ },
+ {
+  "file": "crumpled\\20261211_175120630.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.8996237516403198
+ },
+ {
+  "file": "crumpled\\20261211_175128185.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.8067913055419922
+ },
+ {
+  "file": "crumpled\\20261211_175133262.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.8835846781730652
+ },
+ {
+  "file": "crumpled\\20261211_192455.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.6406922936439514
+ },
+ {
+  "file": "crumpled\\20261211_192457.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.8312995433807373
+ },
+ {
+  "file": "crumpled\\20261211_192500.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.6242218613624573
+ },
+ {
+  "file": "crumpled\\20261211_192504.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.45874154567718506
+ },
+ {
+  "file": "crumpled\\20261211_192505.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.5920654535293579
+ },
+ {
+  "file": "crumpled\\20261211_192519.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.26751604676246643
+ },
+ {
+  "file": "crumpled\\20261211_192523.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.7957038283348083
+ },
+ {
+  "file": "crumpled\\20261211_192525.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.3229742646217346
+ },
+ {
+  "file": "crumpled\\20261211_192531.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.4618830978870392
+ },
+ {
+  "file": "crumpled\\20261211_192532.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.5968881249427795
+ },
+ {
+  "file": "crumpled\\20261211_192533.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.3420291244983673
+ },
+ {
+  "file": "crumpled\\20261211_192534.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.27091872692108154
+ },
+ {
+  "file": "crumpled\\20261211_192541.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.8230682611465454
+ },
+ {
+  "file": "crumpled\\20261211_192543.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.647375762462616
+ },
+ {
+  "file": "crumpled\\20261211_192545.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.9345879554748535
+ },
+ {
+  "file": "crumpled\\20261211_192548.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.8381444215774536
+ },
+ {
+  "file": "crumpled\\20261211_192550.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.9071444869041443
+ },
+ {
+  "file": "crumpled\\20261211_192551.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.8852153420448303
+ },
+ {
+  "file": "crumpled\\20261211_192610.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.17132902145385742
+ },
+ {
+  "file": "crumpled\\20261211_192612.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.05170706287026405
+ },
+ {
+  "file": "crumpled\\20261211_192613.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.5282166004180908
+ },
+ {
+  "file": "crumpled\\20261211_192616.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.21582385897636414
+ },
+ {
+  "file": "crumpled\\20261211_192618.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.05039061978459358
+ },
+ {
+  "file": "crumpled\\20261211_192627.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.19397248327732086
+ },
+ {
+  "file": "crumpled\\20261211_192654.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.7762107253074646
+ },
+ {
+  "file": "crumpled\\20261211_192656.jpg",
+  "true": "crumpled",
+  "pred": "flat",
+  "p_crumpled": 0.4430358409881592
+ },
+ {
+  "file": "crumpled\\20261211_192729.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.9303492903709412
+ },
+ {
+  "file": "crumpled\\20261211_192731.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.9823994636535645
+ },
+ {
+  "file": "crumpled\\20261211_192733.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.9071465134620667
+ },
+ {
+  "file": "crumpled\\20261211_192735.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.9669970870018005
+ },
+ {
+  "file": "crumpled\\20261211_192737.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.9775767922401428
+ },
+ {
+  "file": "crumpled\\20261211_192754.jpg",
+  "true": "crumpled",
+  "pred": "crumpled",
+  "p_crumpled": 0.8349552750587463
+ },
+ {
+  "file": "flat\\20261211_175150439.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.0416918620467186
+ },
+ {
+  "file": "flat\\20261211_175152959.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.008151018992066383
+ },
+ {
+  "file": "flat\\20261211_175156873.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.02563541755080223
+ },
+ {
+  "file": "flat\\20261211_175210502.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.06832726299762726
+ },
+ {
+  "file": "flat\\20261211_175220243.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.026482434943318367
+ },
+ {
+  "file": "flat\\20261211_175227285.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.059537991881370544
+ },
+ {
+  "file": "flat\\20261211_175244261.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.007993063889443874
+ },
+ {
+  "file": "flat\\20261211_175252802.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.030563203617930412
+ },
+ {
+  "file": "flat\\20261211_175254350.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.015318872407078743
+ },
+ {
+  "file": "flat\\20261211_175255903.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.018105171620845795
+ },
+ {
+  "file": "flat\\20261211_175258531.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.02705572545528412
+ },
+ {
+  "file": "flat\\20261211_175300984.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.02661408670246601
+ },
+ {
+  "file": "flat\\20261211_175303426.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.0056679160334169865
+ },
+ {
+  "file": "flat\\20261211_175309406.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.008569363504648209
+ },
+ {
+  "file": "flat\\20261211_175311933.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.14473892748355865
+ },
+ {
+  "file": "flat\\20261211_175314626.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.048153575509786606
+ },
+ {
+  "file": "flat\\20261211_175333784.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.004890348296612501
+ },
+ {
+  "file": "flat\\20261211_175338266.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.003565265331417322
+ },
+ {
+  "file": "flat\\20261211_175342287.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.0156280305236578
+ },
+ {
+  "file": "flat\\20261211_175346588.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.004239812958985567
+ },
+ {
+  "file": "flat\\20261211_175349997.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.0015946021303534508
+ },
+ {
+  "file": "flat\\20261211_175353247.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.0007254102965816855
+ },
+ {
+  "file": "flat\\20261211_175418902.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.0058129094541072845
+ },
+ {
+  "file": "flat\\20261211_175421955.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.03263261914253235
+ },
+ {
+  "file": "flat\\20261211_175426612.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.01335769984871149
+ },
+ {
+  "file": "flat\\20261211_175430368.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.0011103400029242039
+ },
+ {
+  "file": "flat\\20261211_175432286.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.014718972146511078
+ },
+ {
+  "file": "flat\\20261211_175434318.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.0026471309829503298
+ },
+ {
+  "file": "flat\\20261211_175459502.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.3016541302204132
+ },
+ {
+  "file": "flat\\20261211_175501208.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.12076109647750854
+ },
+ {
+  "file": "flat\\20261211_175503461.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.23439756035804749
+ },
+ {
+  "file": "flat\\20261211_175514234.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.45258525013923645
+ },
+ {
+  "file": "flat\\20261211_175516980.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.2581845819950104
+ },
+ {
+  "file": "flat\\20261211_175536027.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.19700929522514343
+ },
+ {
+  "file": "flat\\20261211_175538718.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.46973490715026855
+ },
+ {
+  "file": "flat\\20261211_175548832.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.1832723319530487
+ },
+ {
+  "file": "flat\\20261211_175558297.jpg",
+  "true": "flat",
+  "pred": "flat",
+  "p_crumpled": 0.08889754116535187
+ }
+]

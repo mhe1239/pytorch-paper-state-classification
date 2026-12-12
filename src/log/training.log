@@ -1106,3 +1106,19 @@ Total Elapsed Time: 0:02:01
 
 ==== test 요약 (convnext_tiny|all) 0.8465 ± 0.0331  [0.8421052631578947, 0.8157894736842105, 0.881578947368421] ====
 saved: c:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_125618_final_test
+[s42] test acc=0.8421  오분류 12장
+[s100] test acc=0.9474  오분류 4장
+[s2026] test acc=0.7763  오분류 17장
+
+여러 seed에서 반복 오분류된 사진:
+  crumpled\20261211_192612.jpg  seeds=[42, 100, 2026]
+  crumpled\20261211_192618.jpg  seeds=[42, 100, 2026]
+  crumpled\20261211_192504.jpg  seeds=[42, 2026]
+  crumpled\20261211_192519.jpg  seeds=[42, 2026]
+  crumpled\20261211_192525.jpg  seeds=[42, 2026]
+  crumpled\20261211_192533.jpg  seeds=[42, 100]
+  crumpled\20261211_192610.jpg  seeds=[42, 2026]
+  crumpled\20261211_192616.jpg  seeds=[42, 2026]
+  crumpled\20261211_192627.jpg  seeds=[42, 2026]
+  flat\20261211_175538718.jpg  seeds=[100, 2026]
+saved: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_133039_gradcam
