@@ -6,7 +6,7 @@
 - 진행 시점: 모델 선정 후
 
 ## 목표
-- (우선) test 오분류 이미지 Grad-CAM으로 시간대·조명 단서 의존 여부 확인(seed 100에서 crumpled 14장 오분류)
+- (셀 추가됨, GPU에서 실행 필요) test 오분류 이미지 Grad-CAM으로 시간대·조명 단서 의존 여부 확인(seed 100에서 crumpled 14장 오분류)
 - 정확도 외 지표 비교, Grad-CAM, 증강 ablation, 불확실(reject) 임계값, 분포 밖 테스트
 - 관찰: 모든 범위에서 crumpled recall이 0.67~0.77로 낮음(데이터·분할 문제 가능성)
 
