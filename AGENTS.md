@@ -7,7 +7,7 @@
 - 코딩 원칙은 [Andrej Karpathy Skills의 `CLAUDE.md`](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/CLAUDE.md)를 원본으로 삼는다. 구현 전 가정과 선택지를 드러내고, 단순한 해법과 목적에 직접 연결되는 최소 변경을 우선하며, 검증 가능한 성공 기준으로 작업한다
 - 문서 구조와 작업 기록 방식은 [Austin Docs Architecture](https://github.com/EunHyeokJung/austin-docs-architecture)를 원본으로 삼는다. 필요한 프로젝트에서는 `AGENTS.md`, 구조·명세·제품 문서, TODO 색인, 작업 보고서를 코드와 함께 최신 상태로 유지한다.
 - 두 원본은 공통 기준이다. 시스템·개발자·사용자 지시와 프로젝트별 지침이 우선하며, 프로젝트 및 두 원본 외에 없는 문서 구조나 기능을 임의로 추가하지 않는다.
-- 
+- 이 저장소의 문서 폴더는 `_docs/`다. 문서와 작업 기록은 `docs/`가 아니라 `_docs/`에 저장한다.
 ## 작업 원칙
 
 - 편집 전에 요청을 이해하고 성공 기준을 정한다.
