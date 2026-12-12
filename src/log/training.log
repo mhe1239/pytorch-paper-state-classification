@@ -1705,3 +1705,389 @@ jit            0.7500 ± 0.0500  0.750 0.700 0.800
 jit_gray_blur  0.7333 ± 0.0928  0.633 0.817 0.750
 판정: base 유지 (효과 없음)
 saved: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_150300_aug
+================ Training Started (2026-12-12 15:41:19) ================
+Data Split - Train: 198, Val: 60
+==================================================
+                 [ HYPERPARAMETERS ]
+Model: VGG-19-BN (pretrained, frozen, classifier[6] only), Optimizer: SGD, LR: 0.001, Momentum: 0.9, Batch: 10, Epochs: 1~10, ValPerClass: 30, Device: cuda:0
+==================================================
+
+--- Epoch 01 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.6269
+  [Iter 010/20] Current Batch Loss: 0.7154
+  [Iter 015/20] Current Batch Loss: 0.6632
+  [Iter 020/20] Current Batch Loss: 0.3936
+Epoch 01/10 | Loss: 0.6061 | TrainAcc: 0.6465 | ValLoss: 0.5069 | ValAcc: 0.7333 | LR: 0.001000 | Time: 12.58s
+  [Best] New Record! Val Acc: 0.7333 (Previous: 0.0000)
+
+--- Epoch 02 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.3365
+  [Iter 010/20] Current Batch Loss: 0.7244
+  [Iter 015/20] Current Batch Loss: 0.3042
+  [Iter 020/20] Current Batch Loss: 0.3663
+Epoch 02/10 | Loss: 0.4528 | TrainAcc: 0.8283 | ValLoss: 0.3765 | ValAcc: 0.8833 | LR: 0.001000 | Time: 12.16s
+  [Best] New Record! Val Acc: 0.8833 (Previous: 0.7333)
+
+--- Epoch 03 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.2310
+  [Iter 010/20] Current Batch Loss: 0.2555
+  [Iter 015/20] Current Batch Loss: 0.4193
+  [Iter 020/20] Current Batch Loss: 0.3102
+Epoch 03/10 | Loss: 0.3644 | TrainAcc: 0.8434 | ValLoss: 0.4493 | ValAcc: 0.7000 | LR: 0.001000 | Time: 12.19s
+
+--- Epoch 04 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.4136
+  [Iter 010/20] Current Batch Loss: 0.2054
+  [Iter 015/20] Current Batch Loss: 0.6579
+  [Iter 020/20] Current Batch Loss: 0.3637
+Epoch 04/10 | Loss: 0.3920 | TrainAcc: 0.8333 | ValLoss: 0.4371 | ValAcc: 0.7333 | LR: 0.001000 | Time: 12.03s
+
+--- Epoch 05 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.3951
+  [Iter 010/20] Current Batch Loss: 0.1672
+  [Iter 015/20] Current Batch Loss: 0.1409
+  [Iter 020/20] Current Batch Loss: 0.4773
+Epoch 05/10 | Loss: 0.3831 | TrainAcc: 0.8232 | ValLoss: 0.4185 | ValAcc: 0.7333 | LR: 0.001000 | Time: 12.31s
+
+--- Epoch 06 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.4588
+  [Iter 010/20] Current Batch Loss: 0.4800
+  [Iter 015/20] Current Batch Loss: 0.2437
+  [Iter 020/20] Current Batch Loss: 0.2227
+Epoch 06/10 | Loss: 0.3309 | TrainAcc: 0.8485 | ValLoss: 0.3809 | ValAcc: 0.8333 | LR: 0.001000 | Time: 12.24s
+
+--- Epoch 07 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.4607
+  [Iter 010/20] Current Batch Loss: 0.2834
+  [Iter 015/20] Current Batch Loss: 0.1330
+  [Iter 020/20] Current Batch Loss: 0.0880
+Epoch 07/10 | Loss: 0.2939 | TrainAcc: 0.8788 | ValLoss: 0.4238 | ValAcc: 0.7667 | LR: 0.001000 | Time: 12.34s
+
+--- Epoch 08 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.3236
+  [Iter 010/20] Current Batch Loss: 0.2808
+  [Iter 015/20] Current Batch Loss: 0.3108
+  [Iter 020/20] Current Batch Loss: 0.2583
+Epoch 08/10 | Loss: 0.2991 | TrainAcc: 0.8838 | ValLoss: 0.3324 | ValAcc: 0.8833 | LR: 0.001000 | Time: 12.11s
+
+--- Epoch 09 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.2053
+  [Iter 010/20] Current Batch Loss: 0.4233
+  [Iter 015/20] Current Batch Loss: 0.2623
+  [Iter 020/20] Current Batch Loss: 0.3985
+Epoch 09/10 | Loss: 0.3462 | TrainAcc: 0.8485 | ValLoss: 0.6184 | ValAcc: 0.6167 | LR: 0.001000 | Time: 12.01s
+
+--- Epoch 10 / 10 ---
+  [Iter 005/20] Current Batch Loss: 1.3216
+  [Iter 010/20] Current Batch Loss: 0.2696
+  [Iter 015/20] Current Batch Loss: 0.3519
+  [Iter 020/20] Current Batch Loss: 0.5039
+Epoch 10/10 | Loss: 0.4341 | TrainAcc: 0.8232 | ValLoss: 0.3365 | ValAcc: 0.8333 | LR: 0.001000 | Time: 12.17s
+
+========================================
+          Training Finished
+========================================
+Final Val Acc (Best): 0.8833
+Total Elapsed Time: 0:02:02
+========================================
+
+######## seed=42 model=mobilenet_v3_small cfg=sgd_base params=1,519,906 ########
+[s42 mobilenet_v3_small sgd_base] Epoch 01/10 | Loss: 0.7256 | TrainAcc: 0.4899 | ValLoss: 0.6225 | ValAcc: 0.6667
+[s42 mobilenet_v3_small sgd_base] Epoch 02/10 | Loss: 0.5632 | TrainAcc: 0.7071 | ValLoss: 0.5785 | ValAcc: 0.7000
+[s42 mobilenet_v3_small sgd_base] Epoch 03/10 | Loss: 0.4945 | TrainAcc: 0.7828 | ValLoss: 0.5395 | ValAcc: 0.7667
+[s42 mobilenet_v3_small sgd_base] Epoch 04/10 | Loss: 0.4741 | TrainAcc: 0.8081 | ValLoss: 0.5249 | ValAcc: 0.8000
+[s42 mobilenet_v3_small sgd_base] Epoch 05/10 | Loss: 0.4181 | TrainAcc: 0.8333 | ValLoss: 0.5262 | ValAcc: 0.7667
+[s42 mobilenet_v3_small sgd_base] Epoch 06/10 | Loss: 0.3970 | TrainAcc: 0.8434 | ValLoss: 0.5403 | ValAcc: 0.7167
+[s42 mobilenet_v3_small sgd_base] Epoch 07/10 | Loss: 0.3575 | TrainAcc: 0.8687 | ValLoss: 0.5473 | ValAcc: 0.7500
+[s42 mobilenet_v3_small sgd_base] Epoch 08/10 | Loss: 0.3617 | TrainAcc: 0.8788 | ValLoss: 0.5512 | ValAcc: 0.7333
+[s42 mobilenet_v3_small sgd_base] Epoch 09/10 | Loss: 0.3184 | TrainAcc: 0.9040 | ValLoss: 0.5630 | ValAcc: 0.7333
+[s42 mobilenet_v3_small sgd_base] Epoch 10/10 | Loss: 0.3000 | TrainAcc: 0.8939 | ValLoss: 0.5649 | ValAcc: 0.7333
+
+######## seed=42 model=mobilenet_v3_small cfg=adamw_b params=1,519,906 ########
+[s42 mobilenet_v3_small adamw_b] Epoch 01/10 | Loss: 0.6820 | TrainAcc: 0.5556 | ValLoss: 0.6077 | ValAcc: 0.6667
+[s42 mobilenet_v3_small adamw_b] Epoch 02/10 | Loss: 0.5099 | TrainAcc: 0.7576 | ValLoss: 0.5653 | ValAcc: 0.7500
+[s42 mobilenet_v3_small adamw_b] Epoch 03/10 | Loss: 0.4397 | TrainAcc: 0.8182 | ValLoss: 0.5308 | ValAcc: 0.7667
+[s42 mobilenet_v3_small adamw_b] Epoch 04/10 | Loss: 0.4057 | TrainAcc: 0.8586 | ValLoss: 0.4956 | ValAcc: 0.7833
+[s42 mobilenet_v3_small adamw_b] Epoch 05/10 | Loss: 0.3376 | TrainAcc: 0.8687 | ValLoss: 0.4914 | ValAcc: 0.7833
+[s42 mobilenet_v3_small adamw_b] Epoch 06/10 | Loss: 0.2900 | TrainAcc: 0.8788 | ValLoss: 0.5124 | ValAcc: 0.7167
+[s42 mobilenet_v3_small adamw_b] Epoch 07/10 | Loss: 0.2358 | TrainAcc: 0.9040 | ValLoss: 0.4877 | ValAcc: 0.7167
+[s42 mobilenet_v3_small adamw_b] Epoch 08/10 | Loss: 0.2414 | TrainAcc: 0.9293 | ValLoss: 0.5143 | ValAcc: 0.7000
+[s42 mobilenet_v3_small adamw_b] Epoch 09/10 | Loss: 0.1850 | TrainAcc: 0.9394 | ValLoss: 0.5415 | ValAcc: 0.7000
+[s42 mobilenet_v3_small adamw_b] Epoch 10/10 | Loss: 0.1578 | TrainAcc: 0.9545 | ValLoss: 0.5474 | ValAcc: 0.6833
+
+######## seed=42 model=mobilenet_v3_large cfg=sgd_base params=4,204,594 ########
+[s42 mobilenet_v3_large sgd_base] Epoch 01/10 | Loss: 0.6673 | TrainAcc: 0.6061 | ValLoss: 0.6307 | ValAcc: 0.7333
+[s42 mobilenet_v3_large sgd_base] Epoch 02/10 | Loss: 0.5523 | TrainAcc: 0.7879 | ValLoss: 0.5623 | ValAcc: 0.8167
+[s42 mobilenet_v3_large sgd_base] Epoch 03/10 | Loss: 0.5381 | TrainAcc: 0.8030 | ValLoss: 0.5189 | ValAcc: 0.8667
+[s42 mobilenet_v3_large sgd_base] Epoch 04/10 | Loss: 0.4590 | TrainAcc: 0.8434 | ValLoss: 0.4996 | ValAcc: 0.8167
+[s42 mobilenet_v3_large sgd_base] Epoch 05/10 | Loss: 0.4386 | TrainAcc: 0.8333 | ValLoss: 0.4706 | ValAcc: 0.8333
+[s42 mobilenet_v3_large sgd_base] Epoch 06/10 | Loss: 0.3711 | TrainAcc: 0.8889 | ValLoss: 0.4525 | ValAcc: 0.8333
+[s42 mobilenet_v3_large sgd_base] Epoch 07/10 | Loss: 0.4390 | TrainAcc: 0.7828 | ValLoss: 0.4438 | ValAcc: 0.8500
+[s42 mobilenet_v3_large sgd_base] Epoch 08/10 | Loss: 0.3674 | TrainAcc: 0.8737 | ValLoss: 0.4308 | ValAcc: 0.8167
+[s42 mobilenet_v3_large sgd_base] Epoch 09/10 | Loss: 0.3573 | TrainAcc: 0.8838 | ValLoss: 0.4239 | ValAcc: 0.8167
+[s42 mobilenet_v3_large sgd_base] Epoch 10/10 | Loss: 0.2957 | TrainAcc: 0.9192 | ValLoss: 0.4162 | ValAcc: 0.8167
+
+######## seed=42 model=mobilenet_v3_large cfg=adamw_b params=4,204,594 ########
+[s42 mobilenet_v3_large adamw_b] Epoch 01/10 | Loss: 0.5934 | TrainAcc: 0.6869 | ValLoss: 0.5624 | ValAcc: 0.7667
+[s42 mobilenet_v3_large adamw_b] Epoch 02/10 | Loss: 0.3975 | TrainAcc: 0.8384 | ValLoss: 0.4751 | ValAcc: 0.8167
+[s42 mobilenet_v3_large adamw_b] Epoch 03/10 | Loss: 0.3702 | TrainAcc: 0.8384 | ValLoss: 0.4376 | ValAcc: 0.7833
+[s42 mobilenet_v3_large adamw_b] Epoch 04/10 | Loss: 0.2504 | TrainAcc: 0.9192 | ValLoss: 0.4225 | ValAcc: 0.7333
+[s42 mobilenet_v3_large adamw_b] Epoch 05/10 | Loss: 0.2199 | TrainAcc: 0.9242 | ValLoss: 0.3662 | ValAcc: 0.8167
+[s42 mobilenet_v3_large adamw_b] Epoch 06/10 | Loss: 0.1336 | TrainAcc: 0.9646 | ValLoss: 0.4076 | ValAcc: 0.7500
+[s42 mobilenet_v3_large adamw_b] Epoch 07/10 | Loss: 0.2237 | TrainAcc: 0.8889 | ValLoss: 0.3527 | ValAcc: 0.8000
+[s42 mobilenet_v3_large adamw_b] Epoch 08/10 | Loss: 0.0954 | TrainAcc: 0.9596 | ValLoss: 0.3459 | ValAcc: 0.8167
+[s42 mobilenet_v3_large adamw_b] Epoch 09/10 | Loss: 0.1240 | TrainAcc: 0.9495 | ValLoss: 0.3869 | ValAcc: 0.8500
+[s42 mobilenet_v3_large adamw_b] Epoch 10/10 | Loss: 0.0421 | TrainAcc: 0.9899 | ValLoss: 0.3522 | ValAcc: 0.8333
+
+######## seed=42 model=efficientnet_b0 cfg=sgd_base params=4,010,110 ########
+[s42 efficientnet_b0 sgd_base] Epoch 01/10 | Loss: 0.6737 | TrainAcc: 0.5808 | ValLoss: 0.6512 | ValAcc: 0.6167
+[s42 efficientnet_b0 sgd_base] Epoch 02/10 | Loss: 0.5985 | TrainAcc: 0.6818 | ValLoss: 0.6174 | ValAcc: 0.6667
+[s42 efficientnet_b0 sgd_base] Epoch 03/10 | Loss: 0.5538 | TrainAcc: 0.7374 | ValLoss: 0.5756 | ValAcc: 0.7167
+[s42 efficientnet_b0 sgd_base] Epoch 04/10 | Loss: 0.5118 | TrainAcc: 0.7677 | ValLoss: 0.5735 | ValAcc: 0.7000
+[s42 efficientnet_b0 sgd_base] Epoch 05/10 | Loss: 0.4549 | TrainAcc: 0.8434 | ValLoss: 0.5537 | ValAcc: 0.6833
+[s42 efficientnet_b0 sgd_base] Epoch 06/10 | Loss: 0.4372 | TrainAcc: 0.8283 | ValLoss: 0.5433 | ValAcc: 0.6667
+[s42 efficientnet_b0 sgd_base] Epoch 07/10 | Loss: 0.4144 | TrainAcc: 0.8838 | ValLoss: 0.5341 | ValAcc: 0.6833
+[s42 efficientnet_b0 sgd_base] Epoch 08/10 | Loss: 0.4039 | TrainAcc: 0.8333 | ValLoss: 0.5193 | ValAcc: 0.6833
+[s42 efficientnet_b0 sgd_base] Epoch 09/10 | Loss: 0.3725 | TrainAcc: 0.8687 | ValLoss: 0.5228 | ValAcc: 0.7333
+[s42 efficientnet_b0 sgd_base] Epoch 10/10 | Loss: 0.3782 | TrainAcc: 0.8384 | ValLoss: 0.5071 | ValAcc: 0.7000
+
+######## seed=42 model=efficientnet_b0 cfg=adamw_b params=4,010,110 ########
+[s42 efficientnet_b0 adamw_b] Epoch 01/10 | Loss: 0.6394 | TrainAcc: 0.6111 | ValLoss: 0.6028 | ValAcc: 0.6833
+[s42 efficientnet_b0 adamw_b] Epoch 02/10 | Loss: 0.4911 | TrainAcc: 0.7778 | ValLoss: 0.5440 | ValAcc: 0.7167
+[s42 efficientnet_b0 adamw_b] Epoch 03/10 | Loss: 0.4040 | TrainAcc: 0.8586 | ValLoss: 0.4706 | ValAcc: 0.7167
+[s42 efficientnet_b0 adamw_b] Epoch 04/10 | Loss: 0.3113 | TrainAcc: 0.8939 | ValLoss: 0.4559 | ValAcc: 0.7500
+[s42 efficientnet_b0 adamw_b] Epoch 05/10 | Loss: 0.2305 | TrainAcc: 0.9242 | ValLoss: 0.4667 | ValAcc: 0.7000
+[s42 efficientnet_b0 adamw_b] Epoch 06/10 | Loss: 0.1865 | TrainAcc: 0.9495 | ValLoss: 0.4754 | ValAcc: 0.6833
+[s42 efficientnet_b0 adamw_b] Epoch 07/10 | Loss: 0.1950 | TrainAcc: 0.9343 | ValLoss: 0.4530 | ValAcc: 0.7167
+[s42 efficientnet_b0 adamw_b] Epoch 08/10 | Loss: 0.1375 | TrainAcc: 0.9646 | ValLoss: 0.4954 | ValAcc: 0.7167
+[s42 efficientnet_b0 adamw_b] Epoch 09/10 | Loss: 0.1017 | TrainAcc: 0.9798 | ValLoss: 0.4482 | ValAcc: 0.7333
+[s42 efficientnet_b0 adamw_b] Epoch 10/10 | Loss: 0.1571 | TrainAcc: 0.9444 | ValLoss: 0.4553 | ValAcc: 0.7500
+
+######## seed=42 model=regnet_y_400mf cfg=sgd_base params=3,904,026 ########
+[s42 regnet_y_400mf sgd_base] Epoch 01/10 | Loss: 0.6880 | TrainAcc: 0.5808 | ValLoss: 0.6254 | ValAcc: 0.7000
+[s42 regnet_y_400mf sgd_base] Epoch 02/10 | Loss: 0.6234 | TrainAcc: 0.6818 | ValLoss: 0.5579 | ValAcc: 0.7333
+[s42 regnet_y_400mf sgd_base] Epoch 03/10 | Loss: 0.5033 | TrainAcc: 0.7475 | ValLoss: 0.4952 | ValAcc: 0.8000
+[s42 regnet_y_400mf sgd_base] Epoch 04/10 | Loss: 0.4453 | TrainAcc: 0.7879 | ValLoss: 0.4859 | ValAcc: 0.7667
+[s42 regnet_y_400mf sgd_base] Epoch 05/10 | Loss: 0.3980 | TrainAcc: 0.8586 | ValLoss: 0.4804 | ValAcc: 0.7667
+[s42 regnet_y_400mf sgd_base] Epoch 06/10 | Loss: 0.3834 | TrainAcc: 0.8535 | ValLoss: 0.4398 | ValAcc: 0.8167
+[s42 regnet_y_400mf sgd_base] Epoch 07/10 | Loss: 0.4087 | TrainAcc: 0.8131 | ValLoss: 0.4442 | ValAcc: 0.8167
+[s42 regnet_y_400mf sgd_base] Epoch 08/10 | Loss: 0.3549 | TrainAcc: 0.8333 | ValLoss: 0.4541 | ValAcc: 0.7833
+[s42 regnet_y_400mf sgd_base] Epoch 09/10 | Loss: 0.3737 | TrainAcc: 0.8081 | ValLoss: 0.4498 | ValAcc: 0.8000
+[s42 regnet_y_400mf sgd_base] Epoch 10/10 | Loss: 0.2879 | TrainAcc: 0.9040 | ValLoss: 0.4188 | ValAcc: 0.8000
+
+######## seed=42 model=regnet_y_400mf cfg=adamw_b params=3,904,026 ########
+[s42 regnet_y_400mf adamw_b] Epoch 01/10 | Loss: 0.6347 | TrainAcc: 0.6111 | ValLoss: 0.6196 | ValAcc: 0.6167
+[s42 regnet_y_400mf adamw_b] Epoch 02/10 | Loss: 0.5152 | TrainAcc: 0.8081 | ValLoss: 0.5182 | ValAcc: 0.7500
+[s42 regnet_y_400mf adamw_b] Epoch 03/10 | Loss: 0.4227 | TrainAcc: 0.8535 | ValLoss: 0.4856 | ValAcc: 0.7500
+[s42 regnet_y_400mf adamw_b] Epoch 04/10 | Loss: 0.3327 | TrainAcc: 0.8788 | ValLoss: 0.4488 | ValAcc: 0.7667
+[s42 regnet_y_400mf adamw_b] Epoch 05/10 | Loss: 0.2508 | TrainAcc: 0.9091 | ValLoss: 0.4308 | ValAcc: 0.8000
+[s42 regnet_y_400mf adamw_b] Epoch 06/10 | Loss: 0.2072 | TrainAcc: 0.9394 | ValLoss: 0.3928 | ValAcc: 0.8167
+[s42 regnet_y_400mf adamw_b] Epoch 07/10 | Loss: 0.1862 | TrainAcc: 0.9343 | ValLoss: 0.3814 | ValAcc: 0.7833
+[s42 regnet_y_400mf adamw_b] Epoch 08/10 | Loss: 0.2134 | TrainAcc: 0.8939 | ValLoss: 0.3839 | ValAcc: 0.7833
+[s42 regnet_y_400mf adamw_b] Epoch 09/10 | Loss: 0.1325 | TrainAcc: 0.9545 | ValLoss: 0.4640 | ValAcc: 0.7667
+[s42 regnet_y_400mf adamw_b] Epoch 10/10 | Loss: 0.0730 | TrainAcc: 0.9848 | ValLoss: 0.4175 | ValAcc: 0.7833
+
+######## seed=100 model=mobilenet_v3_small cfg=sgd_base params=1,519,906 ########
+[s100 mobilenet_v3_small sgd_base] Epoch 01/10 | Loss: 0.6595 | TrainAcc: 0.6061 | ValLoss: 0.6305 | ValAcc: 0.6333
+[s100 mobilenet_v3_small sgd_base] Epoch 02/10 | Loss: 0.5141 | TrainAcc: 0.8081 | ValLoss: 0.6147 | ValAcc: 0.6667
+[s100 mobilenet_v3_small sgd_base] Epoch 03/10 | Loss: 0.4727 | TrainAcc: 0.8081 | ValLoss: 0.6089 | ValAcc: 0.6833
+[s100 mobilenet_v3_small sgd_base] Epoch 04/10 | Loss: 0.3939 | TrainAcc: 0.8636 | ValLoss: 0.6090 | ValAcc: 0.7000
+[s100 mobilenet_v3_small sgd_base] Epoch 05/10 | Loss: 0.4213 | TrainAcc: 0.7929 | ValLoss: 0.6163 | ValAcc: 0.6833
+[s100 mobilenet_v3_small sgd_base] Epoch 06/10 | Loss: 0.3513 | TrainAcc: 0.9091 | ValLoss: 0.6135 | ValAcc: 0.6667
+[s100 mobilenet_v3_small sgd_base] Epoch 07/10 | Loss: 0.3417 | TrainAcc: 0.8939 | ValLoss: 0.6018 | ValAcc: 0.7000
+[s100 mobilenet_v3_small sgd_base] Epoch 08/10 | Loss: 0.3132 | TrainAcc: 0.8990 | ValLoss: 0.6060 | ValAcc: 0.6667
+[s100 mobilenet_v3_small sgd_base] Epoch 09/10 | Loss: 0.3174 | TrainAcc: 0.8939 | ValLoss: 0.5981 | ValAcc: 0.6833
+[s100 mobilenet_v3_small sgd_base] Epoch 10/10 | Loss: 0.3168 | TrainAcc: 0.8485 | ValLoss: 0.5906 | ValAcc: 0.7167
+
+######## seed=100 model=mobilenet_v3_small cfg=adamw_b params=1,519,906 ########
+[s100 mobilenet_v3_small adamw_b] Epoch 01/10 | Loss: 0.6127 | TrainAcc: 0.6515 | ValLoss: 0.6061 | ValAcc: 0.7167
+[s100 mobilenet_v3_small adamw_b] Epoch 02/10 | Loss: 0.4427 | TrainAcc: 0.8485 | ValLoss: 0.5902 | ValAcc: 0.7333
+[s100 mobilenet_v3_small adamw_b] Epoch 03/10 | Loss: 0.3954 | TrainAcc: 0.8384 | ValLoss: 0.5932 | ValAcc: 0.7000
+[s100 mobilenet_v3_small adamw_b] Epoch 04/10 | Loss: 0.3057 | TrainAcc: 0.8788 | ValLoss: 0.6201 | ValAcc: 0.6833
+[s100 mobilenet_v3_small adamw_b] Epoch 05/10 | Loss: 0.3257 | TrainAcc: 0.8384 | ValLoss: 0.6568 | ValAcc: 0.7000
+[s100 mobilenet_v3_small adamw_b] Epoch 06/10 | Loss: 0.2359 | TrainAcc: 0.9192 | ValLoss: 0.6699 | ValAcc: 0.6667
+[s100 mobilenet_v3_small adamw_b] Epoch 07/10 | Loss: 0.2019 | TrainAcc: 0.9394 | ValLoss: 0.6644 | ValAcc: 0.6833
+[s100 mobilenet_v3_small adamw_b] Epoch 08/10 | Loss: 0.1797 | TrainAcc: 0.9293 | ValLoss: 0.7652 | ValAcc: 0.6000
+[s100 mobilenet_v3_small adamw_b] Epoch 09/10 | Loss: 0.1698 | TrainAcc: 0.9343 | ValLoss: 0.7417 | ValAcc: 0.6333
+[s100 mobilenet_v3_small adamw_b] Epoch 10/10 | Loss: 0.1955 | TrainAcc: 0.9242 | ValLoss: 0.7468 | ValAcc: 0.6333
+
+######## seed=100 model=mobilenet_v3_large cfg=sgd_base params=4,204,594 ########
+[s100 mobilenet_v3_large sgd_base] Epoch 01/10 | Loss: 0.6644 | TrainAcc: 0.6162 | ValLoss: 0.6480 | ValAcc: 0.6667
+[s100 mobilenet_v3_large sgd_base] Epoch 02/10 | Loss: 0.5834 | TrainAcc: 0.7424 | ValLoss: 0.5839 | ValAcc: 0.7833
+[s100 mobilenet_v3_large sgd_base] Epoch 03/10 | Loss: 0.5030 | TrainAcc: 0.8131 | ValLoss: 0.5346 | ValAcc: 0.8000
+[s100 mobilenet_v3_large sgd_base] Epoch 04/10 | Loss: 0.4784 | TrainAcc: 0.8081 | ValLoss: 0.5003 | ValAcc: 0.7833
+[s100 mobilenet_v3_large sgd_base] Epoch 05/10 | Loss: 0.4266 | TrainAcc: 0.8586 | ValLoss: 0.4691 | ValAcc: 0.8167
+[s100 mobilenet_v3_large sgd_base] Epoch 06/10 | Loss: 0.4205 | TrainAcc: 0.8384 | ValLoss: 0.4500 | ValAcc: 0.8167
+[s100 mobilenet_v3_large sgd_base] Epoch 07/10 | Loss: 0.3832 | TrainAcc: 0.8485 | ValLoss: 0.4395 | ValAcc: 0.8167
+[s100 mobilenet_v3_large sgd_base] Epoch 08/10 | Loss: 0.3695 | TrainAcc: 0.8586 | ValLoss: 0.4354 | ValAcc: 0.8000
+[s100 mobilenet_v3_large sgd_base] Epoch 09/10 | Loss: 0.3232 | TrainAcc: 0.9040 | ValLoss: 0.4257 | ValAcc: 0.8000
+[s100 mobilenet_v3_large sgd_base] Epoch 10/10 | Loss: 0.3439 | TrainAcc: 0.8737 | ValLoss: 0.4210 | ValAcc: 0.8167
+
+######## seed=100 model=mobilenet_v3_large cfg=adamw_b params=4,204,594 ########
+[s100 mobilenet_v3_large adamw_b] Epoch 01/10 | Loss: 0.6031 | TrainAcc: 0.6616 | ValLoss: 0.5730 | ValAcc: 0.7167
+[s100 mobilenet_v3_large adamw_b] Epoch 02/10 | Loss: 0.4672 | TrainAcc: 0.7778 | ValLoss: 0.4795 | ValAcc: 0.8167
+[s100 mobilenet_v3_large adamw_b] Epoch 03/10 | Loss: 0.3192 | TrainAcc: 0.8788 | ValLoss: 0.4038 | ValAcc: 0.8333
+[s100 mobilenet_v3_large adamw_b] Epoch 04/10 | Loss: 0.2711 | TrainAcc: 0.8939 | ValLoss: 0.3426 | ValAcc: 0.8333
+[s100 mobilenet_v3_large adamw_b] Epoch 05/10 | Loss: 0.1867 | TrainAcc: 0.9343 | ValLoss: 0.3221 | ValAcc: 0.8167
+[s100 mobilenet_v3_large adamw_b] Epoch 06/10 | Loss: 0.1876 | TrainAcc: 0.9293 | ValLoss: 0.3400 | ValAcc: 0.7667
+[s100 mobilenet_v3_large adamw_b] Epoch 07/10 | Loss: 0.1460 | TrainAcc: 0.9343 | ValLoss: 0.3428 | ValAcc: 0.7833
+[s100 mobilenet_v3_large adamw_b] Epoch 08/10 | Loss: 0.1435 | TrainAcc: 0.9343 | ValLoss: 0.3709 | ValAcc: 0.7667
+[s100 mobilenet_v3_large adamw_b] Epoch 09/10 | Loss: 0.0889 | TrainAcc: 0.9697 | ValLoss: 0.4087 | ValAcc: 0.7667
+[s100 mobilenet_v3_large adamw_b] Epoch 10/10 | Loss: 0.0727 | TrainAcc: 0.9747 | ValLoss: 0.4149 | ValAcc: 0.7667
+
+######## seed=100 model=efficientnet_b0 cfg=sgd_base params=4,010,110 ########
+[s100 efficientnet_b0 sgd_base] Epoch 01/10 | Loss: 0.6661 | TrainAcc: 0.6010 | ValLoss: 0.5874 | ValAcc: 0.6500
+[s100 efficientnet_b0 sgd_base] Epoch 02/10 | Loss: 0.5732 | TrainAcc: 0.7273 | ValLoss: 0.5180 | ValAcc: 0.8167
+[s100 efficientnet_b0 sgd_base] Epoch 03/10 | Loss: 0.5270 | TrainAcc: 0.7424 | ValLoss: 0.4875 | ValAcc: 0.8500
+[s100 efficientnet_b0 sgd_base] Epoch 04/10 | Loss: 0.4686 | TrainAcc: 0.8384 | ValLoss: 0.4636 | ValAcc: 0.8500
+[s100 efficientnet_b0 sgd_base] Epoch 05/10 | Loss: 0.4554 | TrainAcc: 0.7929 | ValLoss: 0.4506 | ValAcc: 0.8333
+[s100 efficientnet_b0 sgd_base] Epoch 06/10 | Loss: 0.4036 | TrainAcc: 0.8384 | ValLoss: 0.4316 | ValAcc: 0.8333
+[s100 efficientnet_b0 sgd_base] Epoch 07/10 | Loss: 0.3804 | TrainAcc: 0.8636 | ValLoss: 0.4375 | ValAcc: 0.8000
+[s100 efficientnet_b0 sgd_base] Epoch 08/10 | Loss: 0.3705 | TrainAcc: 0.8586 | ValLoss: 0.4282 | ValAcc: 0.7500
+[s100 efficientnet_b0 sgd_base] Epoch 09/10 | Loss: 0.3432 | TrainAcc: 0.8636 | ValLoss: 0.4275 | ValAcc: 0.7833
+[s100 efficientnet_b0 sgd_base] Epoch 10/10 | Loss: 0.3708 | TrainAcc: 0.8687 | ValLoss: 0.4231 | ValAcc: 0.8000
+
+######## seed=100 model=efficientnet_b0 cfg=adamw_b params=4,010,110 ########
+[s100 efficientnet_b0 adamw_b] Epoch 01/10 | Loss: 0.6271 | TrainAcc: 0.6667 | ValLoss: 0.5380 | ValAcc: 0.7167
+[s100 efficientnet_b0 adamw_b] Epoch 02/10 | Loss: 0.4655 | TrainAcc: 0.7879 | ValLoss: 0.4355 | ValAcc: 0.8500
+[s100 efficientnet_b0 adamw_b] Epoch 03/10 | Loss: 0.3718 | TrainAcc: 0.8485 | ValLoss: 0.4109 | ValAcc: 0.7667
+[s100 efficientnet_b0 adamw_b] Epoch 04/10 | Loss: 0.2607 | TrainAcc: 0.9141 | ValLoss: 0.3937 | ValAcc: 0.7667
+[s100 efficientnet_b0 adamw_b] Epoch 05/10 | Loss: 0.2286 | TrainAcc: 0.9242 | ValLoss: 0.3986 | ValAcc: 0.7667
+[s100 efficientnet_b0 adamw_b] Epoch 06/10 | Loss: 0.1543 | TrainAcc: 0.9495 | ValLoss: 0.4433 | ValAcc: 0.6833
+[s100 efficientnet_b0 adamw_b] Epoch 07/10 | Loss: 0.1302 | TrainAcc: 0.9646 | ValLoss: 0.4261 | ValAcc: 0.7500
+[s100 efficientnet_b0 adamw_b] Epoch 08/10 | Loss: 0.1170 | TrainAcc: 0.9646 | ValLoss: 0.5043 | ValAcc: 0.7167
+[s100 efficientnet_b0 adamw_b] Epoch 09/10 | Loss: 0.0855 | TrainAcc: 0.9798 | ValLoss: 0.5614 | ValAcc: 0.7167
+[s100 efficientnet_b0 adamw_b] Epoch 10/10 | Loss: 0.0885 | TrainAcc: 0.9747 | ValLoss: 0.5532 | ValAcc: 0.7333
+
+######## seed=100 model=regnet_y_400mf cfg=sgd_base params=3,904,026 ########
+[s100 regnet_y_400mf sgd_base] Epoch 01/10 | Loss: 0.6748 | TrainAcc: 0.5909 | ValLoss: 0.6886 | ValAcc: 0.5333
+[s100 regnet_y_400mf sgd_base] Epoch 02/10 | Loss: 0.5763 | TrainAcc: 0.7020 | ValLoss: 0.5740 | ValAcc: 0.7500
+[s100 regnet_y_400mf sgd_base] Epoch 03/10 | Loss: 0.5268 | TrainAcc: 0.7626 | ValLoss: 0.5229 | ValAcc: 0.8000
+[s100 regnet_y_400mf sgd_base] Epoch 04/10 | Loss: 0.4779 | TrainAcc: 0.7576 | ValLoss: 0.4972 | ValAcc: 0.7500
+[s100 regnet_y_400mf sgd_base] Epoch 05/10 | Loss: 0.4590 | TrainAcc: 0.7828 | ValLoss: 0.5461 | ValAcc: 0.6167
+[s100 regnet_y_400mf sgd_base] Epoch 06/10 | Loss: 0.4187 | TrainAcc: 0.8232 | ValLoss: 0.5523 | ValAcc: 0.6500
+[s100 regnet_y_400mf sgd_base] Epoch 07/10 | Loss: 0.3912 | TrainAcc: 0.8081 | ValLoss: 0.5003 | ValAcc: 0.7667
+[s100 regnet_y_400mf sgd_base] Epoch 08/10 | Loss: 0.3876 | TrainAcc: 0.8081 | ValLoss: 0.5012 | ValAcc: 0.6833
+[s100 regnet_y_400mf sgd_base] Epoch 09/10 | Loss: 0.3289 | TrainAcc: 0.8586 | ValLoss: 0.5516 | ValAcc: 0.6000
+[s100 regnet_y_400mf sgd_base] Epoch 10/10 | Loss: 0.3924 | TrainAcc: 0.8232 | ValLoss: 0.5658 | ValAcc: 0.6000
+
+######## seed=100 model=regnet_y_400mf cfg=adamw_b params=3,904,026 ########
+[s100 regnet_y_400mf adamw_b] Epoch 01/10 | Loss: 0.6383 | TrainAcc: 0.6465 | ValLoss: 0.6407 | ValAcc: 0.6000
+[s100 regnet_y_400mf adamw_b] Epoch 02/10 | Loss: 0.5081 | TrainAcc: 0.7576 | ValLoss: 0.5228 | ValAcc: 0.8167
+[s100 regnet_y_400mf adamw_b] Epoch 03/10 | Loss: 0.4233 | TrainAcc: 0.8535 | ValLoss: 0.5128 | ValAcc: 0.7333
+[s100 regnet_y_400mf adamw_b] Epoch 04/10 | Loss: 0.3726 | TrainAcc: 0.8737 | ValLoss: 0.4973 | ValAcc: 0.6833
+[s100 regnet_y_400mf adamw_b] Epoch 05/10 | Loss: 0.3266 | TrainAcc: 0.8485 | ValLoss: 0.5399 | ValAcc: 0.6000
+[s100 regnet_y_400mf adamw_b] Epoch 06/10 | Loss: 0.2375 | TrainAcc: 0.9091 | ValLoss: 0.4804 | ValAcc: 0.6667
+[s100 regnet_y_400mf adamw_b] Epoch 07/10 | Loss: 0.1693 | TrainAcc: 0.9747 | ValLoss: 0.4790 | ValAcc: 0.7000
+[s100 regnet_y_400mf adamw_b] Epoch 08/10 | Loss: 0.1985 | TrainAcc: 0.9343 | ValLoss: 0.4493 | ValAcc: 0.7333
+[s100 regnet_y_400mf adamw_b] Epoch 09/10 | Loss: 0.1414 | TrainAcc: 0.9444 | ValLoss: 0.4488 | ValAcc: 0.7000
+[s100 regnet_y_400mf adamw_b] Epoch 10/10 | Loss: 0.1456 | TrainAcc: 0.9444 | ValLoss: 0.4756 | ValAcc: 0.6833
+
+######## seed=2026 model=mobilenet_v3_small cfg=sgd_base params=1,519,906 ########
+[s2026 mobilenet_v3_small sgd_base] Epoch 01/10 | Loss: 0.7042 | TrainAcc: 0.4848 | ValLoss: 0.7145 | ValAcc: 0.5000
+[s2026 mobilenet_v3_small sgd_base] Epoch 02/10 | Loss: 0.5631 | TrainAcc: 0.7374 | ValLoss: 0.6162 | ValAcc: 0.6833
+[s2026 mobilenet_v3_small sgd_base] Epoch 03/10 | Loss: 0.4527 | TrainAcc: 0.8131 | ValLoss: 0.5688 | ValAcc: 0.7167
+[s2026 mobilenet_v3_small sgd_base] Epoch 04/10 | Loss: 0.4016 | TrainAcc: 0.8687 | ValLoss: 0.5400 | ValAcc: 0.7000
+[s2026 mobilenet_v3_small sgd_base] Epoch 05/10 | Loss: 0.4022 | TrainAcc: 0.8535 | ValLoss: 0.5199 | ValAcc: 0.7167
+[s2026 mobilenet_v3_small sgd_base] Epoch 06/10 | Loss: 0.3610 | TrainAcc: 0.8788 | ValLoss: 0.5147 | ValAcc: 0.7167
+[s2026 mobilenet_v3_small sgd_base] Epoch 07/10 | Loss: 0.3423 | TrainAcc: 0.8737 | ValLoss: 0.5133 | ValAcc: 0.7167
+[s2026 mobilenet_v3_small sgd_base] Epoch 08/10 | Loss: 0.3362 | TrainAcc: 0.8737 | ValLoss: 0.5183 | ValAcc: 0.7167
+[s2026 mobilenet_v3_small sgd_base] Epoch 09/10 | Loss: 0.2990 | TrainAcc: 0.9091 | ValLoss: 0.5161 | ValAcc: 0.7500
+[s2026 mobilenet_v3_small sgd_base] Epoch 10/10 | Loss: 0.2849 | TrainAcc: 0.8788 | ValLoss: 0.5277 | ValAcc: 0.7167
+
+######## seed=2026 model=mobilenet_v3_small cfg=adamw_b params=1,519,906 ########
+[s2026 mobilenet_v3_small adamw_b] Epoch 01/10 | Loss: 0.6578 | TrainAcc: 0.5909 | ValLoss: 0.6867 | ValAcc: 0.5500
+[s2026 mobilenet_v3_small adamw_b] Epoch 02/10 | Loss: 0.5110 | TrainAcc: 0.7778 | ValLoss: 0.5972 | ValAcc: 0.7167
+[s2026 mobilenet_v3_small adamw_b] Epoch 03/10 | Loss: 0.3802 | TrainAcc: 0.8535 | ValLoss: 0.5491 | ValAcc: 0.7167
+[s2026 mobilenet_v3_small adamw_b] Epoch 04/10 | Loss: 0.3060 | TrainAcc: 0.8889 | ValLoss: 0.5307 | ValAcc: 0.7500
+[s2026 mobilenet_v3_small adamw_b] Epoch 05/10 | Loss: 0.2959 | TrainAcc: 0.8737 | ValLoss: 0.5451 | ValAcc: 0.7500
+[s2026 mobilenet_v3_small adamw_b] Epoch 06/10 | Loss: 0.2465 | TrainAcc: 0.9293 | ValLoss: 0.5794 | ValAcc: 0.7667
+[s2026 mobilenet_v3_small adamw_b] Epoch 07/10 | Loss: 0.2099 | TrainAcc: 0.9192 | ValLoss: 0.5983 | ValAcc: 0.7333
+[s2026 mobilenet_v3_small adamw_b] Epoch 08/10 | Loss: 0.1890 | TrainAcc: 0.9394 | ValLoss: 0.6069 | ValAcc: 0.7333
+[s2026 mobilenet_v3_small adamw_b] Epoch 09/10 | Loss: 0.1659 | TrainAcc: 0.9293 | ValLoss: 0.6124 | ValAcc: 0.7667
+[s2026 mobilenet_v3_small adamw_b] Epoch 10/10 | Loss: 0.1387 | TrainAcc: 0.9545 | ValLoss: 0.6400 | ValAcc: 0.7333
+
+######## seed=2026 model=mobilenet_v3_large cfg=sgd_base params=4,204,594 ########
+[s2026 mobilenet_v3_large sgd_base] Epoch 01/10 | Loss: 0.6780 | TrainAcc: 0.5960 | ValLoss: 0.6219 | ValAcc: 0.6000
+[s2026 mobilenet_v3_large sgd_base] Epoch 02/10 | Loss: 0.5652 | TrainAcc: 0.7727 | ValLoss: 0.5703 | ValAcc: 0.7000
+[s2026 mobilenet_v3_large sgd_base] Epoch 03/10 | Loss: 0.4913 | TrainAcc: 0.8182 | ValLoss: 0.5287 | ValAcc: 0.7500
+[s2026 mobilenet_v3_large sgd_base] Epoch 04/10 | Loss: 0.4381 | TrainAcc: 0.8687 | ValLoss: 0.5067 | ValAcc: 0.7667
+[s2026 mobilenet_v3_large sgd_base] Epoch 05/10 | Loss: 0.3993 | TrainAcc: 0.8586 | ValLoss: 0.4923 | ValAcc: 0.7667
+[s2026 mobilenet_v3_large sgd_base] Epoch 06/10 | Loss: 0.3842 | TrainAcc: 0.8434 | ValLoss: 0.4693 | ValAcc: 0.8167
+[s2026 mobilenet_v3_large sgd_base] Epoch 07/10 | Loss: 0.3311 | TrainAcc: 0.8838 | ValLoss: 0.4587 | ValAcc: 0.8167
+[s2026 mobilenet_v3_large sgd_base] Epoch 08/10 | Loss: 0.3050 | TrainAcc: 0.9040 | ValLoss: 0.4551 | ValAcc: 0.7833
+[s2026 mobilenet_v3_large sgd_base] Epoch 09/10 | Loss: 0.3281 | TrainAcc: 0.8990 | ValLoss: 0.4593 | ValAcc: 0.7833
+[s2026 mobilenet_v3_large sgd_base] Epoch 10/10 | Loss: 0.2921 | TrainAcc: 0.9242 | ValLoss: 0.4627 | ValAcc: 0.7667
+
+######## seed=2026 model=mobilenet_v3_large cfg=adamw_b params=4,204,594 ########
+[s2026 mobilenet_v3_large adamw_b] Epoch 01/10 | Loss: 0.6048 | TrainAcc: 0.6616 | ValLoss: 0.5589 | ValAcc: 0.7333
+[s2026 mobilenet_v3_large adamw_b] Epoch 02/10 | Loss: 0.4273 | TrainAcc: 0.8485 | ValLoss: 0.4772 | ValAcc: 0.7667
+[s2026 mobilenet_v3_large adamw_b] Epoch 03/10 | Loss: 0.2704 | TrainAcc: 0.9141 | ValLoss: 0.4276 | ValAcc: 0.8000
+[s2026 mobilenet_v3_large adamw_b] Epoch 04/10 | Loss: 0.1978 | TrainAcc: 0.9343 | ValLoss: 0.4380 | ValAcc: 0.7833
+[s2026 mobilenet_v3_large adamw_b] Epoch 05/10 | Loss: 0.1356 | TrainAcc: 0.9495 | ValLoss: 0.4610 | ValAcc: 0.8000
+[s2026 mobilenet_v3_large adamw_b] Epoch 06/10 | Loss: 0.1384 | TrainAcc: 0.9293 | ValLoss: 0.4137 | ValAcc: 0.8000
+[s2026 mobilenet_v3_large adamw_b] Epoch 07/10 | Loss: 0.0724 | TrainAcc: 0.9798 | ValLoss: 0.3833 | ValAcc: 0.8167
+[s2026 mobilenet_v3_large adamw_b] Epoch 08/10 | Loss: 0.0684 | TrainAcc: 0.9697 | ValLoss: 0.3966 | ValAcc: 0.8167
+[s2026 mobilenet_v3_large adamw_b] Epoch 09/10 | Loss: 0.0744 | TrainAcc: 0.9747 | ValLoss: 0.4528 | ValAcc: 0.8000
+[s2026 mobilenet_v3_large adamw_b] Epoch 10/10 | Loss: 0.0588 | TrainAcc: 0.9798 | ValLoss: 0.4908 | ValAcc: 0.8000
+
+######## seed=2026 model=efficientnet_b0 cfg=sgd_base params=4,010,110 ########
+[s2026 efficientnet_b0 sgd_base] Epoch 01/10 | Loss: 0.6453 | TrainAcc: 0.5960 | ValLoss: 0.5746 | ValAcc: 0.8333
+[s2026 efficientnet_b0 sgd_base] Epoch 02/10 | Loss: 0.5568 | TrainAcc: 0.6818 | ValLoss: 0.5568 | ValAcc: 0.8000
+[s2026 efficientnet_b0 sgd_base] Epoch 03/10 | Loss: 0.4928 | TrainAcc: 0.7929 | ValLoss: 0.5409 | ValAcc: 0.7333
+[s2026 efficientnet_b0 sgd_base] Epoch 04/10 | Loss: 0.4478 | TrainAcc: 0.8636 | ValLoss: 0.5229 | ValAcc: 0.7667
+[s2026 efficientnet_b0 sgd_base] Epoch 05/10 | Loss: 0.4172 | TrainAcc: 0.8687 | ValLoss: 0.5267 | ValAcc: 0.7500
+[s2026 efficientnet_b0 sgd_base] Epoch 06/10 | Loss: 0.4011 | TrainAcc: 0.8232 | ValLoss: 0.5423 | ValAcc: 0.7833
+[s2026 efficientnet_b0 sgd_base] Epoch 07/10 | Loss: 0.3957 | TrainAcc: 0.8333 | ValLoss: 0.5171 | ValAcc: 0.7667
+[s2026 efficientnet_b0 sgd_base] Epoch 08/10 | Loss: 0.3448 | TrainAcc: 0.8939 | ValLoss: 0.5149 | ValAcc: 0.8000
+[s2026 efficientnet_b0 sgd_base] Epoch 09/10 | Loss: 0.3435 | TrainAcc: 0.9040 | ValLoss: 0.5107 | ValAcc: 0.7833
+[s2026 efficientnet_b0 sgd_base] Epoch 10/10 | Loss: 0.3230 | TrainAcc: 0.8889 | ValLoss: 0.5241 | ValAcc: 0.7833
+
+######## seed=2026 model=efficientnet_b0 cfg=adamw_b params=4,010,110 ########
+[s2026 efficientnet_b0 adamw_b] Epoch 01/10 | Loss: 0.6026 | TrainAcc: 0.6616 | ValLoss: 0.5313 | ValAcc: 0.7833
+[s2026 efficientnet_b0 adamw_b] Epoch 02/10 | Loss: 0.4422 | TrainAcc: 0.8434 | ValLoss: 0.4961 | ValAcc: 0.7667
+[s2026 efficientnet_b0 adamw_b] Epoch 03/10 | Loss: 0.3323 | TrainAcc: 0.8687 | ValLoss: 0.4747 | ValAcc: 0.7333
+[s2026 efficientnet_b0 adamw_b] Epoch 04/10 | Loss: 0.2583 | TrainAcc: 0.9242 | ValLoss: 0.4802 | ValAcc: 0.7500
+[s2026 efficientnet_b0 adamw_b] Epoch 05/10 | Loss: 0.2090 | TrainAcc: 0.9444 | ValLoss: 0.4819 | ValAcc: 0.7500
+[s2026 efficientnet_b0 adamw_b] Epoch 06/10 | Loss: 0.1880 | TrainAcc: 0.9394 | ValLoss: 0.5231 | ValAcc: 0.7833
+[s2026 efficientnet_b0 adamw_b] Epoch 07/10 | Loss: 0.1419 | TrainAcc: 0.9646 | ValLoss: 0.5375 | ValAcc: 0.7833
+[s2026 efficientnet_b0 adamw_b] Epoch 08/10 | Loss: 0.1195 | TrainAcc: 0.9697 | ValLoss: 0.5577 | ValAcc: 0.7833
+[s2026 efficientnet_b0 adamw_b] Epoch 09/10 | Loss: 0.0838 | TrainAcc: 0.9697 | ValLoss: 0.5419 | ValAcc: 0.7667
+[s2026 efficientnet_b0 adamw_b] Epoch 10/10 | Loss: 0.0673 | TrainAcc: 0.9798 | ValLoss: 0.6065 | ValAcc: 0.7667
+
+######## seed=2026 model=regnet_y_400mf cfg=sgd_base params=3,904,026 ########
+[s2026 regnet_y_400mf sgd_base] Epoch 01/10 | Loss: 0.7355 | TrainAcc: 0.4848 | ValLoss: 0.6387 | ValAcc: 0.6333
+[s2026 regnet_y_400mf sgd_base] Epoch 02/10 | Loss: 0.6003 | TrainAcc: 0.7071 | ValLoss: 0.5646 | ValAcc: 0.6333
+[s2026 regnet_y_400mf sgd_base] Epoch 03/10 | Loss: 0.5516 | TrainAcc: 0.7424 | ValLoss: 0.5707 | ValAcc: 0.6500
+[s2026 regnet_y_400mf sgd_base] Epoch 04/10 | Loss: 0.5311 | TrainAcc: 0.7323 | ValLoss: 0.4841 | ValAcc: 0.7000
+[s2026 regnet_y_400mf sgd_base] Epoch 05/10 | Loss: 0.4461 | TrainAcc: 0.7727 | ValLoss: 0.4792 | ValAcc: 0.7333
+[s2026 regnet_y_400mf sgd_base] Epoch 06/10 | Loss: 0.3887 | TrainAcc: 0.8485 | ValLoss: 0.4675 | ValAcc: 0.7500
+[s2026 regnet_y_400mf sgd_base] Epoch 07/10 | Loss: 0.3436 | TrainAcc: 0.8687 | ValLoss: 0.4597 | ValAcc: 0.7500
+[s2026 regnet_y_400mf sgd_base] Epoch 08/10 | Loss: 0.3374 | TrainAcc: 0.8889 | ValLoss: 0.4668 | ValAcc: 0.7500
+[s2026 regnet_y_400mf sgd_base] Epoch 09/10 | Loss: 0.3114 | TrainAcc: 0.8990 | ValLoss: 0.4553 | ValAcc: 0.7167
+[s2026 regnet_y_400mf sgd_base] Epoch 10/10 | Loss: 0.2692 | TrainAcc: 0.8838 | ValLoss: 0.4304 | ValAcc: 0.7667
+
+######## seed=2026 model=regnet_y_400mf cfg=adamw_b params=3,904,026 ########
+[s2026 regnet_y_400mf adamw_b] Epoch 01/10 | Loss: 0.6854 | TrainAcc: 0.5354 | ValLoss: 0.6344 | ValAcc: 0.6000
+[s2026 regnet_y_400mf adamw_b] Epoch 02/10 | Loss: 0.5382 | TrainAcc: 0.7323 | ValLoss: 0.5563 | ValAcc: 0.6667
+[s2026 regnet_y_400mf adamw_b] Epoch 03/10 | Loss: 0.4197 | TrainAcc: 0.8586 | ValLoss: 0.5187 | ValAcc: 0.6667
+[s2026 regnet_y_400mf adamw_b] Epoch 04/10 | Loss: 0.3578 | TrainAcc: 0.8636 | ValLoss: 0.4534 | ValAcc: 0.7500
+[s2026 regnet_y_400mf adamw_b] Epoch 05/10 | Loss: 0.2766 | TrainAcc: 0.8939 | ValLoss: 0.5056 | ValAcc: 0.7333
+[s2026 regnet_y_400mf adamw_b] Epoch 06/10 | Loss: 0.1979 | TrainAcc: 0.9293 | ValLoss: 0.5479 | ValAcc: 0.7333
+[s2026 regnet_y_400mf adamw_b] Epoch 07/10 | Loss: 0.1736 | TrainAcc: 0.9596 | ValLoss: 0.5760 | ValAcc: 0.7833
+[s2026 regnet_y_400mf adamw_b] Epoch 08/10 | Loss: 0.1407 | TrainAcc: 0.9697 | ValLoss: 0.5845 | ValAcc: 0.7500
+[s2026 regnet_y_400mf adamw_b] Epoch 09/10 | Loss: 0.1196 | TrainAcc: 0.9596 | ValLoss: 0.5763 | ValAcc: 0.8000
+[s2026 regnet_y_400mf adamw_b] Epoch 10/10 | Loss: 0.1009 | TrainAcc: 0.9697 | ValLoss: 0.6048 | ValAcc: 0.7500
+
+==== 모바일 백본 비교 요약 (seeds=[42, 100, 2026], 마지막 에폭 val acc) ====
+mobilenet_v3_large|adamw_b     0.8000 ± 0.0333  4.20M 16.8MB 0.43GFLOPs 3.4ms(PC)
+mobilenet_v3_large|sgd_base    0.8000 ± 0.0289  4.20M 16.8MB 0.43GFLOPs 3.4ms(PC)
+efficientnet_b0|sgd_base       0.7611 ± 0.0536  4.01M 16.0MB 0.77GFLOPs 4.5ms(PC)
+efficientnet_b0|adamw_b        0.7500 ± 0.0167  4.01M 16.0MB 0.77GFLOPs 4.7ms(PC)
+regnet_y_400mf|adamw_b         0.7389 ± 0.0509  3.90M 15.6MB 0.80GFLOPs 5.0ms(PC)
+regnet_y_400mf|sgd_base        0.7222 ± 0.1072  3.90M 15.6MB 0.80GFLOPs 4.9ms(PC)
+mobilenet_v3_small|sgd_base    0.7222 ± 0.0096  1.52M 6.1MB 0.11GFLOPs 2.9ms(PC)
+mobilenet_v3_small|adamw_b     0.6833 ± 0.0500  1.52M 6.1MB 0.11GFLOPs 2.8ms(PC)
+모델별 최고 설정: {'efficientnet_b0': 'efficientnet_b0|sgd_base', 'mobilenet_v3_large': 'mobilenet_v3_large|adamw_b', 'mobilenet_v3_small': 'mobilenet_v3_small|sgd_base', 'regnet_y_400mf': 'regnet_y_400mf|adamw_b'}
+규칙상 후보(예산 적용 전): mobilenet_v3_large|adamw_b  (1위 mobilenet_v3_large|adamw_b, 1 std 안: ['mobilenet_v3_large|adamw_b'])
+saved: c:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_154329_mobile
