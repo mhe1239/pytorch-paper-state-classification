@@ -1,0 +1,440 @@
+[
+ {
+  "file": "20261212_190316.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_190328.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_190340.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_190346.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_190352.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_190358.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_190404.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191219.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191226.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191232.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191238.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191245.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191251.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191721.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191727.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191733.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191740.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191749.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191756.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_194926.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_194936.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_194946.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_194953.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_194959.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195005.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195613.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195620.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195628.jpg",
+  "label": "crumpled",
+  "pred": "crumpled",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195635.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195643.jpg",
+  "label": "crumpled",
+  "pred": "crumpled",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195653.jpg",
+  "label": "crumpled",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_200436.jpg",
+  "label": "crumpled",
+  "pred": "crumpled",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_200444.jpg",
+  "label": "crumpled",
+  "pred": "crumpled",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_200456.jpg",
+  "label": "crumpled",
+  "pred": "crumpled",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_200506.jpg",
+  "label": "crumpled",
+  "pred": "crumpled",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_200525.jpg",
+  "label": "crumpled",
+  "pred": "crumpled",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_200536.jpg",
+  "label": "crumpled",
+  "pred": "crumpled",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_190219.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "landscape"
+ },
+ {
+  "file": "20261212_190225.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "landscape"
+ },
+ {
+  "file": "20261212_190234.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "landscape"
+ },
+ {
+  "file": "20261212_190243.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_190248.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_190253.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191129.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191144.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191152.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191159.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191205.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191212.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191635.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191642.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191650.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191658.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191932.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_191938.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195018.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195024.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195036.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195044.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195052.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195103.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195501.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195510.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195518.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195549.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_195555.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_200258.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "landscape"
+ },
+ {
+  "file": "20261212_200314.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "landscape"
+ },
+ {
+  "file": "20261212_200325.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "landscape"
+ },
+ {
+  "file": "20261212_200345.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "landscape"
+ },
+ {
+  "file": "20261212_200410.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_200418.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ },
+ {
+  "file": "20261212_200425.jpg",
+  "label": "flat",
+  "pred": "flat",
+  "orientation": "portrait"
+ }
+]
