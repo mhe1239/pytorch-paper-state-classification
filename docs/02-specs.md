@@ -17,6 +17,7 @@
 - 증강·정규화 맛보기(노트북 셀 28~29, AdamW 5e-4/5e-5 기준): base/jit/jit_gray_blur/jit_wd05 x seed 3개, val만 사용. 규칙(결과 전 고정): 1위가 base보다 3%p 이상이고 base가 1위의 1 std 밖일 때만 채택
 - 최종 구성(2026-12-12 사용자 결정): convnext_tiny|all, AdamW 5e-4/5e-5, wd 0.01, 현재 증강. 모바일 전용 백본은 따로 고르지 않는다(서비스 배포는 범위 밖). 모바일 비교(아래 셀 30~31)는 GPU에서 이미 돌린 것만 마무리하고 선택 사항으로 둔다
 - 모바일 백본 비교(노트북 셀 30~31): mobilenet_v3_small/large, efficientnet_b0, regnet_y_400mf x {sgd_base, adamw_b} x seed 3개, all, val만 사용. 모델별로 두 옵티마이저 중 mean 높은 쪽을 점수로 하고 1위와 1 std 안이면 FLOPs가 작은 쪽. 모바일 예산: fp32 크기 20MB 이하(사용자 확정, 초과 모델은 규칙 전에 제외; resnet18은 약 45MB라 제외). 지연은 실기기에서 별도 측정, PC 추론 ms는 참고용
+- 새 test(`data/custom/test_new`, 2026-12-12 촬영, crumpled 37·flat 36, 같은 기종 3:4): 최종 구성으로 train만 학습하고 마지막 에폭 모델로 1회만 평가(노트북 마지막 셀, seed 3개, Wilson 95% 구간, 세로/가로별). 학습·모델 선택에 쓰지 않으며 이 점수가 최종 성능
 - 모델 선정 규칙(결과 보기 전 고정): mean 최고를 고르되, 1위와 차이가 1 std 안이면 학습 파라미터·추론 ms가 작은 쪽
 
 ## 로그·재현 규칙
