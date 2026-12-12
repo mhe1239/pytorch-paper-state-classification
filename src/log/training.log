@@ -987,3 +987,122 @@ mobilenet_v3_small|all           0.7778 ± 0.0419  trainable=1,519,906  3.3ms
 resnet18|head                    0.7778 ± 0.0536  trainable=1,026  2.1ms
 mobilenet_v3_small|head          0.7722 ± 0.0347  trainable=2,050  3.2ms
 saved: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_111324_models
+================ Training Started (2026-12-12 12:54:10) ================
+Data Split - Train: 198, Val: 60
+==================================================
+                 [ HYPERPARAMETERS ]
+Model: VGG-19-BN (pretrained, frozen, classifier[6] only), Optimizer: SGD, LR: 0.001, Momentum: 0.9, Batch: 10, Epochs: 1~10, ValPerClass: 30, Device: cuda:0
+==================================================
+
+--- Epoch 01 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.5714
+  [Iter 010/20] Current Batch Loss: 0.6435
+  [Iter 015/20] Current Batch Loss: 0.6077
+  [Iter 020/20] Current Batch Loss: 0.3560
+Epoch 01/10 | Loss: 0.5940 | TrainAcc: 0.6818 | ValLoss: 0.4189 | ValAcc: 0.8667 | LR: 0.001000 | Time: 12.34s
+  [Best] New Record! Val Acc: 0.8667 (Previous: 0.0000)
+
+--- Epoch 02 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.3875
+  [Iter 010/20] Current Batch Loss: 0.4380
+  [Iter 015/20] Current Batch Loss: 0.6733
+  [Iter 020/20] Current Batch Loss: 0.2458
+Epoch 02/10 | Loss: 0.4416 | TrainAcc: 0.8182 | ValLoss: 0.3084 | ValAcc: 0.9167 | LR: 0.001000 | Time: 12.14s
+  [Best] New Record! Val Acc: 0.9167 (Previous: 0.8667)
+
+--- Epoch 03 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.3807
+  [Iter 010/20] Current Batch Loss: 0.4001
+  [Iter 015/20] Current Batch Loss: 0.4397
+  [Iter 020/20] Current Batch Loss: 0.2478
+Epoch 03/10 | Loss: 0.3825 | TrainAcc: 0.8182 | ValLoss: 0.2895 | ValAcc: 0.9333 | LR: 0.001000 | Time: 12.29s
+  [Best] New Record! Val Acc: 0.9333 (Previous: 0.9167)
+
+--- Epoch 04 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.1650
+  [Iter 010/20] Current Batch Loss: 0.6052
+  [Iter 015/20] Current Batch Loss: 0.3568
+  [Iter 020/20] Current Batch Loss: 0.2386
+Epoch 04/10 | Loss: 0.3753 | TrainAcc: 0.8333 | ValLoss: 0.3083 | ValAcc: 0.8667 | LR: 0.001000 | Time: 12.12s
+
+--- Epoch 05 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.3362
+  [Iter 010/20] Current Batch Loss: 0.3875
+  [Iter 015/20] Current Batch Loss: 0.3759
+  [Iter 020/20] Current Batch Loss: 0.3597
+Epoch 05/10 | Loss: 0.3808 | TrainAcc: 0.8232 | ValLoss: 0.2566 | ValAcc: 0.9167 | LR: 0.001000 | Time: 12.06s
+
+--- Epoch 06 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.3381
+  [Iter 010/20] Current Batch Loss: 0.4031
+  [Iter 015/20] Current Batch Loss: 0.5097
+  [Iter 020/20] Current Batch Loss: 0.3312
+Epoch 06/10 | Loss: 0.3740 | TrainAcc: 0.8283 | ValLoss: 0.2596 | ValAcc: 0.9333 | LR: 0.001000 | Time: 12.26s
+
+--- Epoch 07 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.2184
+  [Iter 010/20] Current Batch Loss: 0.5278
+  [Iter 015/20] Current Batch Loss: 0.1770
+  [Iter 020/20] Current Batch Loss: 0.1956
+Epoch 07/10 | Loss: 0.2940 | TrainAcc: 0.8939 | ValLoss: 0.2510 | ValAcc: 0.9333 | LR: 0.001000 | Time: 12.02s
+
+--- Epoch 08 / 10 ---
+  [Iter 005/20] Current Batch Loss: 1.0737
+  [Iter 010/20] Current Batch Loss: 0.4071
+  [Iter 015/20] Current Batch Loss: 0.4006
+  [Iter 020/20] Current Batch Loss: 0.6834
+Epoch 08/10 | Loss: 0.3699 | TrainAcc: 0.8434 | ValLoss: 0.2744 | ValAcc: 0.9000 | LR: 0.001000 | Time: 12.18s
+
+--- Epoch 09 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.2973
+  [Iter 010/20] Current Batch Loss: 0.3463
+  [Iter 015/20] Current Batch Loss: 0.2405
+  [Iter 020/20] Current Batch Loss: 0.2879
+Epoch 09/10 | Loss: 0.2993 | TrainAcc: 0.8788 | ValLoss: 0.2496 | ValAcc: 0.9333 | LR: 0.001000 | Time: 12.32s
+
+--- Epoch 10 / 10 ---
+  [Iter 005/20] Current Batch Loss: 0.2027
+  [Iter 010/20] Current Batch Loss: 0.1924
+  [Iter 015/20] Current Batch Loss: 0.1900
+  [Iter 020/20] Current Batch Loss: 0.0635
+Epoch 10/10 | Loss: 0.2652 | TrainAcc: 0.8889 | ValLoss: 0.2751 | ValAcc: 0.8833 | LR: 0.001000 | Time: 12.15s
+
+========================================
+          Training Finished
+========================================
+Final Val Acc (Best): 0.9333
+Total Elapsed Time: 0:02:01
+========================================
+[s42] Epoch 01/10 | Loss: 0.6377 | TrainAcc: 0.6263
+[s42] Epoch 02/10 | Loss: 0.3911 | TrainAcc: 0.8788
+[s42] Epoch 03/10 | Loss: 0.2686 | TrainAcc: 0.9040
+[s42] Epoch 04/10 | Loss: 0.2218 | TrainAcc: 0.9242
+[s42] Epoch 05/10 | Loss: 0.1808 | TrainAcc: 0.9242
+[s42] Epoch 06/10 | Loss: 0.1847 | TrainAcc: 0.9343
+[s42] Epoch 07/10 | Loss: 0.1434 | TrainAcc: 0.9596
+[s42] Epoch 08/10 | Loss: 0.1635 | TrainAcc: 0.9343
+[s42] Epoch 09/10 | Loss: 0.1764 | TrainAcc: 0.9545
+[s42] Epoch 10/10 | Loss: 0.0976 | TrainAcc: 0.9646
+[s100] Epoch 01/10 | Loss: 0.5786 | TrainAcc: 0.6919
+[s100] Epoch 02/10 | Loss: 0.4510 | TrainAcc: 0.7980
+[s100] Epoch 03/10 | Loss: 0.3065 | TrainAcc: 0.8636
+[s100] Epoch 04/10 | Loss: 0.2493 | TrainAcc: 0.8990
+[s100] Epoch 05/10 | Loss: 0.1836 | TrainAcc: 0.9596
+[s100] Epoch 06/10 | Loss: 0.1874 | TrainAcc: 0.9192
+[s100] Epoch 07/10 | Loss: 0.1749 | TrainAcc: 0.9192
+[s100] Epoch 08/10 | Loss: 0.1344 | TrainAcc: 0.9646
+[s100] Epoch 09/10 | Loss: 0.1086 | TrainAcc: 0.9596
+[s100] Epoch 10/10 | Loss: 0.1224 | TrainAcc: 0.9495
+[s2026] Epoch 01/10 | Loss: 0.6193 | TrainAcc: 0.6768
+[s2026] Epoch 02/10 | Loss: 0.3962 | TrainAcc: 0.8333
+[s2026] Epoch 03/10 | Loss: 0.3027 | TrainAcc: 0.9040
+[s2026] Epoch 04/10 | Loss: 0.2619 | TrainAcc: 0.8788
+[s2026] Epoch 05/10 | Loss: 0.2497 | TrainAcc: 0.8939
+[s2026] Epoch 06/10 | Loss: 0.2024 | TrainAcc: 0.9040
+[s2026] Epoch 07/10 | Loss: 0.1582 | TrainAcc: 0.9545
+[s2026] Epoch 08/10 | Loss: 0.1257 | TrainAcc: 0.9798
+[s2026] Epoch 09/10 | Loss: 0.1149 | TrainAcc: 0.9596
+[s2026] Epoch 10/10 | Loss: 0.1225 | TrainAcc: 0.9545
+
+==== test 요약 (convnext_tiny|all) 0.8465 ± 0.0331  [0.8421052631578947, 0.8157894736842105, 0.881578947368421] ====
+saved: c:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_125618_final_test

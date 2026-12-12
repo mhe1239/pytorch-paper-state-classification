@@ -1,0 +1,54 @@
+{
+ "env": {
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "git_commit": "0a60251368fe924ef23ba72219fb09adcf27f5c7",
+  "git_dirty": false
+ },
+ "augmentation": "Compose(\n    RandomResizedCrop(size=(224, 224), scale=(0.6, 1.0), ratio=(0.75, 1.3333), interpolation=bilinear, antialias=True)\n    RandomHorizontalFlip(p=0.5)\n    RandomVerticalFlip(p=0.5)\n    ColorJitter(brightness=(0.8, 1.2), contrast=(0.8, 1.2), saturation=None, hue=None)\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+ "class_counts": {
+  "crumpled": 145,
+  "flat": 113
+ },
+ "momentum": 0.9,
+ "timestamp": "2026-12-12 12:59:46",
+ "model": "convnext_tiny",
+ "trainable_scope": "all",
+ "seed": 2026,
+ "split_seed": 2026,
+ "batch_size": 10,
+ "epochs_run": 10,
+ "n_train": 198,
+ "n_test": 76,
+ "test_eval": {
+  "n": 76,
+  "accuracy": 0.881578947368421,
+  "confusion_matrix": [
+   [
+    32,
+    7
+   ],
+   [
+    2,
+    35
+   ]
+  ],
+  "per_class": {
+   "crumpled": {
+    "precision": 0.9411764705882353,
+    "recall": 0.8205128205128205,
+    "f1": 0.8767123287671232,
+    "support": 39
+   },
+   "flat": {
+    "precision": 0.8333333333333334,
+    "recall": 0.9459459459459459,
+    "f1": 0.8860759493670887,
+    "support": 37
+   }
+  },
+  "confusion_matrix_png": "cm_test.png"
+ },
+ "train_seconds": 106,
+ "device": "cuda:0"
+}
