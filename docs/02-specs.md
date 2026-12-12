@@ -7,8 +7,8 @@
 
 ## 학습·평가 규칙
 - 입력 224×224. 평가 전처리 Resize(256)+CenterCrop(224), 학습은 RandomResizedCrop(224, 0.6~1.0)+좌우/상하 뒤집기+ColorJitter
-- 분할: 클래스당 30장 val(동수), 나머지 train. seed로 고정
-- test: `data/custom/test`는 촬영 세션(파일명 타임스탬프, 1분 이상 간격이면 새 세션) 단위로 train/val과 분리한 것(crumpled 39, flat 37). 모델 선정이 끝난 뒤 선정 모델로 한 번만 평가하고, test 점수로 모델·에폭을 다시 고르지 않는다. val은 아직 파일 단위 무작위 분할이라 train과 같은 세션이 섞일 수 있다
+- 분할: 세션 단위로 클래스당 30장 val(동수), 나머지 train. seed로 고정
+- test: `data/custom/test`는 촬영 세션(파일명 타임스탬프, 1분 이상 간격이면 새 세션) 단위로 train/val과 분리한 것(crumpled 39, flat 37). 모델 선정이 끝난 뒤 선정 모델로 한 번만 평가하고, test 점수로 모델·에폭을 다시 고르지 않는다. val도 같은 세션 기준으로 나눈다(`group_split`: 세션 통째로 val에 넣고 클래스당 30장을 맞춤, 타임스탬프 없는 파일은 각각 1세션)
 - 공통 설정: SGD momentum 0.9, 새 헤드 lr 0.001, 풀린 층 lr 1e-4, batch 10, 10에폭
 - 최종 점수는 **마지막 에폭 모델**의 val acc. val로 에폭·모델을 고르고 같은 val 점수를 최종 성능으로 쓰지 않는다
 - val이 60장이라 3%p 안쪽 차이는 우연일 수 있다 → seed 반복(분할 seed 포함) mean ± std로 판단
