@@ -15,7 +15,8 @@ root
 │  ├─ reports/                    # 완료 작업·결정사항 기록
 │  └─ todo/                       # 지금 못 하는 후속 작업
 └─ src
-   ├─ data/custom/train/{crumpled,flat}   # 직접 촬영 이미지 (val/test는 코드가 분할하거나 별도 폴더)
+   ├─ data/custom/train/{crumpled,flat}   # 직접 촬영 이미지 (val은 코드가 분할)
+   ├─ data/custom/test/{crumpled,flat}    # 촬영 세션 단위로 따로 뺀 최종 평가용(1회만 평가)
    ├─ models/
    │  ├─ paper_transfer_learning.ipynb    # 학습·평가·비교 실험 노트북 (유일한 실행 진입점)
    │  └─ pythonlibs/torch_lib1/           # 학습 보조 함수 (git 추적됨)
