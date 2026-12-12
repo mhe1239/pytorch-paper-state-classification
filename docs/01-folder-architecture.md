@@ -8,6 +8,7 @@ root
 ├─ README.md                      # 프로젝트 소개·실행 방법
 ├─ setup.bat, requirements*.txt   # 환경 세팅
 ├─ notes/                         # 기존 문서: setup.md(환경 세팅), 수정사항.md
+├─ tools/                         # 노트북과 독립인 보조 스크립트: notify_summary.py (summary.json 생성 시 Telegram 알림)
 ├─ docs/                          # ✅ AI 에이전트 컨텍스트 폴더 (Austin Docs Architecture)
 │  ├─ 01-folder-architecture.md
 │  ├─ 02-specs.md
