@@ -1,0 +1,22 @@
+{
+ "env": {
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "git_commit": "13498ae4c3b9df3edd856db1695429b7d69120b1",
+  "git_dirty": false
+ },
+ "augmentation": "Compose(\n    RandomResizedCrop(size=(224, 224), scale=(0.6, 1.0), ratio=(0.75, 1.3333), interpolation=bilinear, antialias=True)\n    RandomHorizontalFlip(p=0.5)\n    RandomVerticalFlip(p=0.5)\n    ColorJitter(brightness=(0.8, 1.2), contrast=(0.8, 1.2), saturation=None, hue=None)\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+ "class_counts": {
+  "crumpled": 145,
+  "flat": 113
+ },
+ "model": "convnext_tiny",
+ "trainable_scope": "all",
+ "optimizer": "sgd",
+ "seed": 42,
+ "epochs_run": 10,
+ "batch_size": 10,
+ "n_train": 198,
+ "test_new_acc_repro_check": 0.6712328767123288,
+ "device": "cuda:0"
+}
