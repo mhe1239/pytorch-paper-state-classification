@@ -13,6 +13,7 @@ root
 │  ├─ 01-folder-architecture.md
 │  ├─ 02-specs.md
 │  ├─ 03-product-plan.md
+│  ├─ lecture-report.md           # 강의 제출용 보고서 초안
 │  ├─ reports/                    # 완료 작업·결정사항 기록
 │  └─ todo/                       # 지금 못 하는 후속 작업
 └─ src
