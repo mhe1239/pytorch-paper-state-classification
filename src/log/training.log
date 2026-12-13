@@ -2561,3 +2561,149 @@ Total Elapsed Time: 0:02:01
 [sgd s42] Epoch 10/10 | Loss: 0.0568 | TrainAcc: 0.9899
 [sgd s42] 저장: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261213_205107_export\sgd_s42/model.pth | test_new 재현 확인 49/73=0.6712 (선택에 쓰지 않음)
 saved: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261213_205107_export
+reuse baseline: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim/adamw_b_s42
+
+######## seed=42 cfg=cosine (scheduler=CosineAnnealingLR {'T_max': 10}) ########
+[s42 cosine] Epoch 01/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.5060 | TrainAcc: 0.7525 | ValLoss: 0.5086 | ValAcc: 0.7000
+[s42 cosine] Epoch 02/10 | lr(head/body): 4.88e-04/4.88e-05 | Loss: 0.2270 | TrainAcc: 0.9192 | ValLoss: 0.6832 | ValAcc: 0.5500
+[s42 cosine] Epoch 03/10 | lr(head/body): 4.52e-04/4.52e-05 | Loss: 0.0835 | TrainAcc: 0.9798 | ValLoss: 0.6679 | ValAcc: 0.6167
+[s42 cosine] Epoch 04/10 | lr(head/body): 3.97e-04/3.97e-05 | Loss: 0.0329 | TrainAcc: 0.9949 | ValLoss: 0.4112 | ValAcc: 0.7833
+[s42 cosine] Epoch 05/10 | lr(head/body): 3.27e-04/3.27e-05 | Loss: 0.0144 | TrainAcc: 1.0000 | ValLoss: 0.4929 | ValAcc: 0.7500
+[s42 cosine] Epoch 06/10 | lr(head/body): 2.50e-04/2.50e-05 | Loss: 0.0070 | TrainAcc: 1.0000 | ValLoss: 0.4979 | ValAcc: 0.7000
+[s42 cosine] Epoch 07/10 | lr(head/body): 1.73e-04/1.73e-05 | Loss: 0.0101 | TrainAcc: 1.0000 | ValLoss: 0.5605 | ValAcc: 0.6500
+[s42 cosine] Epoch 08/10 | lr(head/body): 1.03e-04/1.03e-05 | Loss: 0.0069 | TrainAcc: 1.0000 | ValLoss: 0.5768 | ValAcc: 0.6500
+[s42 cosine] Epoch 09/10 | lr(head/body): 4.77e-05/4.77e-06 | Loss: 0.0062 | TrainAcc: 1.0000 | ValLoss: 0.5784 | ValAcc: 0.6500
+[s42 cosine] Epoch 10/10 | lr(head/body): 1.22e-05/1.22e-06 | Loss: 0.0072 | TrainAcc: 1.0000 | ValLoss: 0.5718 | ValAcc: 0.6500
+reuse baseline: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim/adamw_b_s42
+
+######## seed=42 cfg=cosine (scheduler=CosineAnnealingLR {'T_max': 10}) ########
+[s42 cosine] Epoch 01/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.5060 | TrainAcc: 0.7525 | ValLoss: 0.5086 | ValAcc: 0.7000
+[s42 cosine] Epoch 02/10 | lr(head/body): 4.88e-04/4.88e-05 | Loss: 0.2270 | TrainAcc: 0.9192 | ValLoss: 0.6832 | ValAcc: 0.5500
+[s42 cosine] Epoch 03/10 | lr(head/body): 4.52e-04/4.52e-05 | Loss: 0.0835 | TrainAcc: 0.9798 | ValLoss: 0.6679 | ValAcc: 0.6167
+[s42 cosine] Epoch 04/10 | lr(head/body): 3.97e-04/3.97e-05 | Loss: 0.0329 | TrainAcc: 0.9949 | ValLoss: 0.4112 | ValAcc: 0.7833
+[s42 cosine] Epoch 05/10 | lr(head/body): 3.27e-04/3.27e-05 | Loss: 0.0144 | TrainAcc: 1.0000 | ValLoss: 0.4929 | ValAcc: 0.7500
+[s42 cosine] Epoch 06/10 | lr(head/body): 2.50e-04/2.50e-05 | Loss: 0.0070 | TrainAcc: 1.0000 | ValLoss: 0.4979 | ValAcc: 0.7000
+[s42 cosine] Epoch 07/10 | lr(head/body): 1.73e-04/1.73e-05 | Loss: 0.0101 | TrainAcc: 1.0000 | ValLoss: 0.5605 | ValAcc: 0.6500
+[s42 cosine] Epoch 08/10 | lr(head/body): 1.03e-04/1.03e-05 | Loss: 0.0069 | TrainAcc: 1.0000 | ValLoss: 0.5768 | ValAcc: 0.6500
+[s42 cosine] Epoch 09/10 | lr(head/body): 4.77e-05/4.77e-06 | Loss: 0.0062 | TrainAcc: 1.0000 | ValLoss: 0.5784 | ValAcc: 0.6500
+[s42 cosine] Epoch 10/10 | lr(head/body): 1.22e-05/1.22e-06 | Loss: 0.0072 | TrainAcc: 1.0000 | ValLoss: 0.5718 | ValAcc: 0.6500
+
+######## seed=42 cfg=step (scheduler=StepLR {'step_size': 5, 'gamma': 0.1}) ########
+[s42 step] Epoch 01/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.5060 | TrainAcc: 0.7525 | ValLoss: 0.5086 | ValAcc: 0.7000
+[s42 step] Epoch 02/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.2265 | TrainAcc: 0.9192 | ValLoss: 0.6859 | ValAcc: 0.5500
+[s42 step] Epoch 03/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0803 | TrainAcc: 0.9798 | ValLoss: 0.6361 | ValAcc: 0.6333
+[s42 step] Epoch 04/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0281 | TrainAcc: 1.0000 | ValLoss: 0.3643 | ValAcc: 0.8167
+[s42 step] Epoch 05/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0111 | TrainAcc: 1.0000 | ValLoss: 0.3990 | ValAcc: 0.7833
+[s42 step] Epoch 06/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0071 | TrainAcc: 1.0000 | ValLoss: 0.4201 | ValAcc: 0.7667
+[s42 step] Epoch 07/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0099 | TrainAcc: 1.0000 | ValLoss: 0.4780 | ValAcc: 0.7333
+[s42 step] Epoch 08/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0070 | TrainAcc: 1.0000 | ValLoss: 0.5258 | ValAcc: 0.6833
+[s42 step] Epoch 09/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0060 | TrainAcc: 1.0000 | ValLoss: 0.5554 | ValAcc: 0.6833
+[s42 step] Epoch 10/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0073 | TrainAcc: 1.0000 | ValLoss: 0.5332 | ValAcc: 0.6833
+reuse baseline: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim/adamw_b_s100
+
+######## seed=100 cfg=cosine (scheduler=CosineAnnealingLR {'T_max': 10}) ########
+[s100 cosine] Epoch 01/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.4752 | TrainAcc: 0.7576 | ValLoss: 0.4550 | ValAcc: 0.6500
+[s100 cosine] Epoch 02/10 | lr(head/body): 4.88e-04/4.88e-05 | Loss: 0.1961 | TrainAcc: 0.9394 | ValLoss: 0.5406 | ValAcc: 0.6667
+[s100 cosine] Epoch 03/10 | lr(head/body): 4.52e-04/4.52e-05 | Loss: 0.0714 | TrainAcc: 0.9798 | ValLoss: 0.3304 | ValAcc: 0.8167
+[s100 cosine] Epoch 04/10 | lr(head/body): 3.97e-04/3.97e-05 | Loss: 0.0513 | TrainAcc: 0.9747 | ValLoss: 0.7281 | ValAcc: 0.6000
+[s100 cosine] Epoch 05/10 | lr(head/body): 3.27e-04/3.27e-05 | Loss: 0.0272 | TrainAcc: 0.9949 | ValLoss: 0.9562 | ValAcc: 0.5667
+[s100 cosine] Epoch 06/10 | lr(head/body): 2.50e-04/2.50e-05 | Loss: 0.0100 | TrainAcc: 1.0000 | ValLoss: 0.8013 | ValAcc: 0.6000
+[s100 cosine] Epoch 07/10 | lr(head/body): 1.73e-04/1.73e-05 | Loss: 0.0112 | TrainAcc: 1.0000 | ValLoss: 0.7710 | ValAcc: 0.6000
+[s100 cosine] Epoch 08/10 | lr(head/body): 1.03e-04/1.03e-05 | Loss: 0.0107 | TrainAcc: 1.0000 | ValLoss: 0.7392 | ValAcc: 0.6167
+[s100 cosine] Epoch 09/10 | lr(head/body): 4.77e-05/4.77e-06 | Loss: 0.0068 | TrainAcc: 1.0000 | ValLoss: 0.7720 | ValAcc: 0.6000
+[s100 cosine] Epoch 10/10 | lr(head/body): 1.22e-05/1.22e-06 | Loss: 0.0088 | TrainAcc: 0.9949 | ValLoss: 0.7814 | ValAcc: 0.6000
+
+######## seed=100 cfg=step (scheduler=StepLR {'step_size': 5, 'gamma': 0.1}) ########
+[s100 step] Epoch 01/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.4752 | TrainAcc: 0.7576 | ValLoss: 0.4550 | ValAcc: 0.6500
+[s100 step] Epoch 02/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.1951 | TrainAcc: 0.9394 | ValLoss: 0.5621 | ValAcc: 0.6333
+[s100 step] Epoch 03/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0688 | TrainAcc: 0.9798 | ValLoss: 0.3612 | ValAcc: 0.7667
+[s100 step] Epoch 04/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0405 | TrainAcc: 0.9848 | ValLoss: 0.6034 | ValAcc: 0.6667
+[s100 step] Epoch 05/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0229 | TrainAcc: 0.9949 | ValLoss: 1.1406 | ValAcc: 0.5667
+[s100 step] Epoch 06/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0101 | TrainAcc: 1.0000 | ValLoss: 0.9989 | ValAcc: 0.5833
+[s100 step] Epoch 07/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0108 | TrainAcc: 1.0000 | ValLoss: 0.8752 | ValAcc: 0.5833
+[s100 step] Epoch 08/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0147 | TrainAcc: 0.9949 | ValLoss: 0.8008 | ValAcc: 0.6000
+[s100 step] Epoch 09/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0073 | TrainAcc: 1.0000 | ValLoss: 0.8279 | ValAcc: 0.6000
+[s100 step] Epoch 10/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0087 | TrainAcc: 0.9949 | ValLoss: 0.8435 | ValAcc: 0.5833
+reuse baseline: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim/adamw_b_s2026
+
+######## seed=2026 cfg=cosine (scheduler=CosineAnnealingLR {'T_max': 10}) ########
+[s2026 cosine] Epoch 01/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.4969 | TrainAcc: 0.7677 | ValLoss: 0.5482 | ValAcc: 0.6667
+[s2026 cosine] Epoch 02/10 | lr(head/body): 4.88e-04/4.88e-05 | Loss: 0.2250 | TrainAcc: 0.9343 | ValLoss: 0.7620 | ValAcc: 0.6333
+[s2026 cosine] Epoch 03/10 | lr(head/body): 4.52e-04/4.52e-05 | Loss: 0.1065 | TrainAcc: 0.9596 | ValLoss: 0.8263 | ValAcc: 0.6333
+[s2026 cosine] Epoch 04/10 | lr(head/body): 3.97e-04/3.97e-05 | Loss: 0.0626 | TrainAcc: 0.9899 | ValLoss: 0.6381 | ValAcc: 0.8000
+[s2026 cosine] Epoch 05/10 | lr(head/body): 3.27e-04/3.27e-05 | Loss: 0.0198 | TrainAcc: 1.0000 | ValLoss: 0.8012 | ValAcc: 0.6667
+[s2026 cosine] Epoch 06/10 | lr(head/body): 2.50e-04/2.50e-05 | Loss: 0.0095 | TrainAcc: 1.0000 | ValLoss: 0.7268 | ValAcc: 0.7333
+[s2026 cosine] Epoch 07/10 | lr(head/body): 1.73e-04/1.73e-05 | Loss: 0.0075 | TrainAcc: 1.0000 | ValLoss: 0.7209 | ValAcc: 0.7333
+[s2026 cosine] Epoch 08/10 | lr(head/body): 1.03e-04/1.03e-05 | Loss: 0.0084 | TrainAcc: 1.0000 | ValLoss: 0.7198 | ValAcc: 0.7333
+[s2026 cosine] Epoch 09/10 | lr(head/body): 4.77e-05/4.77e-06 | Loss: 0.0066 | TrainAcc: 1.0000 | ValLoss: 0.7304 | ValAcc: 0.7333
+[s2026 cosine] Epoch 10/10 | lr(head/body): 1.22e-05/1.22e-06 | Loss: 0.0064 | TrainAcc: 1.0000 | ValLoss: 0.7276 | ValAcc: 0.7333
+
+######## seed=2026 cfg=step (scheduler=StepLR {'step_size': 5, 'gamma': 0.1}) ########
+[s2026 step] Epoch 01/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.4969 | TrainAcc: 0.7677 | ValLoss: 0.5482 | ValAcc: 0.6667
+[s2026 step] Epoch 02/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.2236 | TrainAcc: 0.9343 | ValLoss: 0.7571 | ValAcc: 0.6333
+[s2026 step] Epoch 03/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0989 | TrainAcc: 0.9646 | ValLoss: 0.8990 | ValAcc: 0.6167
+[s2026 step] Epoch 04/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0647 | TrainAcc: 0.9747 | ValLoss: 0.6509 | ValAcc: 0.7833
+[s2026 step] Epoch 05/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0155 | TrainAcc: 1.0000 | ValLoss: 0.7830 | ValAcc: 0.6833
+[s2026 step] Epoch 06/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0075 | TrainAcc: 1.0000 | ValLoss: 0.7739 | ValAcc: 0.6833
+[s2026 step] Epoch 07/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0086 | TrainAcc: 1.0000 | ValLoss: 0.7555 | ValAcc: 0.6833
+[s2026 step] Epoch 08/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0081 | TrainAcc: 1.0000 | ValLoss: 0.7320 | ValAcc: 0.7333
+[s2026 step] Epoch 09/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0060 | TrainAcc: 1.0000 | ValLoss: 0.7337 | ValAcc: 0.7333
+[s2026 step] Epoch 10/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0072 | TrainAcc: 1.0000 | ValLoss: 0.7257 | ValAcc: 0.7333
+reuse baseline: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim/adamw_b_s7
+
+######## seed=7 cfg=cosine (scheduler=CosineAnnealingLR {'T_max': 10}) ########
+[s7 cosine] Epoch 01/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.5496 | TrainAcc: 0.7172 | ValLoss: 0.4349 | ValAcc: 0.7167
+[s7 cosine] Epoch 02/10 | lr(head/body): 4.88e-04/4.88e-05 | Loss: 0.2199 | TrainAcc: 0.9343 | ValLoss: 0.4910 | ValAcc: 0.7500
+[s7 cosine] Epoch 03/10 | lr(head/body): 4.52e-04/4.52e-05 | Loss: 0.1066 | TrainAcc: 0.9646 | ValLoss: 0.5839 | ValAcc: 0.7000
+[s7 cosine] Epoch 04/10 | lr(head/body): 3.97e-04/3.97e-05 | Loss: 0.0576 | TrainAcc: 0.9747 | ValLoss: 0.5957 | ValAcc: 0.7167
+[s7 cosine] Epoch 05/10 | lr(head/body): 3.27e-04/3.27e-05 | Loss: 0.0460 | TrainAcc: 0.9899 | ValLoss: 0.6184 | ValAcc: 0.7167
+[s7 cosine] Epoch 06/10 | lr(head/body): 2.50e-04/2.50e-05 | Loss: 0.0139 | TrainAcc: 1.0000 | ValLoss: 0.4595 | ValAcc: 0.8333
+[s7 cosine] Epoch 07/10 | lr(head/body): 1.73e-04/1.73e-05 | Loss: 0.0197 | TrainAcc: 0.9949 | ValLoss: 0.4953 | ValAcc: 0.8333
+[s7 cosine] Epoch 08/10 | lr(head/body): 1.03e-04/1.03e-05 | Loss: 0.0155 | TrainAcc: 1.0000 | ValLoss: 0.7200 | ValAcc: 0.6500
+[s7 cosine] Epoch 09/10 | lr(head/body): 4.77e-05/4.77e-06 | Loss: 0.0097 | TrainAcc: 1.0000 | ValLoss: 0.6304 | ValAcc: 0.7333
+[s7 cosine] Epoch 10/10 | lr(head/body): 1.22e-05/1.22e-06 | Loss: 0.0129 | TrainAcc: 0.9949 | ValLoss: 0.6128 | ValAcc: 0.7833
+
+######## seed=7 cfg=step (scheduler=StepLR {'step_size': 5, 'gamma': 0.1}) ########
+[s7 step] Epoch 01/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.5496 | TrainAcc: 0.7172 | ValLoss: 0.4349 | ValAcc: 0.7167
+[s7 step] Epoch 02/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.2189 | TrainAcc: 0.9343 | ValLoss: 0.4932 | ValAcc: 0.7500
+[s7 step] Epoch 03/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.1053 | TrainAcc: 0.9646 | ValLoss: 0.5800 | ValAcc: 0.7333
+[s7 step] Epoch 04/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0595 | TrainAcc: 0.9697 | ValLoss: 0.5105 | ValAcc: 0.8000
+[s7 step] Epoch 05/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0753 | TrainAcc: 0.9747 | ValLoss: 0.4165 | ValAcc: 0.8167
+[s7 step] Epoch 06/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0128 | TrainAcc: 1.0000 | ValLoss: 0.3998 | ValAcc: 0.8167
+[s7 step] Epoch 07/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0188 | TrainAcc: 0.9949 | ValLoss: 0.4129 | ValAcc: 0.8167
+[s7 step] Epoch 08/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0244 | TrainAcc: 0.9949 | ValLoss: 0.5224 | ValAcc: 0.7667
+[s7 step] Epoch 09/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0101 | TrainAcc: 0.9949 | ValLoss: 0.5140 | ValAcc: 0.7667
+[s7 step] Epoch 10/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0133 | TrainAcc: 0.9949 | ValLoss: 0.5050 | ValAcc: 0.8000
+reuse baseline: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261212_134852_optim/adamw_b_s777
+
+######## seed=777 cfg=cosine (scheduler=CosineAnnealingLR {'T_max': 10}) ########
+[s777 cosine] Epoch 01/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.5754 | TrainAcc: 0.7071 | ValLoss: 0.4974 | ValAcc: 0.6500
+[s777 cosine] Epoch 02/10 | lr(head/body): 4.88e-04/4.88e-05 | Loss: 0.2137 | TrainAcc: 0.9444 | ValLoss: 0.4547 | ValAcc: 0.6833
+[s777 cosine] Epoch 03/10 | lr(head/body): 4.52e-04/4.52e-05 | Loss: 0.0733 | TrainAcc: 0.9949 | ValLoss: 0.5604 | ValAcc: 0.6833
+[s777 cosine] Epoch 04/10 | lr(head/body): 3.97e-04/3.97e-05 | Loss: 0.0305 | TrainAcc: 0.9949 | ValLoss: 0.5178 | ValAcc: 0.7500
+[s777 cosine] Epoch 05/10 | lr(head/body): 3.27e-04/3.27e-05 | Loss: 0.0129 | TrainAcc: 1.0000 | ValLoss: 0.5100 | ValAcc: 0.7667
+[s777 cosine] Epoch 06/10 | lr(head/body): 2.50e-04/2.50e-05 | Loss: 0.0168 | TrainAcc: 0.9949 | ValLoss: 0.5159 | ValAcc: 0.7667
+[s777 cosine] Epoch 07/10 | lr(head/body): 1.73e-04/1.73e-05 | Loss: 0.0085 | TrainAcc: 1.0000 | ValLoss: 0.5374 | ValAcc: 0.7667
+[s777 cosine] Epoch 08/10 | lr(head/body): 1.03e-04/1.03e-05 | Loss: 0.0062 | TrainAcc: 1.0000 | ValLoss: 0.5647 | ValAcc: 0.7333
+[s777 cosine] Epoch 09/10 | lr(head/body): 4.77e-05/4.77e-06 | Loss: 0.0143 | TrainAcc: 0.9949 | ValLoss: 0.5851 | ValAcc: 0.7167
+[s777 cosine] Epoch 10/10 | lr(head/body): 1.22e-05/1.22e-06 | Loss: 0.0079 | TrainAcc: 1.0000 | ValLoss: 0.5794 | ValAcc: 0.7167
+
+######## seed=777 cfg=step (scheduler=StepLR {'step_size': 5, 'gamma': 0.1}) ########
+[s777 step] Epoch 01/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.5754 | TrainAcc: 0.7071 | ValLoss: 0.4974 | ValAcc: 0.6500
+[s777 step] Epoch 02/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.2122 | TrainAcc: 0.9444 | ValLoss: 0.4540 | ValAcc: 0.6833
+[s777 step] Epoch 03/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0693 | TrainAcc: 0.9949 | ValLoss: 0.5569 | ValAcc: 0.7333
+[s777 step] Epoch 04/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0271 | TrainAcc: 0.9949 | ValLoss: 0.5381 | ValAcc: 0.7333
+[s777 step] Epoch 05/10 | lr(head/body): 5.00e-04/5.00e-05 | Loss: 0.0097 | TrainAcc: 1.0000 | ValLoss: 0.5318 | ValAcc: 0.7667
+[s777 step] Epoch 06/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0123 | TrainAcc: 0.9949 | ValLoss: 0.5343 | ValAcc: 0.7667
+[s777 step] Epoch 07/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0061 | TrainAcc: 1.0000 | ValLoss: 0.5357 | ValAcc: 0.7667
+[s777 step] Epoch 08/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0050 | TrainAcc: 1.0000 | ValLoss: 0.5534 | ValAcc: 0.7667
+[s777 step] Epoch 09/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0123 | TrainAcc: 0.9949 | ValLoss: 0.5886 | ValAcc: 0.7167
+[s777 step] Epoch 10/10 | lr(head/body): 5.00e-05/5.00e-06 | Loss: 0.0057 | TrainAcc: 1.0000 | ValLoss: 0.5875 | ValAcc: 0.7167
+
+==== 스케줄러 비교 요약 (seeds=[42, 100, 2026, 7, 777], 마지막 에폭 val acc, seed 오름차순 표시) ====
+none    0.7867 ± 0.0606  0.800 0.867 0.700 0.800 0.767
+step    0.7033 ± 0.0794  0.800 0.683 0.583 0.717 0.733
+cosine  0.6967 ± 0.0721  0.783 0.650 0.600 0.717 0.733
+판정: 나아진다는 근거 없음, 스케줄러 없음 유지
+saved: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261213_231841_sched
+Total Elapsed Time: 0:21:38
