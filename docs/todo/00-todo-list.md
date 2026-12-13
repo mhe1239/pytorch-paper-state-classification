@@ -4,4 +4,4 @@
 > 완료하면 해당 파일을 삭제하고 `docs/reports/`에 기록한 뒤 이 목록에서도 지운다.
 
 - [TODO] `extra-analysis.md` | 시점: 모델 선정 후 | 목표: Grad-CAM, 증강 ablation, reject 임계값, 분포 밖 테스트
-- [TODO] `tuning-next.md` | 시점: 옵티마이저 비교 완료 후 | 목표: 스케줄러 비교 → 증강 맛보기 → (필요 시) LR 재확인
+- [TODO] `fold-data-retest.md` | 시점: 사용자 촬영 가능할 때 | 목표: 접힘 사례를 train에 추가, 새 test 촬영 후 재학습·1회 평가
