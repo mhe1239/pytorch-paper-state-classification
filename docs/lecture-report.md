@@ -74,6 +74,8 @@ convnext_tiny|all에서 4설정 × seed 3개를 비교했다(val, 마지막 에�
 
 convnext_tiny | 전체 fine-tuning | AdamW(헤드 5e-4, 풀린 층 5e-5, wd 0.01) | 현재 증강 | 10에폭 | 스케줄러 없음 | batch 10 | 마지막 에폭 모델로 평가.
 
+**저장한 가중치**: 최종 구성(AdamW)과 비교용 SGD(헤드 1e-3, 풀린 층 1e-4, momentum 0.9)를 seed 42 분할로 같은 train(198장)에서 다시 학습해 `model.pth`를 저장했다(각 약 111MB, git 제외, `src/log/runs/20261213_205107_export/`). 재현 확인으로 test_new를 평가한 결과 AdamW는 48/73 = 0.6575로 앞선 평가의 seed 42 값과 같았고, SGD는 49/73 = 0.6712였다. SGD가 1장 더 맞혔지만 73장 중 1장 차이라 우연 범위이고, 이 점수로 모델을 다시 고르지 않아 최종 모델은 AdamW다. 저장된 가중치를 다른 PC에서 불러와 48/73이 재현되는지는 아직 확인하지 않았다.
+
 참고로 모바일 백본 4종(mobilenet_v3_small/large, efficientnet_b0, regnet_y_400mf)도 val로 비교했다. 최고는 mobilenet_v3_large 0.800 ± 0.033(16.8MB)이었다. 서비스 배포는 범위 밖이라 최종 모델 선정에는 쓰지 않았다.
 
 ## 3. 최종 평가
