@@ -3353,3 +3353,55 @@ skip (done): ..\log\runs\20261214_122938_epochs_sgd\s7
 ######## seed=777 epochs=40 (SGD momentum 0.9) ########
 [s777] Epoch 01/40 | Loss: 0.6627 | TrainAcc: 0.6364 | ValLoss: 0.5243 | ValAcc: 0.7167
 [s777] Epoch 02/40 | Loss: 0.4072 | TrainAcc: 0.8687 | ValLoss: 0.4074 | ValAcc: 0.7833
+[s777] Epoch 03/40 | Loss: 0.2876 | TrainAcc: 0.8838 | ValLoss: 0.3723 | ValAcc: 0.8167
+[s777] Epoch 04/40 | Loss: 0.2714 | TrainAcc: 0.8939 | ValLoss: 0.5356 | ValAcc: 0.7167
+[s777] Epoch 05/40 | Loss: 0.1954 | TrainAcc: 0.9293 | ValLoss: 0.4469 | ValAcc: 0.7500
+[s777] Epoch 06/40 | Loss: 0.1554 | TrainAcc: 0.9444 | ValLoss: 0.4144 | ValAcc: 0.7833
+[s777] Epoch 07/40 | Loss: 0.1423 | TrainAcc: 0.9545 | ValLoss: 0.4164 | ValAcc: 0.8333
+[s777] Epoch 08/40 | Loss: 0.1075 | TrainAcc: 0.9646 | ValLoss: 0.4169 | ValAcc: 0.8167
+[s777] Epoch 09/40 | Loss: 0.1041 | TrainAcc: 0.9646 | ValLoss: 0.4368 | ValAcc: 0.8000
+[s777] Epoch 10/40 | Loss: 0.0793 | TrainAcc: 0.9798 | ValLoss: 0.4283 | ValAcc: 0.7667
+[s777] Epoch 11/40 | Loss: 0.0479 | TrainAcc: 0.9899 | ValLoss: 0.3582 | ValAcc: 0.8333
+[s777] Epoch 12/40 | Loss: 0.0919 | TrainAcc: 0.9747 | ValLoss: 0.5651 | ValAcc: 0.7667
+[s777] Epoch 13/40 | Loss: 0.0731 | TrainAcc: 0.9798 | ValLoss: 0.5427 | ValAcc: 0.7667
+[s777] Epoch 14/40 | Loss: 0.0298 | TrainAcc: 1.0000 | ValLoss: 0.4813 | ValAcc: 0.7833
+[s777] Epoch 15/40 | Loss: 0.0468 | TrainAcc: 0.9899 | ValLoss: 0.4530 | ValAcc: 0.7833
+[s777] Epoch 16/40 | Loss: 0.0314 | TrainAcc: 1.0000 | ValLoss: 0.6021 | ValAcc: 0.7667
+[s777] Epoch 17/40 | Loss: 0.0291 | TrainAcc: 0.9949 | ValLoss: 0.4590 | ValAcc: 0.8333
+[s777] Epoch 18/40 | Loss: 0.0242 | TrainAcc: 0.9949 | ValLoss: 0.4965 | ValAcc: 0.7833
+[s777] Epoch 19/40 | Loss: 0.0193 | TrainAcc: 1.0000 | ValLoss: 0.4859 | ValAcc: 0.7833
+[s777] Epoch 20/40 | Loss: 0.0139 | TrainAcc: 1.0000 | ValLoss: 0.4535 | ValAcc: 0.7833
+[s777] Epoch 21/40 | Loss: 0.0469 | TrainAcc: 0.9798 | ValLoss: 0.4889 | ValAcc: 0.8000
+[s777] Epoch 22/40 | Loss: 0.0224 | TrainAcc: 0.9949 | ValLoss: 0.4884 | ValAcc: 0.7833
+[s777] Epoch 23/40 | Loss: 0.0358 | TrainAcc: 0.9949 | ValLoss: 0.4842 | ValAcc: 0.8167
+[s777] Epoch 24/40 | Loss: 0.0219 | TrainAcc: 0.9949 | ValLoss: 0.4691 | ValAcc: 0.8500
+[s777] Epoch 25/40 | Loss: 0.0247 | TrainAcc: 0.9899 | ValLoss: 0.4685 | ValAcc: 0.8000
+[s777] Epoch 26/40 | Loss: 0.0143 | TrainAcc: 1.0000 | ValLoss: 0.4624 | ValAcc: 0.8167
+[s777] Epoch 27/40 | Loss: 0.0154 | TrainAcc: 1.0000 | ValLoss: 0.5331 | ValAcc: 0.7833
+[s777] Epoch 28/40 | Loss: 0.0255 | TrainAcc: 0.9899 | ValLoss: 0.4944 | ValAcc: 0.8000
+[s777] Epoch 29/40 | Loss: 0.0165 | TrainAcc: 0.9949 | ValLoss: 0.5319 | ValAcc: 0.8000
+[s777] Epoch 30/40 | Loss: 0.0094 | TrainAcc: 1.0000 | ValLoss: 0.4416 | ValAcc: 0.7833
+[s777] Epoch 31/40 | Loss: 0.0075 | TrainAcc: 1.0000 | ValLoss: 0.4912 | ValAcc: 0.8000
+[s777] Epoch 32/40 | Loss: 0.0084 | TrainAcc: 1.0000 | ValLoss: 0.4602 | ValAcc: 0.7833
+[s777] Epoch 33/40 | Loss: 0.0066 | TrainAcc: 1.0000 | ValLoss: 0.4829 | ValAcc: 0.8167
+[s777] Epoch 34/40 | Loss: 0.0185 | TrainAcc: 0.9949 | ValLoss: 0.4898 | ValAcc: 0.8833
+[s777] Epoch 35/40 | Loss: 0.0374 | TrainAcc: 0.9949 | ValLoss: 0.4305 | ValAcc: 0.8167
+[s777] Epoch 36/40 | Loss: 0.0396 | TrainAcc: 0.9899 | ValLoss: 0.4779 | ValAcc: 0.7667
+[s777] Epoch 37/40 | Loss: 0.0235 | TrainAcc: 0.9899 | ValLoss: 0.5358 | ValAcc: 0.8000
+[s777] Epoch 38/40 | Loss: 0.0135 | TrainAcc: 0.9949 | ValLoss: 0.4354 | ValAcc: 0.8333
+[s777] Epoch 39/40 | Loss: 0.0179 | TrainAcc: 0.9949 | ValLoss: 0.4913 | ValAcc: 0.8333
+[s777] Epoch 40/40 | Loss: 0.0221 | TrainAcc: 0.9949 | ValLoss: 0.4001 | ValAcc: 0.8500
+
+==== 에폭 탐색 요약 (SGD, seeds=[42, 100, 2026, 7, 777], 에폭별 5 seed 평균 val acc) ====
+epoch  5: val acc 0.7267 ± 0.0932 | val loss 0.4918 | train acc 0.9323
+epoch 10: val acc 0.7433 ± 0.0855 | val loss 0.5609 | train acc 0.9727
+epoch 15: val acc 0.7333 ± 0.0656 | val loss 0.5542 | train acc 0.9869
+epoch 20: val acc 0.7867 ± 0.0477 | val loss 0.4838 | train acc 0.9990
+epoch 25: val acc 0.7800 ± 0.0398 | val loss 0.5446 | train acc 0.9949
+epoch 30: val acc 0.7267 ± 0.0902 | val loss 0.6912 | train acc 0.9869
+epoch 35: val acc 0.7567 ± 0.0450 | val loss 0.5558 | train acc 0.9970
+epoch 40: val acc 0.8133 ± 0.0671 | val loss 0.4575 | train acc 0.9970
+최고 평균 val acc 에폭: 38 (0.8133) / 평균 val loss 최소 에폭: 3 / train acc 0.99 첫 에폭: 16
+판정: 10에폭 유지 (규칙을 만족하는 구간 없음)
+saved: ..\log\runs\20261214_122938_epochs_sgd
+Total Elapsed Time: 0:08:27
