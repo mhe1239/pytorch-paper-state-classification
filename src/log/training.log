@@ -3405,3 +3405,134 @@ epoch 40: val acc 0.8133 ± 0.0671 | val loss 0.4575 | train acc 0.9970
 판정: 10에폭 유지 (규칙을 만족하는 구간 없음)
 saved: ..\log\runs\20261214_122938_epochs_sgd
 Total Elapsed Time: 0:08:27
+
+######## seed=42 cfg=sd01 (stochastic depth<=0.1, head dropout=0.0) ########
+
+######## seed=42 cfg=sd01 (stochastic depth<=0.1, head dropout=0.0) ########
+[s42 sd01] Epoch 01/10 | Loss: 0.6281 | TrainAcc: 0.6263 | ValLoss: 0.5751 | ValAcc: 0.7167
+[s42 sd01] Epoch 02/10 | Loss: 0.3995 | TrainAcc: 0.8535 | ValLoss: 0.5205 | ValAcc: 0.6833
+[s42 sd01] Epoch 03/10 | Loss: 0.3001 | TrainAcc: 0.8788 | ValLoss: 0.4674 | ValAcc: 0.7333
+[s42 sd01] Epoch 04/10 | Loss: 0.2409 | TrainAcc: 0.8990 | ValLoss: 0.5105 | ValAcc: 0.7500
+[s42 sd01] Epoch 05/10 | Loss: 0.1637 | TrainAcc: 0.9596 | ValLoss: 0.5122 | ValAcc: 0.7333
+[s42 sd01] Epoch 06/10 | Loss: 0.1391 | TrainAcc: 0.9646 | ValLoss: 0.4469 | ValAcc: 0.7500
+[s42 sd01] Epoch 07/10 | Loss: 0.0988 | TrainAcc: 0.9899 | ValLoss: 0.4252 | ValAcc: 0.7667
+[s42 sd01] Epoch 08/10 | Loss: 0.0990 | TrainAcc: 0.9747 | ValLoss: 0.4440 | ValAcc: 0.7500
+[s42 sd01] Epoch 09/10 | Loss: 0.0840 | TrainAcc: 0.9747 | ValLoss: 0.4598 | ValAcc: 0.7500
+[s42 sd01] Epoch 10/10 | Loss: 0.0771 | TrainAcc: 0.9646 | ValLoss: 0.5069 | ValAcc: 0.7667
+
+######## seed=42 cfg=sd01 (stochastic depth<=0.1, head dropout=0.0) ########
+[s42 sd01] Epoch 01/10 | Loss: 0.6281 | TrainAcc: 0.6263 | ValLoss: 0.5751 | ValAcc: 0.7167
+[s42 sd01] Epoch 02/10 | Loss: 0.3995 | TrainAcc: 0.8535 | ValLoss: 0.5205 | ValAcc: 0.6833
+[s42 sd01] Epoch 03/10 | Loss: 0.3001 | TrainAcc: 0.8788 | ValLoss: 0.4674 | ValAcc: 0.7333
+[s42 sd01] Epoch 04/10 | Loss: 0.2409 | TrainAcc: 0.8990 | ValLoss: 0.5105 | ValAcc: 0.7500
+[s42 sd01] Epoch 05/10 | Loss: 0.1637 | TrainAcc: 0.9596 | ValLoss: 0.5122 | ValAcc: 0.7333
+[s42 sd01] Epoch 06/10 | Loss: 0.1391 | TrainAcc: 0.9646 | ValLoss: 0.4469 | ValAcc: 0.7500
+[s42 sd01] Epoch 07/10 | Loss: 0.0988 | TrainAcc: 0.9899 | ValLoss: 0.4252 | ValAcc: 0.7667
+[s42 sd01] Epoch 08/10 | Loss: 0.0990 | TrainAcc: 0.9747 | ValLoss: 0.4440 | ValAcc: 0.7500
+[s42 sd01] Epoch 09/10 | Loss: 0.0840 | TrainAcc: 0.9747 | ValLoss: 0.4598 | ValAcc: 0.7500
+[s42 sd01] Epoch 10/10 | Loss: 0.0771 | TrainAcc: 0.9646 | ValLoss: 0.5069 | ValAcc: 0.7667
+
+######## seed=42 cfg=drop03 (stochastic depth<=0.0, head dropout=0.3) ########
+[s42 drop03] Epoch 01/10 | Loss: 0.6368 | TrainAcc: 0.6162 | ValLoss: 0.5393 | ValAcc: 0.7333
+[s42 drop03] Epoch 02/10 | Loss: 0.3819 | TrainAcc: 0.8434 | ValLoss: 0.4711 | ValAcc: 0.7667
+[s42 drop03] Epoch 03/10 | Loss: 0.2585 | TrainAcc: 0.8838 | ValLoss: 0.4627 | ValAcc: 0.7500
+[s42 drop03] Epoch 04/10 | Loss: 0.2543 | TrainAcc: 0.8838 | ValLoss: 0.5440 | ValAcc: 0.7333
+[s42 drop03] Epoch 05/10 | Loss: 0.1610 | TrainAcc: 0.9697 | ValLoss: 0.5300 | ValAcc: 0.7500
+[s42 drop03] Epoch 06/10 | Loss: 0.1211 | TrainAcc: 0.9798 | ValLoss: 0.4827 | ValAcc: 0.7500
+[s42 drop03] Epoch 07/10 | Loss: 0.0962 | TrainAcc: 0.9747 | ValLoss: 0.4552 | ValAcc: 0.7667
+[s42 drop03] Epoch 08/10 | Loss: 0.2277 | TrainAcc: 0.9141 | ValLoss: 0.4895 | ValAcc: 0.7667
+[s42 drop03] Epoch 09/10 | Loss: 0.1156 | TrainAcc: 0.9646 | ValLoss: 0.7048 | ValAcc: 0.6667
+[s42 drop03] Epoch 10/10 | Loss: 0.1749 | TrainAcc: 0.9293 | ValLoss: 0.4771 | ValAcc: 0.7833
+
+######## seed=42 cfg=sd01_drop03 (stochastic depth<=0.1, head dropout=0.3) ########
+[s42 sd01_drop03] Epoch 01/10 | Loss: 0.6393 | TrainAcc: 0.6515 | ValLoss: 0.5812 | ValAcc: 0.7000
+[s42 sd01_drop03] Epoch 02/10 | Loss: 0.4314 | TrainAcc: 0.8030 | ValLoss: 0.5031 | ValAcc: 0.6500
+[s42 sd01_drop03] Epoch 03/10 | Loss: 0.3391 | TrainAcc: 0.8485 | ValLoss: 0.4512 | ValAcc: 0.7667
+[s42 sd01_drop03] Epoch 04/10 | Loss: 0.3040 | TrainAcc: 0.8737 | ValLoss: 0.5420 | ValAcc: 0.7167
+[s42 sd01_drop03] Epoch 05/10 | Loss: 0.2325 | TrainAcc: 0.9141 | ValLoss: 0.5200 | ValAcc: 0.7500
+[s42 sd01_drop03] Epoch 06/10 | Loss: 0.1760 | TrainAcc: 0.9192 | ValLoss: 0.4981 | ValAcc: 0.7167
+[s42 sd01_drop03] Epoch 07/10 | Loss: 0.1203 | TrainAcc: 0.9697 | ValLoss: 0.4057 | ValAcc: 0.7667
+[s42 sd01_drop03] Epoch 08/10 | Loss: 0.1768 | TrainAcc: 0.9192 | ValLoss: 0.6126 | ValAcc: 0.7167
+[s42 sd01_drop03] Epoch 09/10 | Loss: 0.0943 | TrainAcc: 0.9697 | ValLoss: 0.5013 | ValAcc: 0.7000
+[s42 sd01_drop03] Epoch 10/10 | Loss: 0.1025 | TrainAcc: 0.9545 | ValLoss: 0.5345 | ValAcc: 0.7000
+
+######## seed=100 cfg=sd01 (stochastic depth<=0.1, head dropout=0.0) ########
+[s100 sd01] Epoch 01/10 | Loss: 0.5784 | TrainAcc: 0.7121 | ValLoss: 0.4963 | ValAcc: 0.7167
+[s100 sd01] Epoch 02/10 | Loss: 0.3886 | TrainAcc: 0.8384 | ValLoss: 0.4587 | ValAcc: 0.7333
+[s100 sd01] Epoch 03/10 | Loss: 0.2848 | TrainAcc: 0.8990 | ValLoss: 0.3509 | ValAcc: 0.8333
+[s100 sd01] Epoch 04/10 | Loss: 0.2197 | TrainAcc: 0.9091 | ValLoss: 0.4086 | ValAcc: 0.7833
+[s100 sd01] Epoch 05/10 | Loss: 0.1987 | TrainAcc: 0.9394 | ValLoss: 0.6357 | ValAcc: 0.6500
+[s100 sd01] Epoch 06/10 | Loss: 0.1865 | TrainAcc: 0.9646 | ValLoss: 0.5415 | ValAcc: 0.6500
+[s100 sd01] Epoch 07/10 | Loss: 0.1326 | TrainAcc: 0.9646 | ValLoss: 0.3939 | ValAcc: 0.7667
+[s100 sd01] Epoch 08/10 | Loss: 0.0924 | TrainAcc: 0.9798 | ValLoss: 0.6844 | ValAcc: 0.6667
+[s100 sd01] Epoch 09/10 | Loss: 0.0615 | TrainAcc: 0.9949 | ValLoss: 0.4582 | ValAcc: 0.8167
+[s100 sd01] Epoch 10/10 | Loss: 0.0612 | TrainAcc: 0.9848 | ValLoss: 0.9375 | ValAcc: 0.6167
+
+######## seed=100 cfg=drop03 (stochastic depth<=0.0, head dropout=0.3) ########
+[s100 drop03] Epoch 01/10 | Loss: 0.5850 | TrainAcc: 0.7071 | ValLoss: 0.4781 | ValAcc: 0.7333
+[s100 drop03] Epoch 02/10 | Loss: 0.3691 | TrainAcc: 0.8485 | ValLoss: 0.4791 | ValAcc: 0.7167
+[s100 drop03] Epoch 03/10 | Loss: 0.2730 | TrainAcc: 0.8788 | ValLoss: 0.3151 | ValAcc: 0.8667
+[s100 drop03] Epoch 04/10 | Loss: 0.2112 | TrainAcc: 0.9192 | ValLoss: 0.3703 | ValAcc: 0.7333
+[s100 drop03] Epoch 05/10 | Loss: 0.1423 | TrainAcc: 0.9596 | ValLoss: 0.4871 | ValAcc: 0.6833
+[s100 drop03] Epoch 06/10 | Loss: 0.1117 | TrainAcc: 0.9747 | ValLoss: 0.4435 | ValAcc: 0.7333
+[s100 drop03] Epoch 07/10 | Loss: 0.0980 | TrainAcc: 0.9697 | ValLoss: 0.4094 | ValAcc: 0.7667
+[s100 drop03] Epoch 08/10 | Loss: 0.0771 | TrainAcc: 0.9747 | ValLoss: 0.5202 | ValAcc: 0.7167
+[s100 drop03] Epoch 09/10 | Loss: 0.0370 | TrainAcc: 1.0000 | ValLoss: 0.4789 | ValAcc: 0.7333
+[s100 drop03] Epoch 10/10 | Loss: 0.0325 | TrainAcc: 0.9949 | ValLoss: 0.7875 | ValAcc: 0.6167
+
+######## seed=100 cfg=sd01_drop03 (stochastic depth<=0.1, head dropout=0.3) ########
+[s100 sd01_drop03] Epoch 01/10 | Loss: 0.5861 | TrainAcc: 0.7374 | ValLoss: 0.5033 | ValAcc: 0.6833
+[s100 sd01_drop03] Epoch 02/10 | Loss: 0.4133 | TrainAcc: 0.7929 | ValLoss: 0.4467 | ValAcc: 0.7000
+[s100 sd01_drop03] Epoch 03/10 | Loss: 0.3099 | TrainAcc: 0.8737 | ValLoss: 0.3491 | ValAcc: 0.8167
+[s100 sd01_drop03] Epoch 04/10 | Loss: 0.2274 | TrainAcc: 0.9192 | ValLoss: 0.3196 | ValAcc: 0.8000
+[s100 sd01_drop03] Epoch 05/10 | Loss: 0.2359 | TrainAcc: 0.9141 | ValLoss: 0.5445 | ValAcc: 0.6833
+[s100 sd01_drop03] Epoch 06/10 | Loss: 0.2163 | TrainAcc: 0.9192 | ValLoss: 0.5272 | ValAcc: 0.6833
+[s100 sd01_drop03] Epoch 07/10 | Loss: 0.1309 | TrainAcc: 0.9646 | ValLoss: 0.4399 | ValAcc: 0.7833
+[s100 sd01_drop03] Epoch 08/10 | Loss: 0.1641 | TrainAcc: 0.9394 | ValLoss: 0.6012 | ValAcc: 0.6333
+[s100 sd01_drop03] Epoch 09/10 | Loss: 0.1273 | TrainAcc: 0.9697 | ValLoss: 0.5771 | ValAcc: 0.6833
+[s100 sd01_drop03] Epoch 10/10 | Loss: 0.0722 | TrainAcc: 0.9848 | ValLoss: 0.6556 | ValAcc: 0.6833
+
+######## seed=2026 cfg=sd01 (stochastic depth<=0.1, head dropout=0.0) ########
+[s2026 sd01] Epoch 01/10 | Loss: 0.5942 | TrainAcc: 0.6869 | ValLoss: 0.6253 | ValAcc: 0.5833
+[s2026 sd01] Epoch 02/10 | Loss: 0.4591 | TrainAcc: 0.7727 | ValLoss: 0.5964 | ValAcc: 0.6000
+[s2026 sd01] Epoch 03/10 | Loss: 0.3111 | TrainAcc: 0.8687 | ValLoss: 0.5738 | ValAcc: 0.6333
+[s2026 sd01] Epoch 04/10 | Loss: 0.2875 | TrainAcc: 0.8939 | ValLoss: 0.5209 | ValAcc: 0.6000
+[s2026 sd01] Epoch 05/10 | Loss: 0.2002 | TrainAcc: 0.9192 | ValLoss: 0.5192 | ValAcc: 0.6333
+[s2026 sd01] Epoch 06/10 | Loss: 0.1634 | TrainAcc: 0.9394 | ValLoss: 0.7364 | ValAcc: 0.6500
+[s2026 sd01] Epoch 07/10 | Loss: 0.1390 | TrainAcc: 0.9596 | ValLoss: 0.4352 | ValAcc: 0.7667
+[s2026 sd01] Epoch 08/10 | Loss: 0.1306 | TrainAcc: 0.9697 | ValLoss: 0.4590 | ValAcc: 0.7500
+[s2026 sd01] Epoch 09/10 | Loss: 0.1302 | TrainAcc: 0.9495 | ValLoss: 0.5773 | ValAcc: 0.6500
+[s2026 sd01] Epoch 10/10 | Loss: 0.1302 | TrainAcc: 0.9545 | ValLoss: 0.4911 | ValAcc: 0.7167
+
+######## seed=2026 cfg=drop03 (stochastic depth<=0.0, head dropout=0.3) ########
+[s2026 drop03] Epoch 01/10 | Loss: 0.6176 | TrainAcc: 0.6667 | ValLoss: 0.6199 | ValAcc: 0.6000
+[s2026 drop03] Epoch 02/10 | Loss: 0.4761 | TrainAcc: 0.7828 | ValLoss: 0.5829 | ValAcc: 0.6167
+[s2026 drop03] Epoch 03/10 | Loss: 0.3330 | TrainAcc: 0.8485 | ValLoss: 0.5160 | ValAcc: 0.6500
+[s2026 drop03] Epoch 04/10 | Loss: 0.2782 | TrainAcc: 0.8586 | ValLoss: 0.5190 | ValAcc: 0.6500
+[s2026 drop03] Epoch 05/10 | Loss: 0.1810 | TrainAcc: 0.9192 | ValLoss: 0.5285 | ValAcc: 0.7167
+[s2026 drop03] Epoch 06/10 | Loss: 0.1623 | TrainAcc: 0.9394 | ValLoss: 0.8909 | ValAcc: 0.6167
+[s2026 drop03] Epoch 07/10 | Loss: 0.1700 | TrainAcc: 0.9343 | ValLoss: 0.4747 | ValAcc: 0.7000
+[s2026 drop03] Epoch 08/10 | Loss: 0.1115 | TrainAcc: 0.9697 | ValLoss: 0.5643 | ValAcc: 0.7167
+[s2026 drop03] Epoch 09/10 | Loss: 0.0902 | TrainAcc: 0.9747 | ValLoss: 0.6969 | ValAcc: 0.6667
+[s2026 drop03] Epoch 10/10 | Loss: 0.1299 | TrainAcc: 0.9596 | ValLoss: 0.4091 | ValAcc: 0.7500
+
+######## seed=2026 cfg=sd01_drop03 (stochastic depth<=0.1, head dropout=0.3) ########
+[s2026 sd01_drop03] Epoch 01/10 | Loss: 0.6459 | TrainAcc: 0.6313 | ValLoss: 0.6653 | ValAcc: 0.5500
+[s2026 sd01_drop03] Epoch 02/10 | Loss: 0.4808 | TrainAcc: 0.7929 | ValLoss: 0.6360 | ValAcc: 0.6167
+[s2026 sd01_drop03] Epoch 03/10 | Loss: 0.3612 | TrainAcc: 0.8434 | ValLoss: 0.5277 | ValAcc: 0.6500
+[s2026 sd01_drop03] Epoch 04/10 | Loss: 0.3611 | TrainAcc: 0.8030 | ValLoss: 0.5139 | ValAcc: 0.6667
+[s2026 sd01_drop03] Epoch 05/10 | Loss: 0.2008 | TrainAcc: 0.9394 | ValLoss: 0.5364 | ValAcc: 0.6833
+[s2026 sd01_drop03] Epoch 06/10 | Loss: 0.2284 | TrainAcc: 0.9091 | ValLoss: 0.9146 | ValAcc: 0.5833
+[s2026 sd01_drop03] Epoch 07/10 | Loss: 0.2112 | TrainAcc: 0.9141 | ValLoss: 0.4347 | ValAcc: 0.7500
+[s2026 sd01_drop03] Epoch 08/10 | Loss: 0.1810 | TrainAcc: 0.9343 | ValLoss: 0.4662 | ValAcc: 0.8000
+[s2026 sd01_drop03] Epoch 09/10 | Loss: 0.1378 | TrainAcc: 0.9545 | ValLoss: 0.5071 | ValAcc: 0.7000
+[s2026 sd01_drop03] Epoch 10/10 | Loss: 0.1503 | TrainAcc: 0.9242 | ValLoss: 0.5198 | ValAcc: 0.7333
+
+==== 정규화 비교 요약 (seeds=[42, 100, 2026], 마지막 에폭 val acc) ====
+drop03       0.7167 ± 0.0882  0.617 0.750 0.783
+sd01_drop03  0.7056 ± 0.0255  0.683 0.733 0.700
+base         0.7000 ± 0.0764  0.617 0.717 0.767
+sd01         0.7000 ± 0.0764  0.617 0.717 0.767
+판정: base 유지 (효과 없음)
+saved: C:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261214_145037_reg_sgd
+Total Elapsed Time: 0:19:32
