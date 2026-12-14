@@ -1,0 +1,136 @@
+{
+ "env": {
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "git_commit": "610c691e7060dd3c9f706cd5ceca939135fcdcc7",
+  "git_dirty": true
+ },
+ "augmentation": "Compose(\n    RandomResizedCrop(size=(224, 224), scale=(0.6, 1.0), ratio=(0.75, 1.3333), interpolation=bilinear, antialias=True)\n    RandomHorizontalFlip(p=0.5)\n    RandomVerticalFlip(p=0.5)\n    ColorJitter(brightness=(0.6, 1.4), contrast=(0.6, 1.4), saturation=(0.6, 1.4), hue=(-0.05, 0.05))\n    RandomGrayscale(p=0.1)\n    RandomApply(\n    p=0.3\n    GaussianBlur(kernel_size=(5, 5), sigma=(0.1, 2.0))\n)\n    ToTensor()\n    Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n)",
+ "class_counts": {
+  "crumpled": 145,
+  "flat": 113
+ },
+ "momentum": 0.9,
+ "timestamp": "2026-12-14 11:38:10",
+ "model": "convnext_tiny",
+ "trainable_scope": "all",
+ "trainable_params": 27821666,
+ "optimizer": "SGD",
+ "config": "jit_gray_blur",
+ "weight_decay": 0,
+ "lr": {
+  "head": 0.001,
+  "body": 0.0001
+ },
+ "batch_size": 10,
+ "epochs_run": 10,
+ "seed": 100,
+ "split_seed": 100,
+ "n_val_per_class": 30,
+ "n_train": 198,
+ "n_val": 60,
+ "best_val_acc": 0.8666666666666667,
+ "history": [
+  [
+   1,
+   0.6010008165330598,
+   0.6464646464646465,
+   0.48219385743141174,
+   0.8
+  ],
+  [
+   2,
+   0.4266662934813837,
+   0.803030303030303,
+   0.40547922998666763,
+   0.8333333333333334
+  ],
+  [
+   3,
+   0.3464664699453296,
+   0.8535353535353535,
+   0.5813026484102011,
+   0.6833333333333333
+  ],
+  [
+   4,
+   0.3304075145661229,
+   0.8585858585858586,
+   0.36934487397472066,
+   0.8333333333333334
+  ],
+  [
+   5,
+   0.2659673380731332,
+   0.9040404040404041,
+   0.5149431759491563,
+   0.7
+  ],
+  [
+   6,
+   0.2406678373614947,
+   0.9141414141414141,
+   0.49369318992830813,
+   0.75
+  ],
+  [
+   7,
+   0.19863332047907992,
+   0.9494949494949495,
+   0.3338792494808634,
+   0.8666666666666667
+  ],
+  [
+   8,
+   0.19544696367599748,
+   0.9545454545454546,
+   0.4919524431073417,
+   0.8
+  ],
+  [
+   9,
+   0.1327770971363843,
+   0.9444444444444444,
+   0.31533357097456854,
+   0.8666666666666667
+  ],
+  [
+   10,
+   0.1927526578721073,
+   0.9040404040404041,
+   0.38010459424306947,
+   0.8
+  ]
+ ],
+ "val_eval": {
+  "n": 60,
+  "accuracy": 0.8,
+  "confusion_matrix": [
+   [
+    29,
+    1
+   ],
+   [
+    11,
+    19
+   ]
+  ],
+  "per_class": {
+   "crumpled": {
+    "precision": 0.725,
+    "recall": 0.9666666666666667,
+    "f1": 0.8285714285714285,
+    "support": 30
+   },
+   "flat": {
+    "precision": 0.95,
+    "recall": 0.6333333333333333,
+    "f1": 0.7599999999999999,
+    "support": 30
+   }
+  },
+  "confusion_matrix_png": "cm_val.png"
+ },
+ "train_seconds": 127,
+ "device": "cuda:0"
+}
