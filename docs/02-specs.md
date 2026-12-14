@@ -26,6 +26,7 @@
 
 - SGD 재실행 결과(2026-12-14, GPU, 보고서 `261214-1500-01-sgd-result.md`): test_new **0.653 ± 0.070**(0.671/0.712/0.575, 평균 Wilson 95% [0.543, 0.756]) = 최종 성능. 스케줄러 none 0.743 ± 0.085, cosine 0.743 ± 0.032, step 0.737 ± 0.056(스케줄러 없음 유지). 증강 base 0.700 ± 0.076, jit_gray_blur 0.794 ± 0.025 등(jit_gray_blur는 규칙상 후보이나 test_new를 세 번째로 쓰지 않으려고 미채택, 현재 증강 유지). 밝기 진단 +0.0%p(주원인 아님). 이전 AdamW 최종 성능은 test_new 0.630 ± 0.027(참고)
 - 2026-12-14 결정(사용자): jit_gray_blur를 test_new로 재평가하지 않는다(B안). 발표·보고서에서는 "val 규칙 충족, test_new 재평가 없음, 후속 과제"로 밝힌다
+- 에폭 수 탐색(2026-12-14 사용자 요청, 노트북 마지막 셀, GPU): SGD 최종 구성으로 seed 5개(42/100/2026/7/777) x 40에폭, 에폭마다 val acc·loss 기록(val만 사용, test·test_new 사용 안 함). 규칙(결과 전 고정): 에폭 e(11~40)의 5 seed 평균 val acc가 10에폭 평균보다 3%p 이상 높고 10에폭 평균이 e의 (평균 − 1 std) 이하인 에폭이 연속 3개 이상이면 '에폭 변경 후보'(그 구간의 첫 에폭), 아니면 10에폭 유지. val 곡선 최고점을 그냥 고르지 않는다. 평균 val loss 최소 에폭과 train acc 0.99 첫 에폭은 참고로만 기록한다. 후보가 나와도 최종 구성은 사용자 결정 전까지 바꾸지 않으며, 바꾸면 test_new는 세 번째 평가로 밝힌다
 
 ## 로그·재현 규칙
 - 모든 `run.json`은 공통 정보 `run_meta`(env: torch/torchvision/git 커밋·dirty, augmentation, class_counts)와 `momentum`(optimizer에서 읽음), `seed`를 담는다
