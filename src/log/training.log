@@ -3084,3 +3084,117 @@ x1.0: acc=0.653 crumpled_recall=0.486 flat_recall=0.824 p_crumpled(crumpled)=0.5
 x1.2: acc=0.658 crumpled_recall=0.514 flat_recall=0.806 p_crumpled(crumpled)=0.531
 crumpled recall 변화(0.83 vs 1.0): +0.000 -> 밝기는 주원인 아님
 saved: c:\vscode\pytorch-paper-state-classification\src\models\..\log\runs\20261214_115334_bright_diag_sgd
+
+######## seed=42 epochs=40 (SGD momentum 0.9) ########
+[s42] Epoch 01/40 | Loss: 0.6281 | TrainAcc: 0.6263 | ValLoss: 0.5751 | ValAcc: 0.7167
+[s42] Epoch 02/40 | Loss: 0.3995 | TrainAcc: 0.8535 | ValLoss: 0.5205 | ValAcc: 0.6833
+[s42] Epoch 03/40 | Loss: 0.3001 | TrainAcc: 0.8788 | ValLoss: 0.4674 | ValAcc: 0.7333
+[s42] Epoch 04/40 | Loss: 0.2409 | TrainAcc: 0.8990 | ValLoss: 0.5105 | ValAcc: 0.7500
+[s42] Epoch 05/40 | Loss: 0.1637 | TrainAcc: 0.9596 | ValLoss: 0.5122 | ValAcc: 0.7333
+[s42] Epoch 06/40 | Loss: 0.1391 | TrainAcc: 0.9646 | ValLoss: 0.4469 | ValAcc: 0.7500
+[s42] Epoch 07/40 | Loss: 0.0988 | TrainAcc: 0.9899 | ValLoss: 0.4252 | ValAcc: 0.7667
+[s42] Epoch 08/40 | Loss: 0.0990 | TrainAcc: 0.9747 | ValLoss: 0.4440 | ValAcc: 0.7500
+[s42] Epoch 09/40 | Loss: 0.0840 | TrainAcc: 0.9747 | ValLoss: 0.4598 | ValAcc: 0.7500
+[s42] Epoch 10/40 | Loss: 0.0771 | TrainAcc: 0.9646 | ValLoss: 0.5069 | ValAcc: 0.7667
+[s42] Epoch 11/40 | Loss: 0.0662 | TrainAcc: 0.9899 | ValLoss: 0.5664 | ValAcc: 0.7167
+[s42] Epoch 12/40 | Loss: 0.0704 | TrainAcc: 0.9697 | ValLoss: 0.4318 | ValAcc: 0.8167
+[s42] Epoch 13/40 | Loss: 0.0357 | TrainAcc: 1.0000 | ValLoss: 0.4663 | ValAcc: 0.7667
+[s42] Epoch 14/40 | Loss: 0.0393 | TrainAcc: 0.9899 | ValLoss: 0.7040 | ValAcc: 0.7000
+[s42] Epoch 15/40 | Loss: 0.0364 | TrainAcc: 0.9899 | ValLoss: 0.4982 | ValAcc: 0.7333
+[s42] Epoch 16/40 | Loss: 0.0355 | TrainAcc: 1.0000 | ValLoss: 0.7083 | ValAcc: 0.6833
+[s42] Epoch 17/40 | Loss: 0.0220 | TrainAcc: 1.0000 | ValLoss: 0.5182 | ValAcc: 0.7500
+[s42] Epoch 18/40 | Loss: 0.0204 | TrainAcc: 1.0000 | ValLoss: 0.4744 | ValAcc: 0.7500
+[s42] Epoch 19/40 | Loss: 0.0702 | TrainAcc: 0.9545 | ValLoss: 0.4074 | ValAcc: 0.7667
+[s42] Epoch 20/40 | Loss: 0.0288 | TrainAcc: 1.0000 | ValLoss: 0.5348 | ValAcc: 0.7167
+[s42] Epoch 21/40 | Loss: 0.0751 | TrainAcc: 0.9697 | ValLoss: 1.3806 | ValAcc: 0.5667
+[s42] Epoch 22/40 | Loss: 0.0412 | TrainAcc: 0.9949 | ValLoss: 0.5645 | ValAcc: 0.7333
+[s42] Epoch 23/40 | Loss: 0.0302 | TrainAcc: 0.9949 | ValLoss: 0.5633 | ValAcc: 0.6833
+[s42] Epoch 24/40 | Loss: 0.0385 | TrainAcc: 0.9899 | ValLoss: 0.5389 | ValAcc: 0.7333
+[s42] Epoch 25/40 | Loss: 0.0343 | TrainAcc: 0.9899 | ValLoss: 0.4873 | ValAcc: 0.7167
+[s42] Epoch 26/40 | Loss: 0.0176 | TrainAcc: 1.0000 | ValLoss: 0.8530 | ValAcc: 0.6000
+[s42] Epoch 27/40 | Loss: 0.0199 | TrainAcc: 1.0000 | ValLoss: 1.1447 | ValAcc: 0.6167
+[s42] Epoch 28/40 | Loss: 0.0236 | TrainAcc: 0.9899 | ValLoss: 0.7124 | ValAcc: 0.7000
+[s42] Epoch 29/40 | Loss: 0.0062 | TrainAcc: 1.0000 | ValLoss: 0.6522 | ValAcc: 0.7333
+[s42] Epoch 30/40 | Loss: 0.0463 | TrainAcc: 0.9798 | ValLoss: 0.9784 | ValAcc: 0.6000
+[s42] Epoch 31/40 | Loss: 0.0222 | TrainAcc: 0.9949 | ValLoss: 0.4925 | ValAcc: 0.7167
+[s42] Epoch 32/40 | Loss: 0.0085 | TrainAcc: 1.0000 | ValLoss: 0.6000 | ValAcc: 0.7500
+[s42] Epoch 33/40 | Loss: 0.0281 | TrainAcc: 0.9949 | ValLoss: 0.7544 | ValAcc: 0.6667
+[s42] Epoch 34/40 | Loss: 0.0117 | TrainAcc: 1.0000 | ValLoss: 0.5685 | ValAcc: 0.7333
+[s42] Epoch 35/40 | Loss: 0.0127 | TrainAcc: 0.9949 | ValLoss: 0.4800 | ValAcc: 0.7333
+[s42] Epoch 36/40 | Loss: 0.0218 | TrainAcc: 0.9949 | ValLoss: 0.6187 | ValAcc: 0.6833
+[s42] Epoch 37/40 | Loss: 0.0043 | TrainAcc: 1.0000 | ValLoss: 0.7700 | ValAcc: 0.6833
+[s42] Epoch 38/40 | Loss: 0.0109 | TrainAcc: 0.9949 | ValLoss: 0.4537 | ValAcc: 0.7833
+[s42] Epoch 39/40 | Loss: 0.0132 | TrainAcc: 0.9949 | ValLoss: 0.4222 | ValAcc: 0.7833
+[s42] Epoch 40/40 | Loss: 0.0161 | TrainAcc: 0.9949 | ValLoss: 0.4694 | ValAcc: 0.7500
+skip (done): ..\log\runs\20261214_122938_epochs_sgd\s42
+
+######## seed=100 epochs=40 (SGD momentum 0.9) ########
+[s100] Epoch 01/40 | Loss: 0.5784 | TrainAcc: 0.7121 | ValLoss: 0.4963 | ValAcc: 0.7167
+[s100] Epoch 02/40 | Loss: 0.3886 | TrainAcc: 0.8384 | ValLoss: 0.4587 | ValAcc: 0.7333
+[s100] Epoch 03/40 | Loss: 0.2848 | TrainAcc: 0.8990 | ValLoss: 0.3509 | ValAcc: 0.8333
+[s100] Epoch 04/40 | Loss: 0.2197 | TrainAcc: 0.9091 | ValLoss: 0.4086 | ValAcc: 0.7833
+[s100] Epoch 05/40 | Loss: 0.1987 | TrainAcc: 0.9394 | ValLoss: 0.6357 | ValAcc: 0.6500
+[s100] Epoch 06/40 | Loss: 0.1865 | TrainAcc: 0.9646 | ValLoss: 0.5415 | ValAcc: 0.6500
+[s100] Epoch 07/40 | Loss: 0.1326 | TrainAcc: 0.9646 | ValLoss: 0.3939 | ValAcc: 0.7667
+[s100] Epoch 08/40 | Loss: 0.0924 | TrainAcc: 0.9798 | ValLoss: 0.6844 | ValAcc: 0.6667
+[s100] Epoch 09/40 | Loss: 0.0615 | TrainAcc: 0.9949 | ValLoss: 0.4582 | ValAcc: 0.8167
+[s100] Epoch 10/40 | Loss: 0.0612 | TrainAcc: 0.9848 | ValLoss: 0.9375 | ValAcc: 0.6167
+[s100] Epoch 11/40 | Loss: 0.1086 | TrainAcc: 0.9646 | ValLoss: 0.5742 | ValAcc: 0.6333
+[s100] Epoch 12/40 | Loss: 0.0865 | TrainAcc: 0.9596 | ValLoss: 0.3454 | ValAcc: 0.8333
+[s100] Epoch 13/40 | Loss: 0.0654 | TrainAcc: 0.9798 | ValLoss: 0.6840 | ValAcc: 0.6833
+[s100] Epoch 14/40 | Loss: 0.0569 | TrainAcc: 0.9848 | ValLoss: 0.8724 | ValAcc: 0.6500
+[s100] Epoch 15/40 | Loss: 0.0423 | TrainAcc: 0.9949 | ValLoss: 0.7911 | ValAcc: 0.6333
+[s100] Epoch 16/40 | Loss: 0.0329 | TrainAcc: 0.9949 | ValLoss: 0.5126 | ValAcc: 0.8333
+[s100] Epoch 17/40 | Loss: 0.0247 | TrainAcc: 0.9949 | ValLoss: 0.6535 | ValAcc: 0.7167
+[s100] Epoch 18/40 | Loss: 0.0396 | TrainAcc: 0.9949 | ValLoss: 0.5555 | ValAcc: 0.8000
+[s100] Epoch 19/40 | Loss: 0.0198 | TrainAcc: 1.0000 | ValLoss: 0.6479 | ValAcc: 0.7833
+[s100] Epoch 20/40 | Loss: 0.0245 | TrainAcc: 0.9949 | ValLoss: 0.4429 | ValAcc: 0.7833
+[s100] Epoch 21/40 | Loss: 0.0298 | TrainAcc: 0.9949 | ValLoss: 0.4564 | ValAcc: 0.7833
+[s100] Epoch 22/40 | Loss: 0.0270 | TrainAcc: 0.9848 | ValLoss: 0.5330 | ValAcc: 0.7500
+[s100] Epoch 23/40 | Loss: 0.0163 | TrainAcc: 1.0000 | ValLoss: 0.5887 | ValAcc: 0.7333
+[s100] Epoch 24/40 | Loss: 0.0323 | TrainAcc: 0.9949 | ValLoss: 0.8314 | ValAcc: 0.6500
+[s100] Epoch 25/40 | Loss: 0.0152 | TrainAcc: 1.0000 | ValLoss: 0.5388 | ValAcc: 0.8000
+[s100] Epoch 26/40 | Loss: 0.0112 | TrainAcc: 1.0000 | ValLoss: 0.7595 | ValAcc: 0.7333
+[s100] Epoch 27/40 | Loss: 0.0116 | TrainAcc: 1.0000 | ValLoss: 0.4764 | ValAcc: 0.8333
+[s100] Epoch 28/40 | Loss: 0.0165 | TrainAcc: 0.9899 | ValLoss: 0.5379 | ValAcc: 0.8333
+[s100] Epoch 29/40 | Loss: 0.0947 | TrainAcc: 0.9747 | ValLoss: 0.6343 | ValAcc: 0.8167
+[s100] Epoch 30/40 | Loss: 0.0703 | TrainAcc: 0.9646 | ValLoss: 0.8589 | ValAcc: 0.6833
+[s100] Epoch 31/40 | Loss: 0.0246 | TrainAcc: 1.0000 | ValLoss: 0.6767 | ValAcc: 0.7333
+[s100] Epoch 32/40 | Loss: 0.0244 | TrainAcc: 0.9949 | ValLoss: 0.9984 | ValAcc: 0.6333
+[s100] Epoch 33/40 | Loss: 0.0139 | TrainAcc: 1.0000 | ValLoss: 0.5868 | ValAcc: 0.7500
+[s100] Epoch 34/40 | Loss: 0.0369 | TrainAcc: 0.9899 | ValLoss: 0.7534 | ValAcc: 0.6500
+[s100] Epoch 35/40 | Loss: 0.0099 | TrainAcc: 1.0000 | ValLoss: 0.7305 | ValAcc: 0.7000
+[s100] Epoch 36/40 | Loss: 0.0158 | TrainAcc: 1.0000 | ValLoss: 0.5303 | ValAcc: 0.8167
+[s100] Epoch 37/40 | Loss: 0.0304 | TrainAcc: 0.9899 | ValLoss: 0.4311 | ValAcc: 0.8500
+[s100] Epoch 38/40 | Loss: 0.0154 | TrainAcc: 0.9899 | ValLoss: 0.3199 | ValAcc: 0.8667
+[s100] Epoch 39/40 | Loss: 0.0147 | TrainAcc: 0.9949 | ValLoss: 0.8715 | ValAcc: 0.6833
+[s100] Epoch 40/40 | Loss: 0.0086 | TrainAcc: 1.0000 | ValLoss: 0.4060 | ValAcc: 0.8500
+
+######## seed=2026 epochs=40 (SGD momentum 0.9) ########
+[s2026] Epoch 01/40 | Loss: 0.5942 | TrainAcc: 0.6869 | ValLoss: 0.6253 | ValAcc: 0.5833
+[s2026] Epoch 02/40 | Loss: 0.4591 | TrainAcc: 0.7727 | ValLoss: 0.5964 | ValAcc: 0.6000
+[s2026] Epoch 03/40 | Loss: 0.3111 | TrainAcc: 0.8687 | ValLoss: 0.5738 | ValAcc: 0.6333
+[s2026] Epoch 04/40 | Loss: 0.2875 | TrainAcc: 0.8939 | ValLoss: 0.5209 | ValAcc: 0.6000
+[s2026] Epoch 05/40 | Loss: 0.2002 | TrainAcc: 0.9192 | ValLoss: 0.5192 | ValAcc: 0.6333
+[s2026] Epoch 06/40 | Loss: 0.1634 | TrainAcc: 0.9394 | ValLoss: 0.7364 | ValAcc: 0.6500
+[s2026] Epoch 07/40 | Loss: 0.1390 | TrainAcc: 0.9596 | ValLoss: 0.4352 | ValAcc: 0.7667
+[s2026] Epoch 08/40 | Loss: 0.1306 | TrainAcc: 0.9697 | ValLoss: 0.4590 | ValAcc: 0.7500
+[s2026] Epoch 09/40 | Loss: 0.1302 | TrainAcc: 0.9495 | ValLoss: 0.5773 | ValAcc: 0.6500
+[s2026] Epoch 10/40 | Loss: 0.1302 | TrainAcc: 0.9545 | ValLoss: 0.4911 | ValAcc: 0.7167
+[s2026] Epoch 11/40 | Loss: 0.0850 | TrainAcc: 0.9697 | ValLoss: 0.4719 | ValAcc: 0.7333
+[s2026] Epoch 12/40 | Loss: 0.0627 | TrainAcc: 0.9848 | ValLoss: 0.5185 | ValAcc: 0.7500
+[s2026] Epoch 13/40 | Loss: 0.0520 | TrainAcc: 0.9899 | ValLoss: 0.5762 | ValAcc: 0.7167
+[s2026] Epoch 14/40 | Loss: 0.0381 | TrainAcc: 0.9949 | ValLoss: 0.5666 | ValAcc: 0.7167
+[s2026] Epoch 15/40 | Loss: 0.0374 | TrainAcc: 0.9848 | ValLoss: 0.5282 | ValAcc: 0.7167
+[s2026] Epoch 16/40 | Loss: 0.0377 | TrainAcc: 0.9949 | ValLoss: 0.4596 | ValAcc: 0.8000
+[s2026] Epoch 17/40 | Loss: 0.0422 | TrainAcc: 0.9848 | ValLoss: 0.6775 | ValAcc: 0.7000
+[s2026] Epoch 18/40 | Loss: 0.0371 | TrainAcc: 0.9949 | ValLoss: 0.7938 | ValAcc: 0.7000
+[s2026] Epoch 19/40 | Loss: 0.0268 | TrainAcc: 0.9949 | ValLoss: 0.4946 | ValAcc: 0.7500
+[s2026] Epoch 20/40 | Loss: 0.0215 | TrainAcc: 1.0000 | ValLoss: 0.5479 | ValAcc: 0.8000
+[s2026] Epoch 21/40 | Loss: 0.0213 | TrainAcc: 0.9949 | ValLoss: 0.4515 | ValAcc: 0.7667
+[s2026] Epoch 22/40 | Loss: 0.0234 | TrainAcc: 0.9899 | ValLoss: 0.6025 | ValAcc: 0.7500
+[s2026] Epoch 23/40 | Loss: 0.0156 | TrainAcc: 1.0000 | ValLoss: 0.6900 | ValAcc: 0.7333
+[s2026] Epoch 24/40 | Loss: 0.0165 | TrainAcc: 0.9949 | ValLoss: 0.5204 | ValAcc: 0.7667
+[s2026] Epoch 25/40 | Loss: 0.0109 | TrainAcc: 1.0000 | ValLoss: 0.5645 | ValAcc: 0.7667
+[s2026] Epoch 26/40 | Loss: 0.0141 | TrainAcc: 1.0000 | ValLoss: 0.5780 | ValAcc: 0.7167
+[s2026] Epoch 27/40 | Loss: 0.0106 | TrainAcc: 1.0000 | ValLoss: 0.5790 | ValAcc: 0.7167
